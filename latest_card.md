@@ -1,25 +1,25 @@
-# The Incredible Diving Abilities of Seals
+# Coral Reefs Are Built By Living Colonies
 
-https://youtube.com/shorts/kLiHojrQv98  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/XtbLNwhotH4  |  slot: comparison_puzzle  |  series: Deep Ocean Secrets
 
-**Idea:** Seals can hold their breath for up to two hours during deep dives.
-**Hook (comparison with something familiar):** How long can you hold your breath?
-**Why chosen:** Direct physical challenge to the viewer.
+**Idea:** Coral reefs are built by tiny animals called polyps that secrete calcium carbonate.
+**Hook (comparison with something familiar):** Coral reefs are not rocks, they are cities.
+**Why chosen:** People often mistake coral for plants or rocks.
 
 ## Script
-How long can you hold your breath? Maybe a minute, if you are lucky. Some species, like elephant seals, can dive for two hours. They use specialized physiology to manage oxygen efficiently. Could you imagine holding your breath for that long?
+Coral reefs are complex structures, not rocks. They are built by tiny animals called polyps. Polyps secrete calcium carbonate, forming a skeletal base. Only the surface layer contains living polyps. What color coral reef have you seen in person?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-I barely make it to 45 seconds! Seals are truly built for the deep.
+It is amazing to think that these massive structures are created by tiny living animals working together. Nature is incredible.
 
 ## Question
-How many minutes can you hold your breath?
+What color coral reef have you seen in person?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] How long can you hold your breath?  ->  https://pixabay.com/videos/id-273311/
-2. [generic_by_design] Maybe a minute, if you are lucky.  ->  https://pixabay.com/videos/id-26572/
-3. [exact] Some species, like elephant seals, can dive for two hours.  ->  https://pixabay.com/videos/id-171604/
-4. [exact] They use specialized physiology to manage oxygen efficiently.  ->  https://pixabay.com/videos/id-261055/
-5. [exact] Could you imagine holding your breath for that long?  ->  https://pixabay.com/videos/id-130848/
+1. [exact] Coral reefs are complex structures, not rocks.  ->  https://pixabay.com/videos/id-50654/
+2. [exact] They are built by tiny animals called polyps.  ->  https://pixabay.com/videos/id-49349/
+3. [exact] Polyps secrete calcium carbonate, forming a skeletal base.  ->  https://pixabay.com/videos/id-121928/
+4. [generic_by_design] Only the surface layer contains living polyps.  ->  https://pixabay.com/videos/id-31884/
+5. [generic_by_design] What color coral reef have you seen in person?  ->  https://pixabay.com/videos/id-166115/
