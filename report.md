@@ -1,14 +1,14 @@
 # Tom Facts performance report
 
-Updated: 2026-11-29T20:29:12Z
+Updated: 2026-11-29T23:14:25Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 98 | measured (at least 2 days old): 94
+Videos logged: 99 | measured (at least 2 days old): 94
 
 ## By Hook type
 
 | Hook type | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| surprising result first, then the reason | 5 | 613 | n/a | n/a |
+| surprising result first, then the reason | 5 | 614 | n/a | n/a |
 | comparison between two animals | 3 | 610 | n/a | n/a |
 | curiosity-raising science question | 8 | 582 | n/a | n/a |
 | survival problem and a strange solution | 10 | 566 | n/a | n/a |
@@ -59,7 +59,7 @@ Videos logged: 98 | measured (at least 2 days old): 94
 |---|---|---|---|---|
 | Ocean Survival Battles (too few to conclude) | 2 | 930 | n/a | n/a |
 | Biggest Animals In The Sea | 4 | 698 | n/a | n/a |
-| Scary-Looking But Surprising (too few to conclude) | 2 | 659 | n/a | n/a |
+| Scary-Looking But Surprising (too few to conclude) | 2 | 660 | n/a | n/a |
 | Sea Abilities That Sound Fake | 69 | 458 | n/a | n/a |
 | Strangest Hunting Tricks | 10 | 425 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |

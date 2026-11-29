@@ -1,25 +1,24 @@
-# The Hidden Mouth Inside A Moray Eel
+# Crabs Use More Than Just Sight To Navigate
 
-https://youtube.com/shorts/dvN0VMtK9Sc  |  slot: comparison_puzzle  |  series: Strangest Hunting Tricks
+https://youtube.com/shorts/BghmuiOgdVA  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Moray eels possess a secondary set of jaws called pharyngeal jaws that help pull food into their esophagus.
-**Hook (gradual reveal of an anatomical secret):** The hidden mouth inside a moray eel.
-**Why chosen:** It is a visually striking and slightly unsettling anatomical feature that captures attention.
+**Idea:** Many crab species are strictly nocturnal and rely on their antennae to navigate dark ocean environments.
+**Hook (comparison with something familiar):** Unlike us, crabs don't need eyes to navigate.
+**Why chosen:** Challenges the viewer to think about senses differently.
 
 ## Script
-The hidden mouth inside a moray eel. They have a special secondary set of jaws deep inside their throat. When food gets close, these pharyngeal jaws launch forward. They grab the prey and drag it straight into the esophagus. Can you imagine having a second set of jaws in your throat?
+Crabs possess eyes, but they often navigate dark environments using other senses. Many crab species are active at night, relying on specialized sensory adaptations. They frequently use their antennae to map surroundings in low-light conditions. These animals integrate touch and chemical signals with vision. Do you know why?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Nature is pretty wild. Imagine trying to eat lunch with a second mouth helping you out!
+It is wild how they map the entire sea floor just by feeling and tasting their way around.
 
 ## Question
-Can you imagine having a second set of jaws in your throat?
+If you were in total darkness, would you prefer using touch or smell to find your way?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] The hidden mouth inside a moray eel.  ->  https://pixabay.com/videos/id-254703/
-2. [exact] They have a special secondary set of jaws deep inside their throat.  ->  https://pixabay.com/videos/id-126189/
-3. [exact] When food gets close, these pharyngeal jaws launch forward.  ->  https://pixabay.com/videos/id-126190/
-4. [generic_by_design] They grab the prey and drag it straight into the esophagus.  ->  https://pixabay.com/videos/id-211375/
-5. [generic_by_design] Can you imagine having a second set of jaws in your throat?  ->  https://pixabay.com/videos/id-31722/
+1. [exact] Crabs possess eyes, but they often navigate dark environments using other senses.  ->  https://pixabay.com/videos/id-74154/
+2. [exact] Many crab species are active at night, relying on specialized sensory adaptations.  ->  https://pixabay.com/videos/id-7239/
+3. [generic_by_design] They frequently use their antennae to map surroundings in low-light conditions.  ->  https://pixabay.com/videos/id-176303/
+4. [exact] These animals integrate touch and chemical signals with vision. Do you know why?  ->  https://pixabay.com/videos/id-85214/
