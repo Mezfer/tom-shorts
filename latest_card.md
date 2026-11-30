@@ -1,24 +1,25 @@
-# Crabs Use More Than Just Sight To Navigate
+# The Cuttlefish Eye's Unique W-Shaped Pupil
 
-https://youtube.com/shorts/BghmuiOgdVA  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/AsK23v-gM8g  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Many crab species are strictly nocturnal and rely on their antennae to navigate dark ocean environments.
-**Hook (comparison with something familiar):** Unlike us, crabs don't need eyes to navigate.
-**Why chosen:** Challenges the viewer to think about senses differently.
+**Idea:** Cuttlefish possess W-shaped pupils that help them perceive high-contrast edges in low light.
+**Hook (gradual reveal of an anatomical secret):** Look closely at the cuttlefish's pupil.
+**Why chosen:** Macro shots of eyes are naturally engaging and mysterious.
 
 ## Script
-Crabs possess eyes, but they often navigate dark environments using other senses. Many crab species are active at night, relying on specialized sensory adaptations. They frequently use their antennae to map surroundings in low-light conditions. These animals integrate touch and chemical signals with vision. Do you know why?
+Look closely at the cuttlefish's pupil. It often forms a W-shape to manage light intensity. This structure may assist with depth perception and contrast. Some suggest this shape helps process complex visual information. Have you ever seen an eye shaped like this before?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is wild how they map the entire sea floor just by feeling and tasting their way around.
+Cuttlefish use W-shaped pupils to spot high-contrast edges in low light! What ocean creature should Tom cover next?
 
 ## Question
-If you were in total darkness, would you prefer using touch or smell to find your way?
+Have you ever seen an animal with W-shaped pupils before?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Crabs possess eyes, but they often navigate dark environments using other senses.  ->  https://pixabay.com/videos/id-74154/
-2. [exact] Many crab species are active at night, relying on specialized sensory adaptations.  ->  https://pixabay.com/videos/id-7239/
-3. [generic_by_design] They frequently use their antennae to map surroundings in low-light conditions.  ->  https://pixabay.com/videos/id-176303/
-4. [exact] These animals integrate touch and chemical signals with vision. Do you know why?  ->  https://pixabay.com/videos/id-85214/
+1. [exact] Look closely at the cuttlefish's pupil.  ->  https://pixabay.com/videos/id-277228/
+2. [exact] It often forms a W-shape to manage light intensity.  ->  https://pixabay.com/videos/id-277223/
+3. [exact] This structure may assist with depth perception and contrast.  ->  https://pixabay.com/videos/id-277225/
+4. [exact] Some suggest this shape helps process complex visual information.  ->  https://pixabay.com/videos/id-277226/
+5. [generic_by_design] Have you ever seen an eye shaped like this before?  ->  https://pixabay.com/videos/id-259355/
