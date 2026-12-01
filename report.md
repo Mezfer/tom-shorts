@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-01T01:50:54Z
+Updated: 2026-12-01T07:50:20Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 101 | measured (at least 2 days old): 97
+Videos logged: 102 | measured (at least 2 days old): 97
 
 ## By Hook type
 
@@ -10,14 +10,14 @@ Videos logged: 101 | measured (at least 2 days old): 97
 |---|---|---|---|---|
 | surprising result first, then the reason | 5 | 614 | n/a | n/a |
 | comparison between two animals | 3 | 610 | n/a | n/a |
-| curiosity-raising science question | 8 | 582 | n/a | n/a |
+| curiosity-raising science question | 8 | 583 | n/a | n/a |
 | survival problem and a strange solution | 11 | 534 | n/a | n/a |
 | unexpected ability | 18 | 499 | n/a | n/a |
 | behavior that looks impossible | 11 | 476 | n/a | n/a |
 | gradual reveal of an anatomical secret | 13 | 458 | n/a | n/a |
 | comparison with something familiar | 14 | 386 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
-| true fact that is hard to believe | 8 | 204 | n/a | n/a |
+| true fact that is hard to believe | 8 | 205 | n/a | n/a |
 
 ## By Animal
 
@@ -27,9 +27,9 @@ Videos logged: 101 | measured (at least 2 days old): 97
 | squid (too few to conclude) | 1 | 928 | n/a | n/a |
 | whale shark (too few to conclude) | 2 | 898 | n/a | n/a |
 | manta ray (too few to conclude) | 1 | 862 | n/a | n/a |
-| stingray | 5 | 790 | n/a | n/a |
+| stingray | 5 | 791 | n/a | n/a |
 | sea lion | 4 | 724 | n/a | n/a |
-| seal | 5 | 694 | n/a | n/a |
+| seal | 5 | 695 | n/a | n/a |
 | nudibranch (too few to conclude) | 2 | 630 | n/a | n/a |
 | dolphin | 6 | 621 | n/a | n/a |
 | hermit crab (too few to conclude) | 2 | 550 | n/a | n/a |
@@ -42,7 +42,7 @@ Videos logged: 101 | measured (at least 2 days old): 97
 | octopus | 3 | 422 | n/a | n/a |
 | starfish | 6 | 419 | n/a | n/a |
 | clownfish | 3 | 393 | n/a | n/a |
-| sea anemone | 6 | 386 | n/a | n/a |
+| sea anemone | 6 | 387 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 | seahorse | 3 | 231 | n/a | n/a |
 | humpback whale (too few to conclude) | 2 | 230 | n/a | n/a |
@@ -59,7 +59,7 @@ Videos logged: 101 | measured (at least 2 days old): 97
 |---|---|---|---|---|
 | Biggest Animals In The Sea | 4 | 698 | n/a | n/a |
 | Ocean Survival Battles | 3 | 690 | n/a | n/a |
-| Scary-Looking But Surprising (too few to conclude) | 2 | 660 | n/a | n/a |
+| Scary-Looking But Surprising (too few to conclude) | 2 | 661 | n/a | n/a |
 | Sea Abilities That Sound Fake | 70 | 457 | n/a | n/a |
 | Strangest Hunting Tricks | 10 | 425 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |

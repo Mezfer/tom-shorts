@@ -1,24 +1,25 @@
-# The Surprising Diet of Green Sea Turtles
+# Sea Lions Demonstrate Rhythmic Entrainment
 
-https://youtube.com/shorts/yPhi1Pl0kWk  |  slot: clear_fact  |  series: Scary-Looking But Surprising
+https://youtube.com/shorts/NBXR7QRy2B8  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Green sea turtles are herbivorous as adults, using their serrated jaw to eat seagrass and algae.
-**Hook (common mistake and its correction):** This famous sea turtle is actually a vegetarian.
-**Why chosen:** Challenges a common assumption with a clear, surprising fact.
+**Idea:** Sea lions have the ability to time their movements to a beat, making them one of the few mammals capable of rhythm.
+**Hook (behavior that looks impossible):** This sea lion has a better sense of rhythm.
+**Why chosen:** It is a charming and surprising behavior that contrasts with typical wild animals.
 
 ## Script
-Green sea turtles are often considered primarily herbivorous adults. While hatchlings are omnivorous, adults shift their habits. Adults mostly use serrated jaws to graze on seagrass. Can they occasionally consume small invertebrates as adults?
+This sea lion appears to synchronize movements with a beat. Research suggests some sea lions can track an external tempo. While many mammals struggle, sea lions show rhythmic sensitivity. They can adjust their movements to match auditory pulses. Could you keep a beat as well as this sea lion?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is fascinating how their diet changes as they grow. Nature is full of surprises!
+I never expected a sea lion to have such a great sense of timing. Which other animals do you think have a hidden musical talent?
 
 ## Question
-Does it surprise you that these turtles eat seagrass instead of fish?
+Could you keep a beat as well as this sea lion?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Green sea turtles are often considered primarily herbivorous adults.  ->  https://pixabay.com/videos/id-112874/
-2. [generic_by_design] While hatchlings are omnivorous, adults shift their habits.  ->  https://pixabay.com/videos/id-25909/
-3. [exact] Adults mostly use serrated jaws to graze on seagrass.  ->  https://pixabay.com/videos/id-120390/
-4. [exact] Can they occasionally consume small invertebrates as adults?  ->  https://pixabay.com/videos/id-161578/
+1. [exact] This sea lion appears to synchronize movements with a beat.  ->  https://pixabay.com/videos/id-139245/
+2. [exact] Research suggests some sea lions can track an external tempo.  ->  https://pixabay.com/videos/id-139248/
+3. [generic_by_design] While many mammals struggle, sea lions show rhythmic sensitivity.  ->  https://pixabay.com/videos/id-67436/
+4. [exact] They can adjust their movements to match auditory pulses.  ->  https://pixabay.com/videos/id-139246/
+5. [exact] Could you keep a beat as well as this sea lion?  ->  https://pixabay.com/videos/id-136355/
