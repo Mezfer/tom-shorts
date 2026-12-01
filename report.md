@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-11-30T03:01:12Z
+Updated: 2026-12-01T01:50:54Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 100 | measured (at least 2 days old): 95
+Videos logged: 101 | measured (at least 2 days old): 97
 
 ## By Hook type
 
@@ -12,10 +12,10 @@ Videos logged: 100 | measured (at least 2 days old): 95
 | comparison between two animals | 3 | 610 | n/a | n/a |
 | curiosity-raising science question | 8 | 582 | n/a | n/a |
 | survival problem and a strange solution | 11 | 534 | n/a | n/a |
-| unexpected ability | 18 | 498 | n/a | n/a |
+| unexpected ability | 18 | 499 | n/a | n/a |
 | behavior that looks impossible | 11 | 476 | n/a | n/a |
 | gradual reveal of an anatomical secret | 13 | 458 | n/a | n/a |
-| comparison with something familiar | 12 | 402 | n/a | n/a |
+| comparison with something familiar | 14 | 386 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 | true fact that is hard to believe | 8 | 204 | n/a | n/a |
 
@@ -28,10 +28,10 @@ Videos logged: 100 | measured (at least 2 days old): 95
 | whale shark (too few to conclude) | 2 | 898 | n/a | n/a |
 | manta ray (too few to conclude) | 1 | 862 | n/a | n/a |
 | stingray | 5 | 790 | n/a | n/a |
-| seal | 4 | 772 | n/a | n/a |
-| sea lion | 4 | 723 | n/a | n/a |
+| sea lion | 4 | 724 | n/a | n/a |
+| seal | 5 | 694 | n/a | n/a |
 | nudibranch (too few to conclude) | 2 | 630 | n/a | n/a |
-| dolphin | 6 | 620 | n/a | n/a |
+| dolphin | 6 | 621 | n/a | n/a |
 | hermit crab (too few to conclude) | 2 | 550 | n/a | n/a |
 | penguin | 4 | 547 | n/a | n/a |
 | sea turtle | 6 | 506 | n/a | n/a |
@@ -49,8 +49,8 @@ Videos logged: 100 | measured (at least 2 days old): 95
 | sea otter (too few to conclude) | 1 | 176 | n/a | n/a |
 | jellyfish | 6 | 155 | n/a | n/a |
 | sea urchin (too few to conclude) | 2 | 128 | n/a | n/a |
+| coral reef | 6 | 99 | n/a | n/a |
 | lionfish (too few to conclude) | 1 | 83 | n/a | n/a |
-| coral reef | 5 | 77 | n/a | n/a |
 | great white shark (too few to conclude) | 1 | 30 | n/a | n/a |
 
 ## By Series
@@ -60,25 +60,25 @@ Videos logged: 100 | measured (at least 2 days old): 95
 | Biggest Animals In The Sea | 4 | 698 | n/a | n/a |
 | Ocean Survival Battles | 3 | 690 | n/a | n/a |
 | Scary-Looking But Surprising (too few to conclude) | 2 | 660 | n/a | n/a |
-| Sea Abilities That Sound Fake | 69 | 458 | n/a | n/a |
+| Sea Abilities That Sound Fake | 70 | 457 | n/a | n/a |
 | Strangest Hunting Tricks | 10 | 425 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
-| Deep Ocean Secrets (too few to conclude) | 1 | 34 | n/a | n/a |
+| Deep Ocean Secrets (too few to conclude) | 2 | 121 | n/a | n/a |
 
 ## By Slot
 
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | behavior_story | 10 | 569 | n/a | n/a |
-| comparison_puzzle | 39 | 468 | n/a | n/a |
-| clear_fact | 40 | 453 | n/a | n/a |
+| comparison_puzzle | 40 | 461 | n/a | n/a |
+| clear_fact | 41 | 451 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 
 ## By Length
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 75 | 486 | n/a | n/a |
+| under 25s | 77 | 481 | n/a | n/a |
 | 25-35s | 20 | 374 | n/a | n/a |
 
 ## Best videos
