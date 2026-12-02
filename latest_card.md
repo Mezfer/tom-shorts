@@ -1,25 +1,25 @@
-# Sea Lions Demonstrate Rhythmic Entrainment
+# Starfish Regeneration Capabilities
 
-https://youtube.com/shorts/NBXR7QRy2B8  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/_TPtASGcP5A  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Sea lions have the ability to time their movements to a beat, making them one of the few mammals capable of rhythm.
-**Hook (behavior that looks impossible):** This sea lion has a better sense of rhythm.
-**Why chosen:** It is a charming and surprising behavior that contrasts with typical wild animals.
+**Idea:** Some species of starfish can regenerate an entire new body from a single severed arm.
+**Hook (unexpected ability):** A single severed starfish arm can grow an entire body.
+**Why chosen:** Sci-fi style regeneration capability grabs attention within 1 second.
 
 ## Script
-This sea lion appears to synchronize movements with a beat. Research suggests some sea lions can track an external tempo. While many mammals struggle, sea lions show rhythmic sensitivity. They can adjust their movements to match auditory pulses. Could you keep a beat as well as this sea lion?
+Some starfish can regenerate a full body from a severed arm, provided it includes part of the central disc. This happens because many starfish possess remarkable biological regeneration powers. They utilize cell differentiation to recover from severe injury. It is fascinating that the limb can rebuild the organism. Could you imagine if humans could regrow limbs like this?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-I never expected a sea lion to have such a great sense of timing. Which other animals do you think have a hidden musical talent?
+Starfish biology is honestly mind-blowing. Imagine being able to just grow back an entire body from a single arm!
 
 ## Question
-Could you keep a beat as well as this sea lion?
+Could you imagine if humans could regrow limbs like this?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] This sea lion appears to synchronize movements with a beat.  ->  https://pixabay.com/videos/id-139245/
-2. [exact] Research suggests some sea lions can track an external tempo.  ->  https://pixabay.com/videos/id-139248/
-3. [generic_by_design] While many mammals struggle, sea lions show rhythmic sensitivity.  ->  https://pixabay.com/videos/id-67436/
-4. [exact] They can adjust their movements to match auditory pulses.  ->  https://pixabay.com/videos/id-139246/
-5. [exact] Could you keep a beat as well as this sea lion?  ->  https://pixabay.com/videos/id-136355/
+1. [exact] Some starfish can regenerate a full body from a severed arm, provided it includes part of the central disc.  ->  https://pixabay.com/videos/id-350693/
+2. [generic_by_design] This happens because many starfish possess remarkable biological regeneration powers.  ->  https://pixabay.com/videos/id-155564/
+3. [generic_by_design] They utilize cell differentiation to recover from severe injury.  ->  https://pixabay.com/videos/id-382582/
+4. [generic_by_design] It is fascinating that the limb can rebuild the organism.  ->  https://pixabay.com/videos/id-58193/
+5. [generic_by_design] Could you imagine if humans could regrow limbs like this?  ->  https://pixabay.com/videos/id-213026/
