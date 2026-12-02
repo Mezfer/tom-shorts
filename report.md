@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-02T10:47:43Z
+Updated: 2026-12-02T14:46:33Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 104 | measured (at least 2 days old): 100
+Videos logged: 105 | measured (at least 2 days old): 100
 
 ## By Hook type
 
