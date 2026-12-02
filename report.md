@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-02T07:38:25Z
+Updated: 2026-12-02T10:47:43Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 103 | measured (at least 2 days old): 100
+Videos logged: 104 | measured (at least 2 days old): 100
 
 ## By Hook type
 
@@ -37,7 +37,7 @@ Videos logged: 103 | measured (at least 2 days old): 100
 | sea turtle | 6 | 506 | n/a | n/a |
 | lobster (too few to conclude) | 2 | 500 | n/a | n/a |
 | blue whale (too few to conclude) | 2 | 498 | n/a | n/a |
-| cuttlefish | 5 | 469 | n/a | n/a |
+| cuttlefish | 5 | 470 | n/a | n/a |
 | crab | 5 | 446 | n/a | n/a |
 | octopus | 3 | 422 | n/a | n/a |
 | starfish | 6 | 419 | n/a | n/a |

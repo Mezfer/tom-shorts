@@ -1,25 +1,25 @@
-# Starfish Regeneration Capabilities
+# The Hidden Sonar Inside A Dolphin's Head
 
-https://youtube.com/shorts/_TPtASGcP5A  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/-T3q91l4tk4  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Some species of starfish can regenerate an entire new body from a single severed arm.
-**Hook (unexpected ability):** A single severed starfish arm can grow an entire body.
-**Why chosen:** Sci-fi style regeneration capability grabs attention within 1 second.
+**Idea:** Dolphins have a specialized organ called a melon located in their forehead that focuses sound waves for echolocation.
+**Hook (gradual reveal of an anatomical secret):** The bump on a dolphin's head is not just fat.
+**Why chosen:** Provides an answer to an anatomical detail everyone notices but ignores.
 
 ## Script
-Some starfish can regenerate a full body from a severed arm, provided it includes part of the central disc. This happens because many starfish possess remarkable biological regeneration powers. They utilize cell differentiation to recover from severe injury. It is fascinating that the limb can rebuild the organism. Could you imagine if humans could regrow limbs like this?
+The bump on a dolphin's head is not just fat. It is actually a specialized organ called a melon. This organ acts like a biological lens. It focuses sound waves to help the dolphin use echolocation. Could you imagine seeing the world through sound instead of sight?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Starfish biology is honestly mind-blowing. Imagine being able to just grow back an entire body from a single arm!
+It's amazing how much biological machinery is packed into such a small space. Nature's engineering is truly impressive!
 
 ## Question
-Could you imagine if humans could regrow limbs like this?
+Could you imagine seeing the world through sound instead of sight?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Some starfish can regenerate a full body from a severed arm, provided it includes part of the central disc.  ->  https://pixabay.com/videos/id-350693/
-2. [generic_by_design] This happens because many starfish possess remarkable biological regeneration powers.  ->  https://pixabay.com/videos/id-155564/
-3. [generic_by_design] They utilize cell differentiation to recover from severe injury.  ->  https://pixabay.com/videos/id-382582/
-4. [generic_by_design] It is fascinating that the limb can rebuild the organism.  ->  https://pixabay.com/videos/id-58193/
-5. [generic_by_design] Could you imagine if humans could regrow limbs like this?  ->  https://pixabay.com/videos/id-213026/
+1. [exact] The bump on a dolphin's head is not just fat.  ->  https://pixabay.com/videos/id-110317/
+2. [exact] It is actually a specialized organ called a melon.  ->  https://pixabay.com/videos/id-30970/
+3. [generic_by_design] This organ acts like a biological lens.  ->  https://pixabay.com/videos/id-230317/
+4. [exact] It focuses sound waves to help the dolphin use echolocation.  ->  https://pixabay.com/videos/id-149766/
+5. [generic_by_design] Could you imagine seeing the world through sound instead of sight?  ->  https://pixabay.com/videos/id-13252/
