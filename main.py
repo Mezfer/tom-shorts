@@ -529,14 +529,48 @@ def match_level(hit, animal):
     return "none"
 
 
+def _pexels_hits(query, per_page=30):
+    """Optional second source of real footage (free key: PEXELS_VIDEO_KEY). Normalised to the Pixabay hit shape."""
+    key = os.environ.get("PEXELS_VIDEO_KEY")
+    if not key:
+        return []
+    try:
+        r = requests.get("https://api.pexels.com/videos/search",
+                         params={"query": query, "per_page": per_page, "orientation": "portrait"},
+                         headers={"Authorization": key}, timeout=30)
+        r.raise_for_status()
+        videos = r.json().get("videos", [])
+    except Exception as e:
+        print("  pexels search failed:", repr(e)[:100])
+        return []
+    out = []
+    for v in videos:
+        files = [f for f in (v.get("video_files") or [])
+                 if f.get("link") and (f.get("width") or 0) <= 1920 and "mp4" in str(f.get("file_type", "mp4"))]
+        if not files:
+            continue
+        f = min(files, key=lambda f: abs((f.get("width") or 0) - 1080))
+        slug = (v.get("url") or "").rstrip("/").split("/")[-1].lower()
+        tags = " ".join(w for w in re.sub(r"[^a-z]+", " ", slug).split() if w not in ("pexels", "video"))
+        out.append({"id": "px" + str(v.get("id")), "tags": tags, "type": "film", "source": "pexels",
+                    "pageURL": v.get("url", ""),
+                    "videos": {"medium": {"url": f["link"], "width": f.get("width"), "thumbnail": v.get("image")}}})
+    return out
+
+
+def stock_search(query, per_page=40):
+    """Pixabay films (+ Pexels when a key is set)."""
+    r = requests.get("https://pixabay.com/api/videos/",
+                     params={"key": STOCK_KEY, "q": query, "per_page": per_page, "safesearch": "true",
+                             "video_type": "film"}, timeout=30)
+    r.raise_for_status()
+    return list(r.json().get("hits", [])) + _pexels_hits(query)
+
+
 def footage_count(animal, used):
     if animal in _footage_cache:
         return _footage_cache[animal]
-    r = requests.get("https://pixabay.com/api/videos/",
-                     params={"key": STOCK_KEY, "q": animal, "per_page": 50, "safesearch": "true", "video_type": "film"},
-                     timeout=30)
-    r.raise_for_status()
-    hits = [h for h in r.json().get("hits", []) if str(h.get("id")) not in used]
+    hits = [h for h in stock_search(animal, 50) if str(h.get("id")) not in used]
     levels = [match_level(h, animal) for h in hits]
     _hits_cache[animal] = [h for h, lv in zip(hits, levels) if lv == "exact"]
     _footage_cache[animal] = (levels.count("exact"), levels.count("family"))
@@ -755,7 +789,7 @@ def make_script_smart(safe=False):
             if ok is not None:
                 idea["footage"]["verified"] = ok
                 print(f"      clips that clearly show the {idea['animal']}: {ok}")
-            if ok is None or ok >= 2:
+            if ok is None or ok >= 1:
                 idea["footage_k"] = min(ok if ok is not None else exact, 5)
                 chosen.append(idea)
         if len(chosen) >= 3:
@@ -969,13 +1003,7 @@ def _download(url, path, tries=5):
 def find_clip(query, i, used, animal=None):
     """Download a clip for scene i. With `animal`, ONLY clips whose tags name that animal are used.
     Returns (path, info) or (None, None). info keeps the source page and licence of the clip."""
-    r = requests.get(
-        "https://pixabay.com/api/videos/",
-        params={"key": STOCK_KEY, "q": query, "per_page": 40, "safesearch": "true", "video_type": "film"},
-        timeout=30,
-    )
-    r.raise_for_status()
-    hits = [h for h in r.json().get("hits", []) if str(h.get("id")) not in used and not is_fake(h)]
+    hits = [h for h in stock_search(query, 40) if str(h.get("id")) not in used and not is_fake(h)]
     random.shuffle(hits)
     verified = "tags_only"
     if animal and VISION_CHECK:
@@ -1013,7 +1041,8 @@ def find_clip(query, i, used, animal=None):
         with open(USED_CLIPS, "a", encoding="utf-8") as f:
             f.write(str(h["id"]) + "\n")
         return path, {"clip_id": str(h["id"]), "page_url": h.get("pageURL", ""),
-                      "license": "Pixabay Content License", "query_used": query, "verified": verified}
+                      "license": "Pexels License" if h.get("source") == "pexels" else "Pixabay Content License",
+                      "query_used": query, "verified": verified}
     return None, None
 
 
