@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-03T15:16:41Z
+Updated: 2026-12-03T21:13:42Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 106 | measured (at least 2 days old): 102
+Videos logged: 107 | measured (at least 2 days old): 102
 
 ## By Hook type
 
@@ -86,7 +86,7 @@ Videos logged: 106 | measured (at least 2 days old): 102
 
 - 1126 views: The Moray Eel Has Hidden Throat Jaws (gradual reveal of an anatomical secret)
 - 1114 views: Dolphins Sleep With One Eye Open (unexpected ability)
-- 1099 views: The Seal Is A Living Survival Battery (comparison with something familiar)
+- 1100 views: The Seal Is A Living Survival Battery (comparison with something familiar)
 - 1071 views: The Blue Whale Is Huge But Cannot Swallow A Basketball ()
 - 1052 views: How Penguins Process Seawater (curiosity-raising science question)
 
