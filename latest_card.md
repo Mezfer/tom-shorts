@@ -1,25 +1,25 @@
-# Jellyfish Lineages Predate Dinosaurs
+# Most Octopuses Can Squeeze Through Tiny Gaps
 
-https://youtube.com/shorts/8mY2CFpnDrc  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/PmC5h7BmTQ8  |  slot: behavior_story  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Jellyfish have inhabited the Earth's oceans for over 500 million years, making them older than dinosaurs.
-**Hook (true fact that is hard to believe):** Jellyfish have been around longer than the dinosaurs.
-**Why chosen:** Comparing an animal to dinosaurs is the gold standard for establishing 'ancient' status in a viewer's mind.
+**Idea:** An octopus can fit through narrow openings because it lacks a skeleton.
+**Hook (behavior that looks impossible):** This animal can fit through any gap larger than its beak.
+**Why chosen:** The 'impossible' look of an octopus liquefying its body to fit through gaps is highly engaging.
 
 ## Script
-Jellyfish-like creatures have existed longer than dinosaurs. Some lineages have inhabited our oceans for about 500 million years. These groups survived multiple major mass extinctions. Most thrive without a brain or heart. What trait do you think helped them persist for so long?
+Most octopuses fit through almost any gap larger than their beak. Watching them slip into tiny pipes looks almost impossible. Many species excel at escaping because they lack internal bones. For these soft bodies, that tough beak is the main rigid part. Could you escape a room through a tiny pipe?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is mind-blowing that these simple creatures outlasted so much history without even having a brain. What do you think is their secret to survival?
+It is amazing how a creature that size can just vanish into a small hole. Imagine having no bones at all!
 
 ## Question
-How do you think they have managed to persist for so long?
+Could you escape a room through a tiny pipe?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Jellyfish-like creatures have existed longer than dinosaurs.  ->  https://pixabay.com/videos/id-15063/
-2. [exact] Some lineages have inhabited our oceans for about 500 million years.  ->  https://pixabay.com/videos/id-213617/
-3. [generic_by_design] These groups survived multiple major mass extinctions.  ->  https://pixabay.com/videos/id-201422/
-4. [exact] Most thrive without a brain or heart.  ->  https://pixabay.com/videos/id-216582/
-5. [exact] What trait do you think helped them persist for so long?  ->  https://pixabay.com/videos/id-85686/
+1. [exact] Most octopuses fit through almost any gap larger than their beak.  ->  https://pixabay.com/videos/id-152482/
+2. [generic_by_design] Watching them slip into tiny pipes looks almost impossible.  ->  https://pixabay.com/videos/id-42882/
+3. [generic_by_design] Many species excel at escaping because they lack internal bones.  ->  https://pixabay.com/videos/id-347595/
+4. [generic_by_design] For these soft bodies, that tough beak is the main rigid part.  ->  https://pixabay.com/videos/id-219415/
+5. [generic_by_design] Could you escape a room through a tiny pipe?  ->  https://pixabay.com/videos/id-51585/
