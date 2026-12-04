@@ -1,25 +1,25 @@
-# Sea Anemones Go To War
+# Crabs Can Regenerate Lost Limbs
 
-https://youtube.com/shorts/lytm-G29GlM  |  slot: comparison_puzzle  |  series: Ocean Survival Battles
+https://youtube.com/shorts/EhPwqZ_1uLk  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Some sea anemones engage in physical combat using specialized stinging tentacles called acrorhagi to defend their territory.
-**Hook (behavior that looks impossible):** Sea anemones go to war.
-**Why chosen:** Personifying sedentary animals as 'warriors' creates high visual curiosity.
+**Idea:** Some crabs can grow back entire lost limbs during their molting process.
+**Hook (unexpected ability):** This animal can regrow an entire arm from scratch.
+**Why chosen:** Regeneration is a fascinating topic that feels almost supernatural.
 
 ## Script
-Sea anemones go to war. These soft creatures actually fight over territory. They use special stinging tentacles called acrorhagi to attack. It is shocking to see them turn against their own kind. Would you have guessed they were so aggressive?
+Many crabs can regrow lost limbs over time. If a crab loses a limb, it is not necessarily gone forever. A limb bud often develops, gradually forming a new appendage. The limb typically completes its growth across several molting cycles. Could you imagine healing from an injury just by shedding your skin?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is wild to think these look like simple plants but act like tiny soldiers. Nature is full of surprises!
+It is wild how efficient nature is when it comes to self-repair. Would you want the ability to regrow limbs like a crab?
 
 ## Question
-Would you have guessed they were so aggressive?
+Could you imagine healing from an injury just by shedding your skin?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Sea anemones go to war.  ->  https://pixabay.com/videos/id-263034/
-2. [exact] These soft creatures actually fight over territory.  ->  https://pixabay.com/videos/id-263033/
-3. [exact] They use special stinging tentacles called acrorhagi to attack.  ->  https://pixabay.com/videos/id-273754/
-4. [exact] It is shocking to see them turn against their own kind.  ->  https://pixabay.com/videos/id-263046/
-5. [generic_by_design] Would you have guessed they were so aggressive?  ->  https://pixabay.com/videos/id-160404/
+1. [exact] Many crabs can regrow lost limbs over time.  ->  https://pixabay.com/videos/id-171799/
+2. [exact] If a crab loses a limb, it is not necessarily gone forever.  ->  https://pixabay.com/videos/id-50479/
+3. [exact] A limb bud often develops, gradually forming a new appendage.  ->  https://pixabay.com/videos/id-78535/
+4. [exact] The limb typically completes its growth across several molting cycles.  ->  https://pixabay.com/videos/id-86012/
+5. [generic_by_design] Could you imagine healing from an injury just by shedding your skin?  ->  https://pixabay.com/videos/id-123273/
