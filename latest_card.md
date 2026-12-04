@@ -1,25 +1,25 @@
-# Crabs Can Regenerate Lost Limbs
+# The Whale Shark's Mysterious Tiny Teeth
 
-https://youtube.com/shorts/EhPwqZ_1uLk  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/lwob8-UuYpM  |  slot: comparison_puzzle  |  series: Biggest Animals In The Sea
 
-**Idea:** Some crabs can grow back entire lost limbs during their molting process.
-**Hook (unexpected ability):** This animal can regrow an entire arm from scratch.
-**Why chosen:** Regeneration is a fascinating topic that feels almost supernatural.
+**Idea:** Whale sharks have thousands of tiny, non-functional teeth called dermal denticles lining their mouths, but they filter feed instead.
+**Hook (gradual reveal of an anatomical secret):** Does the world's biggest fish have teeth?
+**Why chosen:** It contradicts the assumption that 'teeth' means 'eating'.
 
 ## Script
-Many crabs can regrow lost limbs over time. If a crab loses a limb, it is not necessarily gone forever. A limb bud often develops, gradually forming a new appendage. The limb typically completes its growth across several molting cycles. Could you imagine healing from an injury just by shedding your skin?
+Does the world's biggest fish have teeth? You might expect a giant to have a dangerous bite. Look closely at its mouth. There are thousands of tiny teeth, but they are not used for feeding. They filter feed instead, so what is the purpose of these teeth?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is wild how efficient nature is when it comes to self-repair. Would you want the ability to regrow limbs like a crab?
+Nature is full of strange leftovers! It is wild that the biggest fish in the sea ignores its own thousands of teeth to filter tiny plankton instead.
 
 ## Question
-Could you imagine healing from an injury just by shedding your skin?
+If these teeth are useless, why do you think they evolved to have them?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Many crabs can regrow lost limbs over time.  ->  https://pixabay.com/videos/id-171799/
-2. [exact] If a crab loses a limb, it is not necessarily gone forever.  ->  https://pixabay.com/videos/id-50479/
-3. [exact] A limb bud often develops, gradually forming a new appendage.  ->  https://pixabay.com/videos/id-78535/
-4. [exact] The limb typically completes its growth across several molting cycles.  ->  https://pixabay.com/videos/id-86012/
-5. [generic_by_design] Could you imagine healing from an injury just by shedding your skin?  ->  https://pixabay.com/videos/id-123273/
+1. [exact] Does the world's biggest fish have teeth?  ->  https://pixabay.com/videos/id-32451/
+2. [generic_by_design] You might expect a giant to have a dangerous bite.  ->  https://pixabay.com/videos/id-67430/
+3. [generic_by_design] Look closely at its mouth.  ->  https://pixabay.com/videos/id-258241/
+4. [generic_by_design] There are thousands of tiny teeth, but they are not used for feeding.  ->  https://pixabay.com/videos/id-156142/
+5. [generic_by_design] They filter feed instead, so what is the purpose of these teeth?  ->  https://pixabay.com/videos/id-210804/
