@@ -1,25 +1,24 @@
-# The Whale Shark's Mysterious Tiny Teeth
+# Tiny Coral Polyps Build Underwater Cities
 
-https://youtube.com/shorts/lwob8-UuYpM  |  slot: comparison_puzzle  |  series: Biggest Animals In The Sea
+https://youtube.com/shorts/sNgW9jtE9rs  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Whale sharks have thousands of tiny, non-functional teeth called dermal denticles lining their mouths, but they filter feed instead.
-**Hook (gradual reveal of an anatomical secret):** Does the world's biggest fish have teeth?
-**Why chosen:** It contradicts the assumption that 'teeth' means 'eating'.
+**Idea:** Coral colonies grow by secreting calcium carbonate, creating the complex structures that support 25% of all marine life despite covering less than 1% of the seafloor.
+**Hook (comparison with something familiar):** The smallest builder creates the biggest structures.
+**Why chosen:** The contrast between the tiny animal and giant reef is strong.
 
 ## Script
-Does the world's biggest fish have teeth? You might expect a giant to have a dangerous bite. Look closely at its mouth. There are thousands of tiny teeth, but they are not used for feeding. They filter feed instead, so what is the purpose of these teeth?
+Small polyps create massive underwater structures. These polyps secrete limestone to form their homes. Reefs cover approximately one percent of the seafloor. Yet, reefs support an estimated 25 percent of marine species. Could they disappear?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Nature is full of strange leftovers! It is wild that the biggest fish in the sea ignores its own thousands of teeth to filter tiny plankton instead.
+It is amazing how such tiny creatures shape the entire landscape of our oceans.
 
 ## Question
-If these teeth are useless, why do you think they evolved to have them?
+Can you imagine a city built entirely by tiny animals?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Does the world's biggest fish have teeth?  ->  https://pixabay.com/videos/id-32451/
-2. [generic_by_design] You might expect a giant to have a dangerous bite.  ->  https://pixabay.com/videos/id-67430/
-3. [generic_by_design] Look closely at its mouth.  ->  https://pixabay.com/videos/id-258241/
-4. [generic_by_design] There are thousands of tiny teeth, but they are not used for feeding.  ->  https://pixabay.com/videos/id-156142/
-5. [generic_by_design] They filter feed instead, so what is the purpose of these teeth?  ->  https://pixabay.com/videos/id-210804/
+1. [exact] Small polyps create massive underwater structures.  ->  https://pixabay.com/videos/id-263235/
+2. [exact] These polyps secrete limestone to form their homes.  ->  https://pixabay.com/videos/id-207990/
+3. [generic_by_design] Reefs cover approximately one percent of the seafloor.  ->  https://pixabay.com/videos/id-49247/
+4. [generic_by_design] Yet, reefs support an estimated 25 percent of marine species. Could they disappear?  ->  https://pixabay.com/videos/id-5270/

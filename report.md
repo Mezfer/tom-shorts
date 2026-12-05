@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-04T20:43:42Z
+Updated: 2026-12-05T00:00:17Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 109 | measured (at least 2 days old): 105
+Videos logged: 110 | measured (at least 2 days old): 105
 
 ## By Hook type
 
@@ -32,7 +32,7 @@ Videos logged: 109 | measured (at least 2 days old): 105
 | sea lion | 5 | 781 | n/a | n/a |
 | seal | 5 | 696 | n/a | n/a |
 | nudibranch (too few to conclude) | 2 | 630 | n/a | n/a |
-| dolphin | 7 | 560 | n/a | n/a |
+| dolphin | 7 | 561 | n/a | n/a |
 | hermit crab (too few to conclude) | 2 | 550 | n/a | n/a |
 | penguin | 4 | 547 | n/a | n/a |
 | starfish | 7 | 503 | n/a | n/a |
@@ -43,7 +43,7 @@ Videos logged: 109 | measured (at least 2 days old): 105
 | crab | 5 | 446 | n/a | n/a |
 | octopus | 3 | 422 | n/a | n/a |
 | clownfish | 3 | 394 | n/a | n/a |
-| sea anemone | 6 | 387 | n/a | n/a |
+| sea anemone | 6 | 388 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 | seahorse | 3 | 231 | n/a | n/a |
 | humpback whale (too few to conclude) | 2 | 230 | n/a | n/a |
