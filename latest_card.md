@@ -1,25 +1,25 @@
-# The Sea Lion Ribcage That Collapses On Purpose
+# Leatherback Sea Turtles Are Massive
 
-https://youtube.com/shorts/ayu0TGFj6Po  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/i0wBvrBYx5I  |  slot: comparison_puzzle  |  series: Biggest Animals In The Sea
 
-**Idea:** Sea lions have the ability to collapse their rib cages to withstand immense pressure at depth.
-**Hook (behavior that looks impossible):** Why the sea lion's ribs collapse on purpose.
-**Why chosen:** Sounds dangerous and impossible, grabbing attention immediately.
+**Idea:** Leatherback sea turtles grow to be the size of a small car, yet feed almost exclusively on jellyfish.
+**Hook (comparison between two animals):** A turtle the size of a car?
+**Why chosen:** Scale comparison is highly effective for thumbnail and retention.
 
 ## Script
-Why the sea lion's ribs collapse on purpose. As they dive deep, the pressure becomes intense enough to crush most things. But the sea lion avoids injury by letting its rib cage fold inward. It is anatomy that bends under pressure instead of breaking. Could your own skeleton handle that kind of weight?
+Ever seen a truly massive sea turtle? Meet the leatherback sea turtle. Some reach lengths comparable to a small vehicle. Surprisingly, they feed almost exclusively on jellyfish. Can you imagine growing that large on such watery meals?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Nature has some wild ways to deal with extreme pressure. Imagine if our lungs could just fold up like that during a deep dive!
+It is wild how much energy these gentle giants need to keep moving despite their simple diet.
 
 ## Question
-Could your own skeleton handle that kind of weight?
+Could you imagine staying full after eating only jellyfish?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Why the sea lion's ribs collapse on purpose.  ->  https://pixabay.com/videos/id-139250/
-2. [generic_by_design] As they dive deep, the pressure becomes intense enough to crush most things.  ->  https://pixabay.com/videos/id-380450/
-3. [exact] But the sea lion avoids injury by letting its rib cage fold inward.  ->  https://pixabay.com/videos/id-136352/
-4. [exact] It is anatomy that bends under pressure instead of breaking.  ->  https://pixabay.com/videos/id-134260/
-5. [exact] Could your own skeleton handle that kind of weight?  ->  https://pixabay.com/videos/id-136351/
+1. [exact] Ever seen a truly massive sea turtle?  ->  https://pixabay.com/videos/id-140295/
+2. [exact] Meet the leatherback sea turtle.  ->  https://pixabay.com/videos/id-273312/
+3. [exact] Some reach lengths comparable to a small vehicle.  ->  https://pixabay.com/videos/id-19052/
+4. [exact] Surprisingly, they feed almost exclusively on jellyfish.  ->  https://pixabay.com/videos/id-31909/
+5. [exact] Can you imagine growing that large on such watery meals?  ->  https://pixabay.com/videos/id-223713/
