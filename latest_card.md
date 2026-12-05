@@ -1,24 +1,25 @@
-# Tiny Coral Polyps Build Underwater Cities
+# The Sea Lion Ribcage That Collapses On Purpose
 
-https://youtube.com/shorts/sNgW9jtE9rs  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/ayu0TGFj6Po  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Coral colonies grow by secreting calcium carbonate, creating the complex structures that support 25% of all marine life despite covering less than 1% of the seafloor.
-**Hook (comparison with something familiar):** The smallest builder creates the biggest structures.
-**Why chosen:** The contrast between the tiny animal and giant reef is strong.
+**Idea:** Sea lions have the ability to collapse their rib cages to withstand immense pressure at depth.
+**Hook (behavior that looks impossible):** Why the sea lion's ribs collapse on purpose.
+**Why chosen:** Sounds dangerous and impossible, grabbing attention immediately.
 
 ## Script
-Small polyps create massive underwater structures. These polyps secrete limestone to form their homes. Reefs cover approximately one percent of the seafloor. Yet, reefs support an estimated 25 percent of marine species. Could they disappear?
+Why the sea lion's ribs collapse on purpose. As they dive deep, the pressure becomes intense enough to crush most things. But the sea lion avoids injury by letting its rib cage fold inward. It is anatomy that bends under pressure instead of breaking. Could your own skeleton handle that kind of weight?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is amazing how such tiny creatures shape the entire landscape of our oceans.
+Nature has some wild ways to deal with extreme pressure. Imagine if our lungs could just fold up like that during a deep dive!
 
 ## Question
-Can you imagine a city built entirely by tiny animals?
+Could your own skeleton handle that kind of weight?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Small polyps create massive underwater structures.  ->  https://pixabay.com/videos/id-263235/
-2. [exact] These polyps secrete limestone to form their homes.  ->  https://pixabay.com/videos/id-207990/
-3. [generic_by_design] Reefs cover approximately one percent of the seafloor.  ->  https://pixabay.com/videos/id-49247/
-4. [generic_by_design] Yet, reefs support an estimated 25 percent of marine species. Could they disappear?  ->  https://pixabay.com/videos/id-5270/
+1. [exact] Why the sea lion's ribs collapse on purpose.  ->  https://pixabay.com/videos/id-139250/
+2. [generic_by_design] As they dive deep, the pressure becomes intense enough to crush most things.  ->  https://pixabay.com/videos/id-380450/
+3. [exact] But the sea lion avoids injury by letting its rib cage fold inward.  ->  https://pixabay.com/videos/id-136352/
+4. [exact] It is anatomy that bends under pressure instead of breaking.  ->  https://pixabay.com/videos/id-134260/
+5. [exact] Could your own skeleton handle that kind of weight?  ->  https://pixabay.com/videos/id-136351/
