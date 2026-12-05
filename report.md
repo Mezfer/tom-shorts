@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-05T20:21:53Z
+Updated: 2026-12-05T23:21:19Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 112 | measured (at least 2 days old): 106
+Videos logged: 113 | measured (at least 2 days old): 107
 
 ## By Hook type
 
@@ -12,8 +12,8 @@ Videos logged: 112 | measured (at least 2 days old): 106
 | comparison between two animals | 3 | 610 | n/a | n/a |
 | curiosity-raising science question | 8 | 584 | n/a | n/a |
 | survival problem and a strange solution | 11 | 534 | n/a | n/a |
+| behavior that looks impossible | 14 | 528 | n/a | n/a |
 | unexpected ability | 19 | 526 | n/a | n/a |
-| behavior that looks impossible | 13 | 492 | n/a | n/a |
 | gradual reveal of an anatomical secret | 16 | 475 | n/a | n/a |
 | comparison with something familiar | 15 | 385 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
@@ -28,7 +28,7 @@ Videos logged: 112 | measured (at least 2 days old): 106
 | squid (too few to conclude) | 1 | 930 | n/a | n/a |
 | whale shark (too few to conclude) | 2 | 898 | n/a | n/a |
 | manta ray (too few to conclude) | 1 | 862 | n/a | n/a |
-| stingray | 5 | 794 | n/a | n/a |
+| stingray | 5 | 795 | n/a | n/a |
 | sea lion | 5 | 782 | n/a | n/a |
 | seal | 5 | 696 | n/a | n/a |
 | nudibranch (too few to conclude) | 2 | 630 | n/a | n/a |
@@ -38,11 +38,11 @@ Videos logged: 112 | measured (at least 2 days old): 106
 | starfish | 7 | 503 | n/a | n/a |
 | lobster (too few to conclude) | 2 | 500 | n/a | n/a |
 | blue whale (too few to conclude) | 2 | 498 | n/a | n/a |
+| sea anemone | 7 | 474 | n/a | n/a |
 | cuttlefish | 5 | 471 | n/a | n/a |
 | sea turtle | 7 | 457 | n/a | n/a |
 | crab | 5 | 446 | n/a | n/a |
 | clownfish | 3 | 394 | n/a | n/a |
-| sea anemone | 6 | 388 | n/a | n/a |
 | octopus | 4 | 352 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 | seahorse | 3 | 231 | n/a | n/a |
@@ -58,8 +58,8 @@ Videos logged: 112 | measured (at least 2 days old): 106
 
 | Series | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
+| Ocean Survival Battles | 4 | 765 | n/a | n/a |
 | Biggest Animals In The Sea | 4 | 698 | n/a | n/a |
-| Ocean Survival Battles | 3 | 691 | n/a | n/a |
 | Scary-Looking But Surprising | 3 | 498 | n/a | n/a |
 | Strangest Hunting Tricks | 11 | 480 | n/a | n/a |
 | Sea Abilities That Sound Fake | 77 | 458 | n/a | n/a |
@@ -71,7 +71,7 @@ Videos logged: 112 | measured (at least 2 days old): 106
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | behavior_story | 11 | 531 | n/a | n/a |
-| comparison_puzzle | 42 | 473 | n/a | n/a |
+| comparison_puzzle | 43 | 485 | n/a | n/a |
 | clear_fact | 47 | 456 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 
@@ -79,7 +79,7 @@ Videos logged: 112 | measured (at least 2 days old): 106
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 86 | 483 | n/a | n/a |
+| under 25s | 87 | 489 | n/a | n/a |
 | 25-35s | 20 | 374 | n/a | n/a |
 
 ## Best videos
