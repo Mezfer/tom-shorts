@@ -1,24 +1,25 @@
-# The Secret Hiding On A Starfish's Arm
+# Jellyfish Have No Heart Or Lungs
 
-https://youtube.com/shorts/gaZ2lXGZIH0  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/eqkOKlAVxSE  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Starfish possess eyespots at the tip of each arm that detect light and dark but not fine detail.
-**Hook (gradual reveal of an anatomical secret):** The secret hiding on a starfish's arm.
-**Why chosen:** Anatomical secrets are highly effective for short-form visual content.
+**Idea:** Jellyfish lack a brain, heart, or lungs, relying instead on a nerve net to sense the environment.
+**Hook (comparison with something familiar):** Imagine living without a brain or a heart.
+**Why chosen:** It challenges the viewer's definition of a living animal.
 
 ## Script
-The secret hiding on a starfish's arm. Look closely at the very end of each limb. You will find tiny spots acting as eyes. These eyespots detect light and dark, but not detail.
+Imagine living without a brain or a heart. It sounds impossible, but jellyfish function perfectly fine without them. They rely on a nerve net spread across their body. This network senses the environment instead of centralized organs. Could you imagine navigating your life using just a simple nerve net?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Imagine having eyes on your fingers instead of your face! How do you think that would change the way you see the world?
+It is wild to think about how these creatures thrive without any centralized organs at all. Nature is truly strange.
 
 ## Question
-If you were a starfish, would you want eyes on your fingertips?
+Could you imagine navigating your life using just a simple nerve net?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] The secret hiding on a starfish's arm.  ->  https://pixabay.com/videos/id-234721/
-2. [generic_by_design] Look closely at the very end of each limb.  ->  https://pixabay.com/videos/id-174400/
-3. [generic_by_design] You will find tiny spots acting as eyes.  ->  https://pixabay.com/videos/id-211374/
-4. [generic_by_design] These eyespots detect light and dark, but not detail.  ->  https://pixabay.com/videos/id-135658/
+1. [exact] Imagine living without a brain or a heart.  ->  https://pixabay.com/videos/id-385792/
+2. [exact] It sounds impossible, but jellyfish function perfectly fine without them.  ->  https://pixabay.com/videos/id-264272/
+3. [exact] They rely on a nerve net spread across their body.  ->  https://pixabay.com/videos/id-147384/
+4. [exact] This network senses the environment instead of centralized organs.  ->  https://pixabay.com/videos/id-218364/
+5. [exact] Could you imagine navigating your life using just a simple nerve net?  ->  https://pixabay.com/videos/id-158/
