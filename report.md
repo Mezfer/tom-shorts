@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-05T23:21:19Z
+Updated: 2026-12-06T02:49:56Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 113 | measured (at least 2 days old): 107
+Videos logged: 114 | measured (at least 2 days old): 107
 
 ## By Hook type
 
@@ -24,7 +24,7 @@ Videos logged: 113 | measured (at least 2 days old): 107
 
 | Animal | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| moray eel (too few to conclude) | 2 | 1073 | n/a | n/a |
+| moray eel (too few to conclude) | 2 | 1074 | n/a | n/a |
 | squid (too few to conclude) | 1 | 930 | n/a | n/a |
 | whale shark (too few to conclude) | 2 | 898 | n/a | n/a |
 | manta ray (too few to conclude) | 1 | 862 | n/a | n/a |

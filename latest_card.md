@@ -1,24 +1,24 @@
-# Stingrays Hunt With A Hidden Sixth Sense
+# The Secret Hiding On A Starfish's Arm
 
-https://youtube.com/shorts/mNBrm1qFY8E  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/gaZ2lXGZIH0  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Stingrays possess sensory organs called ampullae of Lorenzini that detect weak electrical fields produced by prey.
-**Hook (surprising result first, then the reason):** Stingrays can sense prey they cannot even see.
-**Why chosen:** It explains a hidden skill that feels like a superpower.
+**Idea:** Starfish possess eyespots at the tip of each arm that detect light and dark but not fine detail.
+**Hook (gradual reveal of an anatomical secret):** The secret hiding on a starfish's arm.
+**Why chosen:** Anatomical secrets are highly effective for short-form visual content.
 
 ## Script
-Stingrays can sense prey they cannot even see. Buried beneath the sand, crabs and small fish try to hide. But the stingray detects the electrical signals emitted by their hidden prey. This happens through sensory organs called ampullae of Lorenzini.
+The secret hiding on a starfish's arm. Look closely at the very end of each limb. You will find tiny spots acting as eyes. These eyespots detect light and dark, but not detail.
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is wild that they can hunt without needing to see their dinner at all. Nature is amazing.
+Imagine having eyes on your fingers instead of your face! How do you think that would change the way you see the world?
 
 ## Question
-If you were a stingray, would you trust your eyes or your electrical sense more?
+If you were a starfish, would you want eyes on your fingertips?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Stingrays can sense prey they cannot even see.  ->  https://pixabay.com/videos/id-16165/
-2. [generic_by_design] Buried beneath the sand, crabs and small fish try to hide.  ->  https://pixabay.com/videos/id-136997/
-3. [exact] But the stingray detects the electrical signals emitted by their hidden prey.  ->  https://pixabay.com/videos/id-5271/
-4. [generic_by_design] This happens through sensory organs called ampullae of Lorenzini.  ->  https://pixabay.com/videos/id-67424/
+1. [exact] The secret hiding on a starfish's arm.  ->  https://pixabay.com/videos/id-234721/
+2. [generic_by_design] Look closely at the very end of each limb.  ->  https://pixabay.com/videos/id-174400/
+3. [generic_by_design] You will find tiny spots acting as eyes.  ->  https://pixabay.com/videos/id-211374/
+4. [generic_by_design] These eyespots detect light and dark, but not detail.  ->  https://pixabay.com/videos/id-135658/
