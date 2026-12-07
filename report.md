@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-06T23:28:48Z
+Updated: 2026-12-07T02:56:27Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 116 | measured (at least 2 days old): 109
+Videos logged: 117 | measured (at least 2 days old): 110
 
 ## By Hook type
 
@@ -14,11 +14,11 @@ Videos logged: 116 | measured (at least 2 days old): 109
 | unexpected ability | 20 | 552 | n/a | n/a |
 | survival problem and a strange solution | 11 | 534 | n/a | n/a |
 | behavior that looks impossible | 14 | 529 | n/a | n/a |
-| gradual reveal of an anatomical secret | 17 | 516 | n/a | n/a |
-| comparison with something familiar | 15 | 385 | n/a | n/a |
+| gradual reveal of an anatomical secret | 17 | 517 | n/a | n/a |
+| comparison with something familiar | 16 | 404 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 | true fact that is hard to believe | 9 | 193 | n/a | n/a |
-| common mistake and its correction (too few to conclude) | 1 | 163 | n/a | n/a |
+| common mistake and its correction (too few to conclude) | 1 | 168 | n/a | n/a |
 
 ## By Animal
 
@@ -40,17 +40,17 @@ Videos logged: 116 | measured (at least 2 days old): 109
 | lobster (too few to conclude) | 2 | 500 | n/a | n/a |
 | blue whale (too few to conclude) | 2 | 498 | n/a | n/a |
 | sea anemone | 7 | 476 | n/a | n/a |
-| cuttlefish | 5 | 471 | n/a | n/a |
+| cuttlefish | 5 | 472 | n/a | n/a |
 | sea turtle | 7 | 458 | n/a | n/a |
 | clownfish | 3 | 394 | n/a | n/a |
 | octopus | 4 | 354 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 | seahorse | 3 | 231 | n/a | n/a |
 | humpback whale (too few to conclude) | 2 | 230 | n/a | n/a |
+| coral reef | 7 | 184 | n/a | n/a |
 | sea otter (too few to conclude) | 1 | 177 | n/a | n/a |
 | jellyfish | 7 | 146 | n/a | n/a |
 | sea urchin (too few to conclude) | 2 | 128 | n/a | n/a |
-| coral reef | 6 | 99 | n/a | n/a |
 | lionfish (too few to conclude) | 1 | 83 | n/a | n/a |
 | great white shark (too few to conclude) | 1 | 30 | n/a | n/a |
 
@@ -59,10 +59,10 @@ Videos logged: 116 | measured (at least 2 days old): 109
 | Series | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | Biggest Animals In The Sea | 5 | 794 | n/a | n/a |
-| Ocean Survival Battles | 4 | 768 | n/a | n/a |
-| Scary-Looking But Surprising | 3 | 500 | n/a | n/a |
+| Ocean Survival Battles | 4 | 769 | n/a | n/a |
+| Scary-Looking But Surprising | 3 | 501 | n/a | n/a |
 | Strangest Hunting Tricks | 11 | 480 | n/a | n/a |
-| Sea Abilities That Sound Fake | 78 | 465 | n/a | n/a |
+| Sea Abilities That Sound Fake | 79 | 468 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 | Deep Ocean Secrets (too few to conclude) | 2 | 123 | n/a | n/a |
 
@@ -71,7 +71,7 @@ Videos logged: 116 | measured (at least 2 days old): 109
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | behavior_story | 11 | 531 | n/a | n/a |
-| comparison_puzzle | 44 | 501 | n/a | n/a |
+| comparison_puzzle | 45 | 506 | n/a | n/a |
 | clear_fact | 48 | 468 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 
@@ -79,12 +79,12 @@ Videos logged: 116 | measured (at least 2 days old): 109
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 89 | 503 | n/a | n/a |
+| under 25s | 90 | 505 | n/a | n/a |
 | 25-35s | 20 | 374 | n/a | n/a |
 
 ## Best videos
 
-- 1179 views: The Whale Shark's Mysterious Tiny Teeth (gradual reveal of an anatomical secret)
+- 1181 views: The Whale Shark's Mysterious Tiny Teeth (gradual reveal of an anatomical secret)
 - 1126 views: The Moray Eel Has Hidden Throat Jaws (gradual reveal of an anatomical secret)
 - 1114 views: Dolphins Sleep With One Eye Open (unexpected ability)
 - 1104 views: The Seal Is A Living Survival Battery (comparison with something familiar)
