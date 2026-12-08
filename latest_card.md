@@ -1,24 +1,25 @@
-# Whale Sharks Have Natural Biological Fingerprints
+# The Ecological Impact Of Invasive Lionfish
 
-https://youtube.com/shorts/MK1xijiG-EI  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/80NSRnw8nEs  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** The pattern of white spots behind a whale shark's gills is unique to each individual, functioning like a human fingerprint.
-**Hook (comparison with something familiar):** A whale shark's spots are as unique as your fingerprints.
-**Why chosen:** Combines a familiar human concept with awe-inspiring footage of the ocean's largest fish.
+**Idea:** A single lionfish can reduce recruitment of native reef fish by approximately 79 percent.
+**Hook (true fact that is hard to believe):** One fish can destroy an entire reef.
+**Why chosen:** High-stakes impact and clear, startling statistic.
 
 ## Script
-A whale shark's spots are as unique as your fingerprints. The white spot pattern behind their gills is unique to each individual. To track them, researchers use starry sky algorithms adapted from astronomers. Would you ever guess star mapping tools could identify a shark?
+Invasive lionfish can significantly disrupt reef ecosystems. Meet the lionfish, a predator expanding its range. These invaders consume many native reef fish. They may reduce local fish recruitment by nearly 80 percent. Could this change the future of our oceans?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Astronomers helped marine biologists track whale sharks using their spot patterns! Follow for more wild sea facts.
+Nature is wild. It is scary how much one species can change an entire underwater environment so quickly.
 
 ## Question
-Would you ever guess star mapping tools could identify a shark?
+Do you think we can stop this spread?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] A whale shark's spots are as unique as your fingerprints.  ->  https://pixabay.com/videos/id-338283/
-2. [generic_by_design] The white spot pattern behind their gills is unique to each individual.  ->  https://pixabay.com/videos/id-1917/
-3. [generic_by_design] To track them, researchers use starry sky algorithms adapted from astronomers.  ->  https://pixabay.com/videos/id-293788/
-4. [generic_by_design] Would you ever guess star mapping tools could identify a shark?  ->  https://pixabay.com/videos/id-156152/
+1. [exact] Invasive lionfish can significantly disrupt reef ecosystems.  ->  https://pixabay.com/videos/id-227893/
+2. [exact] Meet the lionfish, a predator expanding its range.  ->  https://pixabay.com/videos/id-5664/
+3. [generic_by_design] These invaders consume many native reef fish.  ->  https://pixabay.com/videos/id-263791/
+4. [generic_by_design] They may reduce local fish recruitment by nearly 80 percent.  ->  https://pixabay.com/videos/id-365257/
+5. [generic_by_design] Could this change the future of our oceans?  ->  https://pixabay.com/videos/id-366850/
