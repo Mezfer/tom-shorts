@@ -1,25 +1,24 @@
-# Dolphins Stay Awake While Sleeping
+# Whale Sharks Have Natural Biological Fingerprints
 
-https://youtube.com/shorts/Fe2nMUMwHDs  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/MK1xijiG-EI  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Dolphins only sleep with half of their brain at a time to remain conscious enough to surface for air.
-**Hook (unexpected ability):** Dolphins never fully fall asleep.
-**Why chosen:** It addresses a fundamental human need—sleep—and twists it.
+**Idea:** The pattern of white spots behind a whale shark's gills is unique to each individual, functioning like a human fingerprint.
+**Hook (comparison with something familiar):** A whale shark's spots are as unique as your fingerprints.
+**Why chosen:** Combines a familiar human concept with awe-inspiring footage of the ocean's largest fish.
 
 ## Script
-Dolphins never fully fall asleep. They keep half of their brain awake to keep breathing. If they shut down completely, they would drown. This unihemispheric sleep lets them surface for air while resting. Could you manage with only half a brain active?
+A whale shark's spots are as unique as your fingerprints. The white spot pattern behind their gills is unique to each individual. To track them, researchers use starry sky algorithms adapted from astronomers. Would you ever guess star mapping tools could identify a shark?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Nature is pretty clever with these survival tricks. Imagine if we could do this to get some extra rest!
+Astronomers helped marine biologists track whale sharks using their spot patterns! Follow for more wild sea facts.
 
 ## Question
-Could you function well if only half your brain was asleep?
+Would you ever guess star mapping tools could identify a shark?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Dolphins never fully fall asleep.  ->  https://pixabay.com/videos/id-375458/
-2. [exact] They keep half of their brain awake to keep breathing.  ->  https://pixabay.com/videos/id-349298/
-3. [generic_by_design] If they shut down completely, they would drown.  ->  https://pixabay.com/videos/id-368688/
-4. [exact] This unihemispheric sleep lets them surface for air while resting.  ->  https://pixabay.com/videos/id-176210/
-5. [generic_by_design] Could you manage with only half a brain active?  ->  https://pixabay.com/videos/id-8016/
+1. [exact] A whale shark's spots are as unique as your fingerprints.  ->  https://pixabay.com/videos/id-338283/
+2. [generic_by_design] The white spot pattern behind their gills is unique to each individual.  ->  https://pixabay.com/videos/id-1917/
+3. [generic_by_design] To track them, researchers use starry sky algorithms adapted from astronomers.  ->  https://pixabay.com/videos/id-293788/
+4. [generic_by_design] Would you ever guess star mapping tools could identify a shark?  ->  https://pixabay.com/videos/id-156152/
