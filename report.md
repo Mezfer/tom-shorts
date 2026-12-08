@@ -1,38 +1,38 @@
 # Tom Facts performance report
 
-Updated: 2026-12-08T07:21:50Z
+Updated: 2026-12-08T23:31:05Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 120 | measured (at least 2 days old): 114
+Videos logged: 121 | measured (at least 2 days old): 116
 
 ## By Hook type
 
 | Hook type | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| comparison between two animals | 4 | 722 | n/a | n/a |
+| comparison between two animals | 4 | 725 | n/a | n/a |
 | surprising result first, then the reason | 6 | 679 | n/a | n/a |
 | curiosity-raising science question | 8 | 584 | n/a | n/a |
+| survival problem and a strange solution | 12 | 572 | n/a | n/a |
 | behavior that looks impossible | 15 | 565 | n/a | n/a |
 | unexpected ability | 20 | 552 | n/a | n/a |
 | gradual reveal of an anatomical secret | 18 | 548 | n/a | n/a |
-| survival problem and a strange solution | 11 | 534 | n/a | n/a |
-| comparison with something familiar | 16 | 404 | n/a | n/a |
+| comparison with something familiar | 17 | 440 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 | true fact that is hard to believe | 9 | 193 | n/a | n/a |
-| common mistake and its correction (too few to conclude) | 1 | 168 | n/a | n/a |
+| common mistake and its correction (too few to conclude) | 1 | 169 | n/a | n/a |
 
 ## By Animal
 
 | Animal | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | moray eel (too few to conclude) | 2 | 1074 | n/a | n/a |
-| whale shark | 3 | 1004 | n/a | n/a |
-| squid (too few to conclude) | 1 | 931 | n/a | n/a |
-| manta ray (too few to conclude) | 1 | 862 | n/a | n/a |
-| sea lion | 6 | 828 | n/a | n/a |
+| whale shark | 3 | 1006 | n/a | n/a |
+| squid (too few to conclude) | 1 | 933 | n/a | n/a |
+| manta ray (too few to conclude) | 1 | 867 | n/a | n/a |
+| sea lion | 6 | 829 | n/a | n/a |
 | stingray | 6 | 828 | n/a | n/a |
-| seal | 5 | 696 | n/a | n/a |
+| seal | 6 | 746 | n/a | n/a |
 | nudibranch (too few to conclude) | 2 | 630 | n/a | n/a |
-| starfish | 8 | 571 | n/a | n/a |
+| starfish | 8 | 572 | n/a | n/a |
 | dolphin | 7 | 561 | n/a | n/a |
 | hermit crab (too few to conclude) | 2 | 550 | n/a | n/a |
 | penguin | 4 | 548 | n/a | n/a |
@@ -45,11 +45,11 @@ Videos logged: 120 | measured (at least 2 days old): 114
 | clownfish | 3 | 394 | n/a | n/a |
 | octopus | 4 | 354 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
+| jellyfish | 8 | 253 | n/a | n/a |
 | seahorse | 3 | 231 | n/a | n/a |
 | humpback whale (too few to conclude) | 2 | 230 | n/a | n/a |
 | coral reef | 7 | 185 | n/a | n/a |
 | sea otter (too few to conclude) | 1 | 177 | n/a | n/a |
-| jellyfish | 7 | 146 | n/a | n/a |
 | sea urchin (too few to conclude) | 2 | 128 | n/a | n/a |
 | lionfish (too few to conclude) | 1 | 83 | n/a | n/a |
 | great white shark (too few to conclude) | 1 | 30 | n/a | n/a |
@@ -58,10 +58,10 @@ Videos logged: 120 | measured (at least 2 days old): 114
 
 | Series | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| Biggest Animals In The Sea | 6 | 844 | n/a | n/a |
+| Biggest Animals In The Sea | 6 | 846 | n/a | n/a |
 | Ocean Survival Battles | 4 | 771 | n/a | n/a |
-| Scary-Looking But Surprising | 3 | 501 | n/a | n/a |
-| Sea Abilities That Sound Fake | 82 | 489 | n/a | n/a |
+| Scary-Looking But Surprising | 3 | 502 | n/a | n/a |
+| Sea Abilities That Sound Fake | 84 | 501 | n/a | n/a |
 | Strangest Hunting Tricks | 11 | 480 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 | Deep Ocean Secrets (too few to conclude) | 2 | 124 | n/a | n/a |
@@ -70,8 +70,8 @@ Videos logged: 120 | measured (at least 2 days old): 114
 
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| behavior_story | 11 | 531 | n/a | n/a |
-| comparison_puzzle | 47 | 529 | n/a | n/a |
+| comparison_puzzle | 49 | 548 | n/a | n/a |
+| behavior_story | 11 | 532 | n/a | n/a |
 | clear_fact | 50 | 492 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 
@@ -79,15 +79,15 @@ Videos logged: 120 | measured (at least 2 days old): 114
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 94 | 528 | n/a | n/a |
+| under 25s | 96 | 538 | n/a | n/a |
 | 25-35s | 20 | 374 | n/a | n/a |
 
 ## Best videos
 
-- 1216 views: The Whale Shark's Mysterious Tiny Teeth (gradual reveal of an anatomical secret)
+- 1222 views: The Whale Shark's Mysterious Tiny Teeth (gradual reveal of an anatomical secret)
 - 1126 views: The Moray Eel Has Hidden Throat Jaws (gradual reveal of an anatomical secret)
 - 1114 views: Dolphins Sleep With One Eye Open (unexpected ability)
-- 1104 views: The Seal Is A Living Survival Battery (comparison with something familiar)
+- 1111 views: The Seal Is A Living Survival Battery (comparison with something familiar)
 - 1071 views: The Blue Whale Is Huge But Cannot Swallow A Basketball ()
 
 ## Weakest videos (reasons are hypotheses to check, not facts)
