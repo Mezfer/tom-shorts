@@ -1,25 +1,25 @@
-# The Sea Anemone Uses One Hole For Everything
+# Dolphins Stay Awake While Sleeping
 
-https://youtube.com/shorts/Few15xjQViE  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/Fe2nMUMwHDs  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Sea anemones possess a single opening that serves as both mouth and anus.
-**Hook (true fact that is hard to believe):** One hole, two jobs: the sea anemone's gut.
-**Why chosen:** The 'gross/weird' factor is highly engaging for Short audiences.
+**Idea:** Dolphins only sleep with half of their brain at a time to remain conscious enough to surface for air.
+**Hook (unexpected ability):** Dolphins never fully fall asleep.
+**Why chosen:** It addresses a fundamental human need—sleep—and twists it.
 
 ## Script
-One hole, two jobs: the sea anemone's gut. These creatures lack a separate path for waste. They swallow food through the same opening they use to expel it. It is a single digestive tract that handles dinner and leftovers. Could you imagine if your body worked the same way?
+Dolphins never fully fall asleep. They keep half of their brain awake to keep breathing. If they shut down completely, they would drown. This unihemispheric sleep lets them surface for air while resting. Could you manage with only half a brain active?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Nature definitely has some unique designs! Would you want to swap digestive systems with a sea anemone for a day?
+Nature is pretty clever with these survival tricks. Imagine if we could do this to get some extra rest!
 
 ## Question
-Could you imagine if your body worked the same way?
+Could you function well if only half your brain was asleep?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] One hole, two jobs: the sea anemone's gut.  ->  https://pixabay.com/videos/id-127717/
-2. [exact] These creatures lack a separate path for waste.  ->  https://pixabay.com/videos/id-390018/
-3. [exact] They swallow food through the same opening they use to expel it.  ->  https://pixabay.com/videos/id-216450/
-4. [exact] It is a single digestive tract that handles dinner and leftovers.  ->  https://pixabay.com/videos/id-216449/
-5. [exact] Could you imagine if your body worked the same way?  ->  https://pixabay.com/videos/id-136996/
+1. [exact] Dolphins never fully fall asleep.  ->  https://pixabay.com/videos/id-375458/
+2. [exact] They keep half of their brain awake to keep breathing.  ->  https://pixabay.com/videos/id-349298/
+3. [generic_by_design] If they shut down completely, they would drown.  ->  https://pixabay.com/videos/id-368688/
+4. [exact] This unihemispheric sleep lets them surface for air while resting.  ->  https://pixabay.com/videos/id-176210/
+5. [generic_by_design] Could you manage with only half a brain active?  ->  https://pixabay.com/videos/id-8016/
