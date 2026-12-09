@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-09T02:49:13Z
+Updated: 2026-12-09T06:13:14Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 122 | measured (at least 2 days old): 116
+Videos logged: 123 | measured (at least 2 days old): 117
 
 ## By Hook type
 
@@ -17,7 +17,7 @@ Videos logged: 122 | measured (at least 2 days old): 116
 | gradual reveal of an anatomical secret | 18 | 548 | n/a | n/a |
 | comparison with something familiar | 17 | 440 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
-| true fact that is hard to believe | 9 | 193 | n/a | n/a |
+| true fact that is hard to believe | 10 | 274 | n/a | n/a |
 | common mistake and its correction (too few to conclude) | 1 | 169 | n/a | n/a |
 
 ## By Animal
@@ -37,10 +37,10 @@ Videos logged: 122 | measured (at least 2 days old): 116
 | hermit crab (too few to conclude) | 2 | 550 | n/a | n/a |
 | penguin | 4 | 548 | n/a | n/a |
 | crab | 6 | 546 | n/a | n/a |
+| sea anemone | 8 | 543 | n/a | n/a |
 | sea turtle | 8 | 535 | n/a | n/a |
 | lobster (too few to conclude) | 2 | 500 | n/a | n/a |
 | blue whale (too few to conclude) | 2 | 498 | n/a | n/a |
-| sea anemone | 7 | 477 | n/a | n/a |
 | cuttlefish | 5 | 472 | n/a | n/a |
 | clownfish | 3 | 394 | n/a | n/a |
 | octopus | 4 | 354 | n/a | n/a |
@@ -60,8 +60,8 @@ Videos logged: 122 | measured (at least 2 days old): 116
 |---|---|---|---|---|
 | Biggest Animals In The Sea | 6 | 847 | n/a | n/a |
 | Ocean Survival Battles | 4 | 771 | n/a | n/a |
+| Sea Abilities That Sound Fake | 85 | 507 | n/a | n/a |
 | Scary-Looking But Surprising | 3 | 502 | n/a | n/a |
-| Sea Abilities That Sound Fake | 84 | 501 | n/a | n/a |
 | Strangest Hunting Tricks | 11 | 480 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 | Deep Ocean Secrets (too few to conclude) | 2 | 124 | n/a | n/a |
@@ -72,14 +72,14 @@ Videos logged: 122 | measured (at least 2 days old): 116
 |---|---|---|---|---|
 | comparison_puzzle | 49 | 548 | n/a | n/a |
 | behavior_story | 11 | 532 | n/a | n/a |
-| clear_fact | 50 | 492 | n/a | n/a |
+| clear_fact | 51 | 502 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 
 ## By Length
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 96 | 538 | n/a | n/a |
+| under 25s | 97 | 543 | n/a | n/a |
 | 25-35s | 20 | 374 | n/a | n/a |
 
 ## Best videos
