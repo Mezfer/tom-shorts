@@ -1,24 +1,25 @@
-# The Incredible Feeding Speed of Seahorses
+# The Pufferfish That Sculpts Sand Circles
 
-https://youtube.com/shorts/G7-1DiyObMA  |  slot: comparison_puzzle  |  series: Strangest Hunting Tricks
+https://youtube.com/shorts/DJIFAlDTBQg  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Seahorses use a pivot-feeding mechanism that allows them to accelerate their snout toward prey in less than one millisecond.
-**Hook (unexpected ability):** The fastest strike in the ocean isn't a shark.
-**Why chosen:** Challenges the perception of seahorses as slow, passive creatures.
+**Idea:** Male white-spotted pufferfish spend days sculpting intricate, geometric sand circles on the seafloor to attract females.
+**Hook (behavior that looks impossible):** This underwater crop circle wasn't made by aliens.
+**Why chosen:** The visual contrast between a tiny fish and a huge geometric structure creates instant curiosity.
 
 ## Script
-Many assume sharks are the fastest predators, but seahorses are surprisingly quick. These masters of stealth anchor themselves to seagrass, waiting patiently for prey. As ambush hunters, they remain motionless until a target drifts within range. They use a rapid pivot-feeding mechanism to snap their snouts toward prey. Can you believe their speed?
+This underwater crop circle wasn't made by aliens. Male white-spotted pufferfish spend days sculpting intricate, geometric patterns on the seafloor. They do this to attract mates. A small pufferfish can create patterns spanning several feet using its fins. Would you spend days building a house just to find a date?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Their pivot-feeding mechanism is so fast, the human eye can barely even register it happening. Nature is wild.
+It takes so much effort to build these, and he does it all just to impress a female. Nature is wild.
 
 ## Question
-Could you ever spot a strike that happens in under a millisecond?
+Would you spend days building a house just to find a date?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Many assume sharks are the fastest predators, but seahorses are surprisingly quick.  ->  https://pixabay.com/videos/id-32136/
-2. [exact] These masters of stealth anchor themselves to seagrass, waiting patiently for prey.  ->  https://pixabay.com/videos/id-245968/
-3. [generic_by_design] As ambush hunters, they remain motionless until a target drifts within range.  ->  https://pixabay.com/videos/id-166114/
-4. [generic_by_design] They use a rapid pivot-feeding mechanism to snap their snouts toward prey. Can you believe their speed?  ->  https://pixabay.com/videos/id-279814/
+1. [exact] This underwater crop circle wasn't made by aliens.  ->  https://pixabay.com/videos/id-28317/
+2. [exact] Male white-spotted pufferfish spend days sculpting intricate, geometric patterns on the seafloor.  ->  https://pixabay.com/videos/id-16779/
+3. [generic_by_design] They do this to attract mates.  ->  https://pixabay.com/videos/id-25903/
+4. [exact] A small pufferfish can create patterns spanning several feet using its fins.  ->  https://pixabay.com/videos/id-16850/
+5. [generic_by_design] Would you spend days building a house just to find a date?  ->  https://pixabay.com/videos/id-304019/

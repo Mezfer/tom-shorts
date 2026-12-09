@@ -1,14 +1,14 @@
 # Tom Facts performance report
 
-Updated: 2026-12-08T23:31:05Z
+Updated: 2026-12-09T02:49:13Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 121 | measured (at least 2 days old): 116
+Videos logged: 122 | measured (at least 2 days old): 116
 
 ## By Hook type
 
 | Hook type | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| comparison between two animals | 4 | 725 | n/a | n/a |
+| comparison between two animals | 4 | 726 | n/a | n/a |
 | surprising result first, then the reason | 6 | 679 | n/a | n/a |
 | curiosity-raising science question | 8 | 584 | n/a | n/a |
 | survival problem and a strange solution | 12 | 572 | n/a | n/a |
@@ -37,7 +37,7 @@ Videos logged: 121 | measured (at least 2 days old): 116
 | hermit crab (too few to conclude) | 2 | 550 | n/a | n/a |
 | penguin | 4 | 548 | n/a | n/a |
 | crab | 6 | 546 | n/a | n/a |
-| sea turtle | 8 | 534 | n/a | n/a |
+| sea turtle | 8 | 535 | n/a | n/a |
 | lobster (too few to conclude) | 2 | 500 | n/a | n/a |
 | blue whale (too few to conclude) | 2 | 498 | n/a | n/a |
 | sea anemone | 7 | 477 | n/a | n/a |
@@ -58,7 +58,7 @@ Videos logged: 121 | measured (at least 2 days old): 116
 
 | Series | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| Biggest Animals In The Sea | 6 | 846 | n/a | n/a |
+| Biggest Animals In The Sea | 6 | 847 | n/a | n/a |
 | Ocean Survival Battles | 4 | 771 | n/a | n/a |
 | Scary-Looking But Surprising | 3 | 502 | n/a | n/a |
 | Sea Abilities That Sound Fake | 84 | 501 | n/a | n/a |
