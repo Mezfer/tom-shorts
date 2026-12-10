@@ -1,25 +1,24 @@
-# Sea Lions Can Dive For Up To 20 Minutes
+# Orcas Are Actually The Largest Dolphins
 
-https://youtube.com/shorts/W3PcwtCeG6M  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/mGBtB8uzdAU  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Sea lions can hold their breath for up to 20 minutes during deep dives.
-**Hook (true fact that is hard to believe):** Think you can hold your breath? Try 20 minutes.
-**Why chosen:** Relatable physical challenge makes the feat feel more impressive.
+**Idea:** Orcas, or killer whales, are actually the largest species of dolphin.
+**Hook (common mistake and its correction):** Everything you know about killer whales is wrong.
+**Why chosen:** People love having their assumptions challenged.
 
 ## Script
-Think you can hold your breath? Some sea lions can stay submerged for up to 20 minutes. Most humans struggle to hold their breath for even one minute. Sea lions are capable of deep dives, reaching these durations occasionally. They possess biological adaptations to efficiently manage oxygen in their blood and muscles. Could you imagine staying underwater for that long?
+Everything you thought about killer whales might be wrong. Though often called whales, they belong to the order Cetacea. Taxonomically, their biology reveals a surprising classification. Orcas are technically the largest species of dolphin. Did you know that?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-I tried it for a minute and failed. 20 minutes is just unreal for a sea lion!
+It is wild that these giants are technically part of the dolphin family. Nature is full of surprises.
 
 ## Question
-How long can you hold your breath?
+Does knowing they are dolphins change how you see these predators?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Think you can hold your breath? Some sea lions can stay submerged for up to 20 minutes.  ->  https://pixabay.com/videos/id-131556/
-2. [generic_by_design] Most humans struggle to hold their breath for even one minute.  ->  https://pixabay.com/videos/id-314747/
-3. [exact] Sea lions are capable of deep dives, reaching these durations occasionally.  ->  https://pixabay.com/videos/id-134264/
-4. [exact] They possess biological adaptations to efficiently manage oxygen in their blood and muscles.  ->  https://pixabay.com/videos/id-220073/
-5. [exact] Could you imagine staying underwater for that long?  ->  https://pixabay.com/videos/id-261268/
+1. [exact] Everything you thought about killer whales might be wrong.  ->  https://pixabay.com/videos/id-110314/
+2. [generic_by_design] Though often called whales, they belong to the order Cetacea.  ->  https://pixabay.com/videos/id-228088/
+3. [exact] Taxonomically, their biology reveals a surprising classification.  ->  https://pixabay.com/videos/id-110312/
+4. [exact] Orcas are technically the largest species of dolphin. Did you know that?  ->  https://pixabay.com/videos/id-388021/
