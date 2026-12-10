@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-10T02:55:18Z
+Updated: 2026-12-10T07:00:16Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 124 | measured (at least 2 days old): 118
+Videos logged: 125 | measured (at least 2 days old): 119
 
 ## By Hook type
 
@@ -15,7 +15,7 @@ Videos logged: 124 | measured (at least 2 days old): 118
 | survival problem and a strange solution | 12 | 572 | n/a | n/a |
 | behavior that looks impossible | 15 | 566 | n/a | n/a |
 | gradual reveal of an anatomical secret | 18 | 549 | n/a | n/a |
-| comparison with something familiar | 17 | 440 | n/a | n/a |
+| comparison with something familiar | 18 | 445 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 | true fact that is hard to believe | 10 | 274 | n/a | n/a |
 | common mistake and its correction (too few to conclude) | 1 | 169 | n/a | n/a |
@@ -25,12 +25,12 @@ Videos logged: 124 | measured (at least 2 days old): 118
 | Animal | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | moray eel (too few to conclude) | 2 | 1074 | n/a | n/a |
-| whale shark | 3 | 1006 | n/a | n/a |
 | squid (too few to conclude) | 1 | 933 | n/a | n/a |
+| whale shark | 4 | 887 | n/a | n/a |
 | manta ray (too few to conclude) | 1 | 867 | n/a | n/a |
 | sea lion | 6 | 829 | n/a | n/a |
 | stingray | 6 | 828 | n/a | n/a |
-| seal | 6 | 746 | n/a | n/a |
+| seal | 6 | 747 | n/a | n/a |
 | nudibranch (too few to conclude) | 2 | 632 | n/a | n/a |
 | dolphin | 8 | 619 | n/a | n/a |
 | starfish | 8 | 572 | n/a | n/a |
@@ -59,8 +59,8 @@ Videos logged: 124 | measured (at least 2 days old): 118
 | Series | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | Biggest Animals In The Sea | 6 | 848 | n/a | n/a |
-| Ocean Survival Battles | 4 | 771 | n/a | n/a |
-| Sea Abilities That Sound Fake | 86 | 513 | n/a | n/a |
+| Ocean Survival Battles | 4 | 772 | n/a | n/a |
+| Sea Abilities That Sound Fake | 87 | 513 | n/a | n/a |
 | Scary-Looking But Surprising | 3 | 502 | n/a | n/a |
 | Strangest Hunting Tricks | 11 | 480 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
@@ -72,20 +72,20 @@ Videos logged: 124 | measured (at least 2 days old): 118
 |---|---|---|---|---|
 | comparison_puzzle | 49 | 548 | n/a | n/a |
 | behavior_story | 11 | 532 | n/a | n/a |
-| clear_fact | 52 | 512 | n/a | n/a |
+| clear_fact | 53 | 512 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 
 ## By Length
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 98 | 548 | n/a | n/a |
+| under 25s | 99 | 548 | n/a | n/a |
 | 25-35s | 20 | 374 | n/a | n/a |
 
 ## Best videos
 
 - 1223 views: The Whale Shark's Mysterious Tiny Teeth (gradual reveal of an anatomical secret)
-- 1126 views: The Moray Eel Has Hidden Throat Jaws (gradual reveal of an anatomical secret)
+- 1127 views: The Moray Eel Has Hidden Throat Jaws (gradual reveal of an anatomical secret)
 - 1114 views: Dolphins Sleep With One Eye Open (unexpected ability)
 - 1111 views: The Seal Is A Living Survival Battery (comparison with something familiar)
 - 1072 views: Leatherback Sea Turtles Are Massive (comparison between two animals)

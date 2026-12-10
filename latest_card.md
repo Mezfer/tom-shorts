@@ -1,24 +1,25 @@
-# Orcas Are Actually The Largest Dolphins
+# The Cuttlefish Can Physically Morph Its Skin Texture
 
-https://youtube.com/shorts/mGBtB8uzdAU  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/7XvJbFyUo8w  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Orcas, or killer whales, are actually the largest species of dolphin.
-**Hook (common mistake and its correction):** Everything you know about killer whales is wrong.
-**Why chosen:** People love having their assumptions challenged.
+**Idea:** Cuttlefish can alter the 3D texture of their skin in milliseconds using tiny muscular structures called papillae.
+**Hook (behavior that looks impossible):** This animal can morph its skin texture in seconds.
+**Why chosen:** Dynamic visual footage of physical transformation holds high retention.
 
 ## Script
-Everything you thought about killer whales might be wrong. Though often called whales, they belong to the order Cetacea. Taxonomically, their biology reveals a surprising classification. Orcas are technically the largest species of dolphin. Did you know that?
+This animal can morph its skin texture in seconds. They use tiny muscles called papillae to change their physical shape. They do not just change color, they actually grow bumps and spikes to blend in. It looks like they are becoming one with the rocks. Would you notice a cuttlefish if it turned into a rock right in front of you?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is wild that these giants are technically part of the dolphin family. Nature is full of surprises.
+It is wild how they can go from completely smooth to looking like a jagged rock in just a few milliseconds. Nature's best disguise artist!
 
 ## Question
-Does knowing they are dolphins change how you see these predators?
+Would you notice a cuttlefish if it turned into a rock right in front of you?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Everything you thought about killer whales might be wrong.  ->  https://pixabay.com/videos/id-110314/
-2. [generic_by_design] Though often called whales, they belong to the order Cetacea.  ->  https://pixabay.com/videos/id-228088/
-3. [exact] Taxonomically, their biology reveals a surprising classification.  ->  https://pixabay.com/videos/id-110312/
-4. [exact] Orcas are technically the largest species of dolphin. Did you know that?  ->  https://pixabay.com/videos/id-388021/
+1. [exact] This animal can morph its skin texture in seconds.  ->  https://pixabay.com/videos/id-277222/
+2. [exact] They use tiny muscles called papillae to change their physical shape.  ->  https://pixabay.com/videos/id-277230/
+3. [exact] They do not just change color, they actually grow bumps and spikes to blend in.  ->  https://pixabay.com/videos/id-381013/
+4. [generic_by_design] It looks like they are becoming one with the rocks.  ->  https://pixabay.com/videos/id-15333/
+5. [generic_by_design] Would you notice a cuttlefish if it turned into a rock right in front of you?  ->  https://pixabay.com/videos/id-368699/
