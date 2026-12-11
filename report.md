@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-11T05:48:18Z
+Updated: 2026-12-11T08:43:32Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 127 | measured (at least 2 days old): 122
+Videos logged: 128 | measured (at least 2 days old): 123
 
 ## By Hook type
 
@@ -16,8 +16,8 @@ Videos logged: 127 | measured (at least 2 days old): 122
 | survival problem and a strange solution | 12 | 573 | n/a | n/a |
 | gradual reveal of an anatomical secret | 18 | 549 | n/a | n/a |
 | comparison with something familiar | 18 | 446 | n/a | n/a |
+| true fact that is hard to believe | 12 | 353 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
-| true fact that is hard to believe | 11 | 294 | n/a | n/a |
 | common mistake and its correction (too few to conclude) | 1 | 169 | n/a | n/a |
 
 ## By Animal
@@ -29,7 +29,7 @@ Videos logged: 127 | measured (at least 2 days old): 122
 | squid (too few to conclude) | 1 | 933 | n/a | n/a |
 | whale shark | 4 | 890 | n/a | n/a |
 | manta ray (too few to conclude) | 1 | 867 | n/a | n/a |
-| sea lion | 6 | 829 | n/a | n/a |
+| sea lion | 7 | 854 | n/a | n/a |
 | stingray | 6 | 828 | n/a | n/a |
 | seal | 6 | 747 | n/a | n/a |
 | nudibranch (too few to conclude) | 2 | 632 | n/a | n/a |
@@ -62,7 +62,7 @@ Videos logged: 127 | measured (at least 2 days old): 122
 | Biggest Animals In The Sea | 6 | 848 | n/a | n/a |
 | Ocean Survival Battles | 4 | 772 | n/a | n/a |
 | Strangest Hunting Tricks | 12 | 524 | n/a | n/a |
-| Sea Abilities That Sound Fake | 89 | 519 | n/a | n/a |
+| Sea Abilities That Sound Fake | 90 | 524 | n/a | n/a |
 | Scary-Looking But Surprising | 3 | 502 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 | Deep Ocean Secrets (too few to conclude) | 2 | 124 | n/a | n/a |
@@ -73,14 +73,14 @@ Videos logged: 127 | measured (at least 2 days old): 122
 |---|---|---|---|---|
 | comparison_puzzle | 50 | 558 | n/a | n/a |
 | behavior_story | 11 | 532 | n/a | n/a |
-| clear_fact | 55 | 521 | n/a | n/a |
+| clear_fact | 56 | 529 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 
 ## By Length
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 102 | 557 | n/a | n/a |
+| under 25s | 103 | 561 | n/a | n/a |
 | 25-35s | 20 | 374 | n/a | n/a |
 
 ## Best videos

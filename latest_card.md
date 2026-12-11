@@ -1,24 +1,25 @@
-# This Beautiful Sea Slug Is Actually Toxic
+# The Oxygen Secret Of Deep-Diving Seals
 
-https://youtube.com/shorts/HynSlaXi--Q  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/DXmQdwMtzpo  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Nudibranchs are shell-less mollusks that often derive toxins from their diet of sponges and hydroids.
-**Hook (true fact that is hard to believe):** This beautiful sea slug is actually toxic.
-**Why chosen:** Visual beauty combined with an 'avoid me' warning creates interest.
+**Idea:** Seals have a special blood protein that allows them to store more oxygen than land mammals, enabling long dives.
+**Hook (survival problem and a strange solution):** Seals have a hidden superpower in their blood.
+**Why chosen:** It connects a common observation (diving) to an invisible internal biological process.
 
 ## Script
-This beautiful sea slug is actually toxic. Nudibranchs are shell-less mollusks that steal toxins from their prey. They munch on sponges and hydroids to build up a chemical defense. Those bright, flashy colors are a warning to stay away.
+Seals possess incredible adaptations for deep-sea survival. Staying submerged for long periods is a major physiological challenge. Many species store extra oxygen using high concentrations of hemoglobin. This allows them to carry significantly more oxygen than land mammals. Could you imagine having extra oxygen stored right in your veins?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Nature's warning labels are pretty effective, aren't they? That neon color is basically a giant 'do not touch' sign.
+Nature's engineering is incredible. That specific blood protein makes all the difference for these deep divers.
 
 ## Question
-Would you eat something that turns your meal into poison?
+If you could have a biological upgrade to help you survive, what would you choose?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] This beautiful sea slug is actually toxic.  ->  https://pixabay.com/videos/id-24265/
-2. [exact] Nudibranchs are shell-less mollusks that steal toxins from their prey.  ->  https://pixabay.com/videos/id-24128/
-3. [generic_by_design] They munch on sponges and hydroids to build up a chemical defense.  ->  https://pixabay.com/videos/id-51594/
-4. [generic_by_design] Those bright, flashy colors are a warning to stay away.  ->  https://pixabay.com/videos/id-155553/
+1. [exact] Seals possess incredible adaptations for deep-sea survival.  ->  https://pixabay.com/videos/id-140080/
+2. [generic_by_design] Staying submerged for long periods is a major physiological challenge.  ->  https://pixabay.com/videos/id-338123/
+3. [exact] Many species store extra oxygen using high concentrations of hemoglobin.  ->  https://pixabay.com/videos/id-81163/
+4. [exact] This allows them to carry significantly more oxygen than land mammals.  ->  https://pixabay.com/videos/id-3344/
+5. [exact] Could you imagine having extra oxygen stored right in your veins?  ->  https://pixabay.com/videos/id-289882/
