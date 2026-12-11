@@ -1,25 +1,24 @@
-# An Octopus Uses Three Hearts And Copper-Based Blood
+# This Beautiful Sea Slug Is Actually Toxic
 
-https://youtube.com/shorts/K2OHVbarvKs  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/HynSlaXi--Q  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** An octopus relies on three hearts to pump copper-based blue blood throughout its entire body.
-**Hook (gradual reveal of an anatomical secret):** Why an octopus pumps blue blood with three hearts.
-**Why chosen:** Clear anatomical revelation that makes a familiar animal sound wonderfully strange.
+**Idea:** Nudibranchs are shell-less mollusks that often derive toxins from their diet of sponges and hydroids.
+**Hook (true fact that is hard to believe):** This beautiful sea slug is actually toxic.
+**Why chosen:** Visual beauty combined with an 'avoid me' warning creates interest.
 
 ## Script
-An octopus uses three hearts to circulate its unique blood. Its body relies on copper proteins to transport oxygen. This copper turns its oxygenated blood a vivid blue. Two hearts pump blood to the gills, while one powers the body. Would you want blue blood with three hearts?
+This beautiful sea slug is actually toxic. Nudibranchs are shell-less mollusks that steal toxins from their prey. They munch on sponges and hydroids to build up a chemical defense. Those bright, flashy colors are a warning to stay away.
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Three hearts and copper blood sound like an alien feature! Subscribe to Tom Facts for more wild ocean trivia.
+Nature's warning labels are pretty effective, aren't they? That neon color is basically a giant 'do not touch' sign.
 
 ## Question
-Would you trade red blood for three hearts and blue blood?
+Would you eat something that turns your meal into poison?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] An octopus uses three hearts to circulate its unique blood.  ->  https://pixabay.com/videos/id-1198/
-2. [generic_by_design] Its body relies on copper proteins to transport oxygen.  ->  https://pixabay.com/videos/id-150720/
-3. [generic_by_design] This copper turns its oxygenated blood a vivid blue.  ->  https://pixabay.com/videos/id-67358/
-4. [generic_by_design] Two hearts pump blood to the gills, while one powers the body.  ->  https://pixabay.com/videos/id-323227/
-5. [generic_by_design] Would you want blue blood with three hearts?  ->  https://pixabay.com/videos/id-276522/
+1. [exact] This beautiful sea slug is actually toxic.  ->  https://pixabay.com/videos/id-24265/
+2. [exact] Nudibranchs are shell-less mollusks that steal toxins from their prey.  ->  https://pixabay.com/videos/id-24128/
+3. [generic_by_design] They munch on sponges and hydroids to build up a chemical defense.  ->  https://pixabay.com/videos/id-51594/
+4. [generic_by_design] Those bright, flashy colors are a warning to stay away.  ->  https://pixabay.com/videos/id-155553/
