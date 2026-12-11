@@ -1,14 +1,14 @@
 # Tom Facts performance report
 
-Updated: 2026-12-11T08:43:32Z
+Updated: 2026-12-11T11:17:35Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 128 | measured (at least 2 days old): 123
+Videos logged: 129 | measured (at least 2 days old): 123
 
 ## By Hook type
 
 | Hook type | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| comparison between two animals | 4 | 727 | n/a | n/a |
+| comparison between two animals | 4 | 728 | n/a | n/a |
 | surprising result first, then the reason | 6 | 679 | n/a | n/a |
 | unexpected ability | 22 | 595 | n/a | n/a |
 | behavior that looks impossible | 16 | 591 | n/a | n/a |
@@ -16,7 +16,7 @@ Videos logged: 128 | measured (at least 2 days old): 123
 | survival problem and a strange solution | 12 | 573 | n/a | n/a |
 | gradual reveal of an anatomical secret | 18 | 549 | n/a | n/a |
 | comparison with something familiar | 18 | 446 | n/a | n/a |
-| true fact that is hard to believe | 12 | 353 | n/a | n/a |
+| true fact that is hard to believe | 12 | 354 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 | common mistake and its correction (too few to conclude) | 1 | 169 | n/a | n/a |
 
@@ -25,7 +25,7 @@ Videos logged: 128 | measured (at least 2 days old): 123
 | Animal | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | moray eel (too few to conclude) | 2 | 1074 | n/a | n/a |
-| pufferfish (too few to conclude) | 1 | 964 | n/a | n/a |
+| pufferfish (too few to conclude) | 1 | 965 | n/a | n/a |
 | squid (too few to conclude) | 1 | 933 | n/a | n/a |
 | whale shark | 4 | 890 | n/a | n/a |
 | manta ray (too few to conclude) | 1 | 867 | n/a | n/a |
@@ -51,7 +51,7 @@ Videos logged: 128 | measured (at least 2 days old): 123
 | jellyfish | 8 | 253 | n/a | n/a |
 | humpback whale (too few to conclude) | 2 | 230 | n/a | n/a |
 | coral reef | 7 | 185 | n/a | n/a |
-| sea otter (too few to conclude) | 1 | 177 | n/a | n/a |
+| sea otter (too few to conclude) | 1 | 178 | n/a | n/a |
 | sea urchin (too few to conclude) | 2 | 128 | n/a | n/a |
 | great white shark (too few to conclude) | 1 | 30 | n/a | n/a |
 
@@ -59,7 +59,7 @@ Videos logged: 128 | measured (at least 2 days old): 123
 
 | Series | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| Biggest Animals In The Sea | 6 | 848 | n/a | n/a |
+| Biggest Animals In The Sea | 6 | 849 | n/a | n/a |
 | Ocean Survival Battles | 4 | 772 | n/a | n/a |
 | Strangest Hunting Tricks | 12 | 524 | n/a | n/a |
 | Sea Abilities That Sound Fake | 90 | 524 | n/a | n/a |
@@ -89,7 +89,7 @@ Videos logged: 128 | measured (at least 2 days old): 123
 - 1127 views: The Moray Eel Has Hidden Throat Jaws (gradual reveal of an anatomical secret)
 - 1114 views: Dolphins Sleep With One Eye Open (unexpected ability)
 - 1111 views: The Seal Is A Living Survival Battery (comparison with something familiar)
-- 1074 views: Leatherback Sea Turtles Are Massive (comparison between two animals)
+- 1077 views: Leatherback Sea Turtles Are Massive (comparison between two animals)
 
 ## Weakest videos (reasons are hypotheses to check, not facts)
 

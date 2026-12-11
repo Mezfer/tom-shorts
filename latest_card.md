@@ -1,25 +1,25 @@
-# The Oxygen Secret Of Deep-Diving Seals
+# The Fastest Swimming Bird Underwater
 
-https://youtube.com/shorts/DXmQdwMtzpo  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/uTPVaTekuGs  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Seals have a special blood protein that allows them to store more oxygen than land mammals, enabling long dives.
-**Hook (survival problem and a strange solution):** Seals have a hidden superpower in their blood.
-**Why chosen:** It connects a common observation (diving) to an invisible internal biological process.
+**Idea:** Gentoo penguins can reach underwater swimming speeds of up to 22 miles per hour, making them the fastest diving birds.
+**Hook (unexpected ability):** Gentoo penguins swim faster than sprint cyclists.
+**Why chosen:** Sharp contrast between awkward land waddling and extreme underwater speed.
 
 ## Script
-Seals possess incredible adaptations for deep-sea survival. Staying submerged for long periods is a major physiological challenge. Many species store extra oxygen using high concentrations of hemoglobin. This allows them to carry significantly more oxygen than land mammals. Could you imagine having extra oxygen stored right in your veins?
+Gentoo penguins are incredible speed demons underwater. On land they waddle, but underwater they practically fly. They can reach swimming speeds of about twenty-two miles per hour. That makes them the fastest swimming birds in the ocean. Could you outswim a Gentoo penguin?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Nature's engineering is incredible. That specific blood protein makes all the difference for these deep divers.
+Gentoo penguins can reach underwater speeds of up to 22 mph! Subscribe for more ocean facts.
 
 ## Question
-If you could have a biological upgrade to help you survive, what would you choose?
+Could you outswim a Gentoo penguin moving at 22 miles per hour?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Seals possess incredible adaptations for deep-sea survival.  ->  https://pixabay.com/videos/id-140080/
-2. [generic_by_design] Staying submerged for long periods is a major physiological challenge.  ->  https://pixabay.com/videos/id-338123/
-3. [exact] Many species store extra oxygen using high concentrations of hemoglobin.  ->  https://pixabay.com/videos/id-81163/
-4. [exact] This allows them to carry significantly more oxygen than land mammals.  ->  https://pixabay.com/videos/id-3344/
-5. [exact] Could you imagine having extra oxygen stored right in your veins?  ->  https://pixabay.com/videos/id-289882/
+1. [exact] Gentoo penguins are incredible speed demons underwater.  ->  https://pixabay.com/videos/id-185273/
+2. [exact] On land they waddle, but underwater they practically fly.  ->  https://pixabay.com/videos/id-379722/
+3. [exact] They can reach swimming speeds of about twenty-two miles per hour.  ->  https://pixabay.com/videos/id-114413/
+4. [exact] That makes them the fastest swimming birds in the ocean.  ->  https://pixabay.com/videos/id-127477/
+5. [generic_by_design] Could you outswim a Gentoo penguin?  ->  https://pixabay.com/videos/id-31377/
