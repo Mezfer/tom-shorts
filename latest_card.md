@@ -1,25 +1,25 @@
-# The Whale Shark Is The Biggest Fish On Earth
+# One-Quarter Of All Sea Life Lives Here
 
-https://youtube.com/shorts/Zwj7jP8D028  |  slot: clear_fact  |  series: Biggest Animals In The Sea
+https://youtube.com/shorts/6i-Zt7pFtMo  |  slot: clear_fact  |  series: Deep Ocean Secrets
 
-**Idea:** The whale shark is the largest fish in the ocean but eats tiny plankton.
-**Hook (comparison between two animals):** The biggest fish eats the smallest prey.
-**Why chosen:** The contrast between size and diet is counter-intuitive.
+**Idea:** Coral reefs provide a home for approximately one-quarter of all known marine species.
+**Hook (comparison with something familiar):** One-quarter of all sea life calls this place home.
+**Why chosen:** The statistic is staggering and visually impressive.
 
 ## Script
-The biggest fish eats the smallest prey. Meet the whale shark, the largest fish in our ocean. You would expect a giant creature to hunt big meals. But this giant survives by filtering tiny plankton. It is strange that such a massive body runs on microscopic food.
+One-quarter of all sea life calls this place home. Imagine a tiny apartment building holding millions of residents. Roughly one-quarter of all known marine species live in these structures. It is a massive amount of life packed into a small area. What animal would you be surprised to find living in a reef?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is wild to think how much plankton a whale shark needs to eat just to keep moving. Nature is full of surprises.
+It is crazy how much life is packed into these reefs. If you could live on a reef, which fish would you want as your neighbor?
 
 ## Question
-Can you imagine growing to that size by only eating tiny plankton?
+What animal would you be surprised to find living in a reef?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] The biggest fish eats the smallest prey.  ->  https://pixabay.com/videos/id-161954/
-2. [generic_by_design] Meet the whale shark, the largest fish in our ocean.  ->  https://pixabay.com/videos/id-13864/
-3. [generic_by_design] You would expect a giant creature to hunt big meals.  ->  https://pixabay.com/videos/id-160396/
-4. [generic_by_design] But this giant survives by filtering tiny plankton.  ->  https://pixabay.com/videos/id-6870/
-5. [generic_by_design] It is strange that such a massive body runs on microscopic food.  ->  https://pixabay.com/videos/id-30987/
+1. [exact] One-quarter of all sea life calls this place home.  ->  https://pixabay.com/videos/id-265140/
+2. [generic_by_design] Imagine a tiny apartment building holding millions of residents.  ->  https://pixabay.com/videos/id-26818/
+3. [exact] Roughly one-quarter of all known marine species live in these structures.  ->  https://pixabay.com/videos/id-127713/
+4. [exact] It is a massive amount of life packed into a small area.  ->  https://pixabay.com/videos/id-251963/
+5. [exact] What animal would you be surprised to find living in a reef?  ->  https://pixabay.com/videos/id-265149/
