@@ -1,25 +1,25 @@
-# The Fastest Swimming Bird Underwater
+# The Stingray Hiding Beneath Your Feet
 
-https://youtube.com/shorts/uTPVaTekuGs  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/hhT_7w2lXfM  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Gentoo penguins can reach underwater swimming speeds of up to 22 miles per hour, making them the fastest diving birds.
-**Hook (unexpected ability):** Gentoo penguins swim faster than sprint cyclists.
-**Why chosen:** Sharp contrast between awkward land waddling and extreme underwater speed.
+**Idea:** Stingrays have flat, diamond-shaped bodies that allow them to bury themselves in sand to hide.
+**Hook (behavior that looks impossible):** You are walking right over a hidden predator.
+**Why chosen:** Relatability factor of beachgoers creates instant intrigue.
 
 ## Script
-Gentoo penguins are incredible speed demons underwater. On land they waddle, but underwater they practically fly. They can reach swimming speeds of about twenty-two miles per hour. That makes them the fastest swimming birds in the ocean. Could you outswim a Gentoo penguin?
+You are walking right over a hidden predator. Many species have a flat, disc-like body. They use this shape to bury themselves in the sand. In seconds, the animal can vanish from view. Would you step on a patch of sand if you knew a stingray was hiding there?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Gentoo penguins can reach underwater speeds of up to 22 mph! Subscribe for more ocean facts.
+They are experts at playing hide and seek in the sand. Have you ever accidentally walked near one?
 
 ## Question
-Could you outswim a Gentoo penguin moving at 22 miles per hour?
+Would you step on a patch of sand if you knew a stingray was hiding there?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Gentoo penguins are incredible speed demons underwater.  ->  https://pixabay.com/videos/id-185273/
-2. [exact] On land they waddle, but underwater they practically fly.  ->  https://pixabay.com/videos/id-379722/
-3. [exact] They can reach swimming speeds of about twenty-two miles per hour.  ->  https://pixabay.com/videos/id-114413/
-4. [exact] That makes them the fastest swimming birds in the ocean.  ->  https://pixabay.com/videos/id-127477/
-5. [generic_by_design] Could you outswim a Gentoo penguin?  ->  https://pixabay.com/videos/id-31377/
+1. [exact] You are walking right over a hidden predator.  ->  https://pixabay.com/videos/id-5658/
+2. [exact] Many species have a flat, disc-like body.  ->  https://pixabay.com/videos/id-30367/
+3. [exact] They use this shape to bury themselves in the sand.  ->  https://pixabay.com/videos/id-173930/
+4. [generic_by_design] In seconds, the animal can vanish from view.  ->  https://pixabay.com/videos/id-13771/
+5. [generic_by_design] Would you step on a patch of sand if you knew a stingray was hiding there?  ->  https://pixabay.com/videos/id-138219/
