@@ -1,24 +1,25 @@
-# The Starfish Feeding Strategy Explained
+# Pufferfish Inflate To Deter Predators
 
-https://youtube.com/shorts/XOMOqMxCcvQ  |  slot: clear_fact  |  series: Strangest Hunting Tricks
+https://youtube.com/shorts/F8cm6H9k4pw  |  slot: clear_fact  |  series: Ocean Survival Battles
 
-**Idea:** Starfish use their tube feet to pry open bivalve shells.
-**Hook (behavior that looks impossible):** How does a starfish eat hard clams?
-**Why chosen:** Visual timelapse footage is naturally gripping.
+**Idea:** Pufferfish inflate by swallowing large amounts of water to deter predators.
+**Hook (survival problem and a strange solution):** The pufferfish turns into a spiked ball to survive.
+**Why chosen:** Visual transformation is extremely satisfying to watch.
 
 ## Script
-Can starfish really open hard clam shells? It seems impossible, but they use thousands of tiny tube feet. These feet apply a steady, persistent pull on the shell. The prey eventually tires, allowing the starfish to feed. Do you find this fascinating?
+Many pufferfish species inflate into a spiked shape for defense. When a predator approaches, they need a way to deter attacks. They rapidly swallow large amounts of water to expand. This intake of water is what causes their rapid inflation. Could you imagine carrying that much extra weight to stay safe?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Starfish are surprisingly patient hunters. Once they get a grip, they just don't let go.
+It is wild how they just gulp down the whole ocean to get big! What do you think is the coolest defense trick in the sea?
 
 ## Question
-Do you think you could pull a clam open with just your fingers?
+Could you imagine carrying that much extra weight to stay safe?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Can starfish really open hard clam shells?  ->  https://pixabay.com/videos/id-234714/
-2. [generic_by_design] It seems impossible, but they use thousands of tiny tube feet.  ->  https://pixabay.com/videos/id-4294/
-3. [generic_by_design] These feet apply a steady, persistent pull on the shell.  ->  https://pixabay.com/videos/id-26241/
-4. [generic_by_design] The prey eventually tires, allowing the starfish to feed. Do you find this fascinating?  ->  https://pixabay.com/videos/id-216290/
+1. [exact] Many pufferfish species inflate into a spiked shape for defense.  ->  https://pixabay.com/videos/id-217271/
+2. [generic_by_design] When a predator approaches, they need a way to deter attacks.  ->  https://pixabay.com/videos/id-217267/
+3. [exact] They rapidly swallow large amounts of water to expand.  ->  https://pixabay.com/videos/id-273974/
+4. [exact] This intake of water is what causes their rapid inflation.  ->  https://pixabay.com/videos/id-270579/
+5. [exact] Could you imagine carrying that much extra weight to stay safe?  ->  https://pixabay.com/videos/id-273973/
