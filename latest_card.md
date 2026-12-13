@@ -1,25 +1,24 @@
-# Pufferfish Inflate To Deter Predators
+# The Octopus That Rapidly Changes Appearance
 
-https://youtube.com/shorts/F8cm6H9k4pw  |  slot: clear_fact  |  series: Ocean Survival Battles
+https://youtube.com/shorts/5n08b6767uM  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Pufferfish inflate by swallowing large amounts of water to deter predators.
-**Hook (survival problem and a strange solution):** The pufferfish turns into a spiked ball to survive.
-**Why chosen:** Visual transformation is extremely satisfying to watch.
+**Idea:** Octopuses have a specialized camouflage skin layer containing chromatophores that can change color rapidly.
+**Hook (behavior that looks impossible):** Watch this octopus vanish before your eyes.
+**Why chosen:** Visual color-changing is highly engaging for short-form video.
 
 ## Script
-Many pufferfish species inflate into a spiked shape for defense. When a predator approaches, they need a way to deter attacks. They rapidly swallow large amounts of water to expand. This intake of water is what causes their rapid inflation. Could you imagine carrying that much extra weight to stay safe?
+Watch this octopus blend into its surroundings. It relies on complex, specialized skin layers. Cells like chromatophores, iridophores, and leucophores shift appearance. Many species can adjust these displays at will. Can you spot them?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is wild how they just gulp down the whole ocean to get big! What do you think is the coolest defense trick in the sea?
+Their ability to blend into any background is honestly one of the coolest things in the ocean. Which color do you think they mimic best?
 
 ## Question
-Could you imagine carrying that much extra weight to stay safe?
+If you could change your skin color like an octopus, what color would you turn first?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Many pufferfish species inflate into a spiked shape for defense.  ->  https://pixabay.com/videos/id-217271/
-2. [generic_by_design] When a predator approaches, they need a way to deter attacks.  ->  https://pixabay.com/videos/id-217267/
-3. [exact] They rapidly swallow large amounts of water to expand.  ->  https://pixabay.com/videos/id-273974/
-4. [exact] This intake of water is what causes their rapid inflation.  ->  https://pixabay.com/videos/id-270579/
-5. [exact] Could you imagine carrying that much extra weight to stay safe?  ->  https://pixabay.com/videos/id-273973/
+1. [exact] Watch this octopus blend into its surroundings.  ->  https://pixabay.com/videos/id-283395/
+2. [exact] It relies on complex, specialized skin layers.  ->  https://pixabay.com/videos/id-216284/
+3. [exact] Cells like chromatophores, iridophores, and leucophores shift appearance.  ->  https://pixabay.com/videos/id-253705/
+4. [exact] Many species can adjust these displays at will. Can you spot them?  ->  https://pixabay.com/videos/id-253707/
