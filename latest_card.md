@@ -1,25 +1,24 @@
-# One-Quarter Of All Sea Life Lives Here
+# The Starfish Feeding Strategy Explained
 
-https://youtube.com/shorts/6i-Zt7pFtMo  |  slot: clear_fact  |  series: Deep Ocean Secrets
+https://youtube.com/shorts/XOMOqMxCcvQ  |  slot: clear_fact  |  series: Strangest Hunting Tricks
 
-**Idea:** Coral reefs provide a home for approximately one-quarter of all known marine species.
-**Hook (comparison with something familiar):** One-quarter of all sea life calls this place home.
-**Why chosen:** The statistic is staggering and visually impressive.
+**Idea:** Starfish use their tube feet to pry open bivalve shells.
+**Hook (behavior that looks impossible):** How does a starfish eat hard clams?
+**Why chosen:** Visual timelapse footage is naturally gripping.
 
 ## Script
-One-quarter of all sea life calls this place home. Imagine a tiny apartment building holding millions of residents. Roughly one-quarter of all known marine species live in these structures. It is a massive amount of life packed into a small area. What animal would you be surprised to find living in a reef?
+Can starfish really open hard clam shells? It seems impossible, but they use thousands of tiny tube feet. These feet apply a steady, persistent pull on the shell. The prey eventually tires, allowing the starfish to feed. Do you find this fascinating?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is crazy how much life is packed into these reefs. If you could live on a reef, which fish would you want as your neighbor?
+Starfish are surprisingly patient hunters. Once they get a grip, they just don't let go.
 
 ## Question
-What animal would you be surprised to find living in a reef?
+Do you think you could pull a clam open with just your fingers?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] One-quarter of all sea life calls this place home.  ->  https://pixabay.com/videos/id-265140/
-2. [generic_by_design] Imagine a tiny apartment building holding millions of residents.  ->  https://pixabay.com/videos/id-26818/
-3. [exact] Roughly one-quarter of all known marine species live in these structures.  ->  https://pixabay.com/videos/id-127713/
-4. [exact] It is a massive amount of life packed into a small area.  ->  https://pixabay.com/videos/id-251963/
-5. [exact] What animal would you be surprised to find living in a reef?  ->  https://pixabay.com/videos/id-265149/
+1. [exact] Can starfish really open hard clam shells?  ->  https://pixabay.com/videos/id-234714/
+2. [generic_by_design] It seems impossible, but they use thousands of tiny tube feet.  ->  https://pixabay.com/videos/id-4294/
+3. [generic_by_design] These feet apply a steady, persistent pull on the shell.  ->  https://pixabay.com/videos/id-26241/
+4. [generic_by_design] The prey eventually tires, allowing the starfish to feed. Do you find this fascinating?  ->  https://pixabay.com/videos/id-216290/

@@ -1,21 +1,21 @@
 # Tom Facts performance report
 
-Updated: 2026-12-12T11:33:40Z
+Updated: 2026-12-13T04:19:54Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 132 | measured (at least 2 days old): 126
+Videos logged: 133 | measured (at least 2 days old): 126
 
 ## By Hook type
 
 | Hook type | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| comparison between two animals | 4 | 730 | n/a | n/a |
-| common mistake and its correction (too few to conclude) | 2 | 724 | n/a | n/a |
+| common mistake and its correction (too few to conclude) | 2 | 745 | n/a | n/a |
+| comparison between two animals | 4 | 731 | n/a | n/a |
 | surprising result first, then the reason | 6 | 679 | n/a | n/a |
 | behavior that looks impossible | 17 | 617 | n/a | n/a |
 | unexpected ability | 22 | 595 | n/a | n/a |
 | curiosity-raising science question | 8 | 584 | n/a | n/a |
 | survival problem and a strange solution | 12 | 573 | n/a | n/a |
-| gradual reveal of an anatomical secret | 19 | 567 | n/a | n/a |
+| gradual reveal of an anatomical secret | 19 | 568 | n/a | n/a |
 | comparison with something familiar | 18 | 446 | n/a | n/a |
 | true fact that is hard to believe | 12 | 355 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
@@ -24,12 +24,12 @@ Videos logged: 132 | measured (at least 2 days old): 126
 
 | Animal | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| orca (too few to conclude) | 1 | 1280 | n/a | n/a |
+| orca (too few to conclude) | 1 | 1321 | n/a | n/a |
 | moray eel (too few to conclude) | 2 | 1074 | n/a | n/a |
-| pufferfish (too few to conclude) | 1 | 970 | n/a | n/a |
+| pufferfish (too few to conclude) | 1 | 971 | n/a | n/a |
 | squid (too few to conclude) | 1 | 933 | n/a | n/a |
-| whale shark | 4 | 890 | n/a | n/a |
-| manta ray (too few to conclude) | 1 | 867 | n/a | n/a |
+| whale shark | 4 | 891 | n/a | n/a |
+| manta ray (too few to conclude) | 1 | 871 | n/a | n/a |
 | sea lion | 7 | 855 | n/a | n/a |
 | stingray | 6 | 828 | n/a | n/a |
 | seal | 6 | 748 | n/a | n/a |
@@ -40,15 +40,15 @@ Videos logged: 132 | measured (at least 2 days old): 126
 | hermit crab (too few to conclude) | 2 | 550 | n/a | n/a |
 | penguin | 4 | 548 | n/a | n/a |
 | crab | 6 | 546 | n/a | n/a |
-| sea anemone | 8 | 545 | n/a | n/a |
+| sea anemone | 8 | 546 | n/a | n/a |
 | sea turtle | 8 | 537 | n/a | n/a |
 | lobster (too few to conclude) | 2 | 500 | n/a | n/a |
 | blue whale (too few to conclude) | 2 | 498 | n/a | n/a |
-| octopus | 5 | 462 | n/a | n/a |
-| seahorse | 4 | 427 | n/a | n/a |
+| octopus | 5 | 464 | n/a | n/a |
+| seahorse | 4 | 429 | n/a | n/a |
 | clownfish | 3 | 394 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
-| lionfish (too few to conclude) | 2 | 286 | n/a | n/a |
+| lionfish (too few to conclude) | 2 | 288 | n/a | n/a |
 | jellyfish | 8 | 253 | n/a | n/a |
 | humpback whale (too few to conclude) | 2 | 230 | n/a | n/a |
 | coral reef | 7 | 185 | n/a | n/a |
@@ -73,7 +73,7 @@ Videos logged: 132 | measured (at least 2 days old): 126
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | comparison_puzzle | 50 | 558 | n/a | n/a |
-| clear_fact | 59 | 557 | n/a | n/a |
+| clear_fact | 59 | 558 | n/a | n/a |
 | behavior_story | 11 | 532 | n/a | n/a |
 | n/a | 6 | 313 | n/a | n/a |
 
@@ -86,11 +86,11 @@ Videos logged: 132 | measured (at least 2 days old): 126
 
 ## Best videos
 
-- 1280 views: Orcas Are Actually The Largest Dolphins (common mistake and its correction)
-- 1224 views: The Whale Shark's Mysterious Tiny Teeth (gradual reveal of an anatomical secret)
+- 1321 views: Orcas Are Actually The Largest Dolphins (common mistake and its correction)
+- 1225 views: The Whale Shark's Mysterious Tiny Teeth (gradual reveal of an anatomical secret)
 - 1127 views: The Moray Eel Has Hidden Throat Jaws (gradual reveal of an anatomical secret)
 - 1114 views: Dolphins Sleep With One Eye Open (unexpected ability)
-- 1111 views: The Seal Is A Living Survival Battery (comparison with something familiar)
+- 1113 views: The Seal Is A Living Survival Battery (comparison with something familiar)
 
 ## Weakest videos (reasons are hypotheses to check, not facts)
 
