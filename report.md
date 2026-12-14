@@ -1,17 +1,17 @@
 # Tom Facts performance report
 
-Updated: 2026-12-14T03:45:00Z
+Updated: 2026-12-14T07:08:44Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 136 | measured (at least 2 days old): 129
+Videos logged: 137 | measured (at least 2 days old): 130
 
 ## By Hook type
 
 | Hook type | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| common mistake and its correction (too few to conclude) | 2 | 754 | n/a | n/a |
+| common mistake and its correction (too few to conclude) | 2 | 756 | n/a | n/a |
 | comparison between two animals | 4 | 731 | n/a | n/a |
 | surprising result first, then the reason | 6 | 680 | n/a | n/a |
-| behavior that looks impossible | 17 | 618 | n/a | n/a |
+| behavior that looks impossible | 18 | 631 | n/a | n/a |
 | unexpected ability | 23 | 607 | n/a | n/a |
 | survival problem and a strange solution | 13 | 599 | n/a | n/a |
 | curiosity-raising science question | 8 | 584 | n/a | n/a |
@@ -24,14 +24,14 @@ Videos logged: 136 | measured (at least 2 days old): 129
 
 | Animal | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| orca (too few to conclude) | 1 | 1337 | n/a | n/a |
+| orca (too few to conclude) | 1 | 1341 | n/a | n/a |
 | moray eel (too few to conclude) | 2 | 1075 | n/a | n/a |
 | pufferfish (too few to conclude) | 1 | 972 | n/a | n/a |
 | squid (too few to conclude) | 1 | 933 | n/a | n/a |
 | whale shark | 4 | 892 | n/a | n/a |
 | manta ray (too few to conclude) | 1 | 871 | n/a | n/a |
 | sea lion | 7 | 855 | n/a | n/a |
-| stingray | 6 | 830 | n/a | n/a |
+| stingray | 7 | 835 | n/a | n/a |
 | seal | 7 | 772 | n/a | n/a |
 | nudibranch | 3 | 743 | n/a | n/a |
 | dolphin | 8 | 621 | n/a | n/a |
@@ -62,7 +62,7 @@ Videos logged: 136 | measured (at least 2 days old): 129
 |---|---|---|---|---|
 | Biggest Animals In The Sea | 6 | 851 | n/a | n/a |
 | Ocean Survival Battles | 4 | 773 | n/a | n/a |
-| Sea Abilities That Sound Fake | 96 | 555 | n/a | n/a |
+| Sea Abilities That Sound Fake | 97 | 558 | n/a | n/a |
 | Strangest Hunting Tricks | 12 | 525 | n/a | n/a |
 | Scary-Looking But Surprising | 3 | 503 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
@@ -72,7 +72,7 @@ Videos logged: 136 | measured (at least 2 days old): 129
 
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| clear_fact | 62 | 576 | n/a | n/a |
+| clear_fact | 63 | 580 | n/a | n/a |
 | comparison_puzzle | 50 | 559 | n/a | n/a |
 | behavior_story | 11 | 532 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
@@ -81,12 +81,12 @@ Videos logged: 136 | measured (at least 2 days old): 129
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 109 | 586 | n/a | n/a |
+| under 25s | 110 | 589 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos
 
-- 1337 views: Orcas Are Actually The Largest Dolphins (common mistake and its correction)
+- 1341 views: Orcas Are Actually The Largest Dolphins (common mistake and its correction)
 - 1226 views: The Whale Shark's Mysterious Tiny Teeth (gradual reveal of an anatomical secret)
 - 1127 views: The Moray Eel Has Hidden Throat Jaws (gradual reveal of an anatomical secret)
 - 1114 views: Dolphins Sleep With One Eye Open (unexpected ability)

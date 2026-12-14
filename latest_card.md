@@ -1,25 +1,25 @@
-# Clownfish Utilize Stinging Anemones for Protection
+# A Seal's Whiskers Can See In The Dark
 
-https://youtube.com/shorts/Xqc1V34k_nQ  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/ax4PZJN6baM  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Clownfish live in a symbiotic relationship with stinging anemones for protection.
-**Hook (survival problem and a strange solution):** Clownfish hide in the most dangerous spot possible.
-**Why chosen:** Contrasts danger with a safe haven.
+**Idea:** Seals have specialized whiskers called vibrissae that detect tiny vibrations from swimming prey.
+**Hook (gradual reveal of an anatomical secret):** A seal's whiskers can 'see' in the dark.
+**Why chosen:** Micro-details of animal anatomy perform well on Shorts.
 
 ## Script
-Clownfish often seek shelter among stinging anemones. They frequently reside within these specialized tentacles. Many anemone species possess cells that can sting. Clownfish have adaptations that help them avoid stings. Would you risk living inside a stinging trap for protection?
+A seal's whiskers can see in the dark. These are not just hair. They are specialized vibrissae. They pick up tiny vibrations left by swimming prey. It is essentially a sensory organ for tracking water flow. Could you imagine navigating an entire world just by feeling water currents?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Nature is wild. The clownfish has a special mucus layer that prevents the anemone from firing its stingers, giving it the perfect shield against predators.
+It is wild to think these whiskers act more like a radar system than simple hair! What other animal sense do you find most impressive?
 
 ## Question
-Would you risk living inside a stinging trap for protection?
+Could you imagine navigating an entire world just by feeling water currents?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Clownfish often seek shelter among stinging anemones.  ->  https://pixabay.com/videos/id-263254/
-2. [exact] They frequently reside within these specialized tentacles.  ->  https://pixabay.com/videos/id-216282/
-3. [generic_by_design] Many anemone species possess cells that can sting.  ->  https://pixabay.com/videos/id-207042/
-4. [exact] Clownfish have adaptations that help them avoid stings.  ->  https://pixabay.com/videos/id-263244/
-5. [exact] Would you risk living inside a stinging trap for protection?  ->  https://pixabay.com/videos/id-263042/
+1. [exact] A seal's whiskers can see in the dark.  ->  https://pixabay.com/videos/id-284558/
+2. [exact] These are not just hair. They are specialized vibrissae.  ->  https://pixabay.com/videos/id-81166/
+3. [generic_by_design] They pick up tiny vibrations left by swimming prey.  ->  https://pixabay.com/videos/id-24103/
+4. [exact] It is essentially a sensory organ for tracking water flow.  ->  https://pixabay.com/videos/id-160312/
+5. [exact] Could you imagine navigating an entire world just by feeling water currents?  ->  https://pixabay.com/videos/id-28774/
