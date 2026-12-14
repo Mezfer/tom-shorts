@@ -1,15 +1,15 @@
 # Tom Facts performance report
 
-Updated: 2026-12-14T07:08:44Z
+Updated: 2026-12-14T09:44:36Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 137 | measured (at least 2 days old): 130
+Videos logged: 138 | measured (at least 2 days old): 131
 
 ## By Hook type
 
 | Hook type | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
+| comparison between two animals | 5 | 761 | n/a | n/a |
 | common mistake and its correction (too few to conclude) | 2 | 756 | n/a | n/a |
-| comparison between two animals | 4 | 731 | n/a | n/a |
 | surprising result first, then the reason | 6 | 680 | n/a | n/a |
 | behavior that looks impossible | 18 | 631 | n/a | n/a |
 | unexpected ability | 23 | 607 | n/a | n/a |
@@ -28,7 +28,7 @@ Videos logged: 137 | measured (at least 2 days old): 130
 | moray eel (too few to conclude) | 2 | 1075 | n/a | n/a |
 | pufferfish (too few to conclude) | 1 | 972 | n/a | n/a |
 | squid (too few to conclude) | 1 | 933 | n/a | n/a |
-| whale shark | 4 | 892 | n/a | n/a |
+| whale shark | 5 | 889 | n/a | n/a |
 | manta ray (too few to conclude) | 1 | 871 | n/a | n/a |
 | sea lion | 7 | 855 | n/a | n/a |
 | stingray | 7 | 835 | n/a | n/a |
@@ -60,7 +60,7 @@ Videos logged: 137 | measured (at least 2 days old): 130
 
 | Series | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| Biggest Animals In The Sea | 6 | 851 | n/a | n/a |
+| Biggest Animals In The Sea | 7 | 855 | n/a | n/a |
 | Ocean Survival Battles | 4 | 773 | n/a | n/a |
 | Sea Abilities That Sound Fake | 97 | 558 | n/a | n/a |
 | Strangest Hunting Tricks | 12 | 525 | n/a | n/a |
@@ -72,7 +72,7 @@ Videos logged: 137 | measured (at least 2 days old): 130
 
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| clear_fact | 63 | 580 | n/a | n/a |
+| clear_fact | 64 | 585 | n/a | n/a |
 | comparison_puzzle | 50 | 559 | n/a | n/a |
 | behavior_story | 11 | 532 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
@@ -81,7 +81,7 @@ Videos logged: 137 | measured (at least 2 days old): 130
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 110 | 589 | n/a | n/a |
+| under 25s | 111 | 591 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos

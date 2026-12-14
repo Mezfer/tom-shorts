@@ -1,25 +1,25 @@
-# A Seal's Whiskers Can See In The Dark
+# The Jellyfish With Biological Immortality
 
-https://youtube.com/shorts/ax4PZJN6baM  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/UiyDP5UFbFU  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Seals have specialized whiskers called vibrissae that detect tiny vibrations from swimming prey.
-**Hook (gradual reveal of an anatomical secret):** A seal's whiskers can 'see' in the dark.
-**Why chosen:** Micro-details of animal anatomy perform well on Shorts.
+**Idea:** Some jellyfish can revert their cells to a younger state to avoid dying.
+**Hook (true fact that is hard to believe):** This animal can technically live forever.
+**Why chosen:** Immortality is the ultimate curiosity hook.
 
 ## Script
-A seal's whiskers can see in the dark. These are not just hair. They are specialized vibrissae. They pick up tiny vibrations left by swimming prey. It is essentially a sensory organ for tracking water flow. Could you imagine navigating an entire world just by feeling water currents?
+Some jellyfish can biologically reset their life cycle. Most creatures age, but these jellyfish have a unique trick. When stressed, they revert their cells to a younger state. This process acts like a biological reset button. Would you want the ability to restart your own life cycle?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is wild to think these whiskers act more like a radar system than simple hair! What other animal sense do you find most impressive?
+It is wild to think that this tiny jellyfish can just decide to be young again whenever it wants. Nature is honestly full of surprises.
 
 ## Question
-Could you imagine navigating an entire world just by feeling water currents?
+Would you want the ability to restart your own life cycle?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] A seal's whiskers can see in the dark.  ->  https://pixabay.com/videos/id-284558/
-2. [exact] These are not just hair. They are specialized vibrissae.  ->  https://pixabay.com/videos/id-81166/
-3. [generic_by_design] They pick up tiny vibrations left by swimming prey.  ->  https://pixabay.com/videos/id-24103/
-4. [exact] It is essentially a sensory organ for tracking water flow.  ->  https://pixabay.com/videos/id-160312/
-5. [exact] Could you imagine navigating an entire world just by feeling water currents?  ->  https://pixabay.com/videos/id-28774/
+1. [exact] Some jellyfish can biologically reset their life cycle.  ->  https://pixabay.com/videos/id-10480/
+2. [generic_by_design] Most creatures age, but these jellyfish have a unique trick.  ->  https://pixabay.com/videos/id-65560/
+3. [exact] When stressed, they revert their cells to a younger state.  ->  https://pixabay.com/videos/id-137572/
+4. [exact] This process acts like a biological reset button.  ->  https://pixabay.com/videos/id-240239/
+5. [exact] Would you want the ability to restart your own life cycle?  ->  https://pixabay.com/videos/id-345424/
