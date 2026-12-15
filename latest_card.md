@@ -1,25 +1,25 @@
-# Some Sea Anemones Copy Themselves In Half
+# Many Coral Species Spawn Simultaneously
 
-https://youtube.com/shorts/iw6iDu7SMhA  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/53NkHTC7D3M  |  slot: behavior_story  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Some sea anemones can reproduce by pulling themselves apart into two separate, identical clones.
-**Hook (unexpected ability):** This animal copies itself in half.
-**Why chosen:** Time-lapse visuals are highly satisfying and informative.
+**Idea:** Corals coordinate their reproduction by releasing millions of eggs and sperm into the water during a single mass spawning event.
+**Hook (surprising result first, then the reason):** The entire ocean floor spawns at once.
+**Why chosen:** Visually stunning footage of a rare event that feels like a natural miracle.
 
 ## Script
-This animal copies itself in half. Some sea anemones do not need a partner to reproduce. They slowly stretch their body in opposite directions. Then, they physically rip themselves into two identical clones. Would you clone yourself if it meant ripping in half?
+On certain nights, many coral species spawn simultaneously. These polyps release millions of eggs and sperm during one night. This mass event helps some species boost their survival chances. Many reef systems time this event to the lunar cycle. Could you imagine coordinating your life cycle with the moon?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Imagine creating a twin just by stretching until you split! Would you ever want to clone yourself?
+It is wild how nature syncs up like this. Can you imagine timing your whole life to the phases of the moon?
 
 ## Question
-Would you clone yourself if it meant ripping in half?
+Could you imagine coordinating your life cycle with the moon?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] This animal copies itself in half.  ->  https://pixabay.com/videos/id-225004/
-2. [generic_by_design] Some sea anemones do not need a partner to reproduce.  ->  https://pixabay.com/videos/id-259359/
-3. [exact] They slowly stretch their body in opposite directions.  ->  https://pixabay.com/videos/id-128014/
-4. [exact] Then, they physically rip themselves into two identical clones.  ->  https://pixabay.com/videos/id-263236/
-5. [generic_by_design] Would you clone yourself if it meant ripping in half?  ->  https://pixabay.com/videos/id-247386/
+1. [exact] On certain nights, many coral species spawn simultaneously.  ->  https://pixabay.com/videos/id-155546/
+2. [exact] These polyps release millions of eggs and sperm during one night.  ->  https://pixabay.com/videos/id-265150/
+3. [exact] This mass event helps some species boost their survival chances.  ->  https://pixabay.com/videos/id-273306/
+4. [exact] Many reef systems time this event to the lunar cycle.  ->  https://pixabay.com/videos/id-273747/
+5. [exact] Could you imagine coordinating your life cycle with the moon?  ->  https://pixabay.com/videos/id-273755/

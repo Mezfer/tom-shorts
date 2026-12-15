@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-15T13:24:46Z
+Updated: 2026-12-15T15:53:00Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 140 | measured (at least 2 days old): 135
+Videos logged: 141 | measured (at least 2 days old): 135
 
 ## By Hook type
 
@@ -12,7 +12,7 @@ Videos logged: 140 | measured (at least 2 days old): 135
 | common mistake and its correction (too few to conclude) | 2 | 756 | n/a | n/a |
 | surprising result first, then the reason | 6 | 680 | n/a | n/a |
 | behavior that looks impossible | 20 | 670 | n/a | n/a |
-| survival problem and a strange solution | 14 | 621 | n/a | n/a |
+| survival problem and a strange solution | 14 | 622 | n/a | n/a |
 | unexpected ability | 23 | 607 | n/a | n/a |
 | curiosity-raising science question | 8 | 584 | n/a | n/a |
 | gradual reveal of an anatomical secret | 19 | 569 | n/a | n/a |
