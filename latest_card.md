@@ -1,25 +1,24 @@
-# The Jellyfish With Biological Immortality
+# Humpback Whales Migrate Thousands Of Miles Annually
 
-https://youtube.com/shorts/UiyDP5UFbFU  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/SdwZkWTrB5E  |  slot: clear_fact  |  series: Biggest Animals In The Sea
 
-**Idea:** Some jellyfish can revert their cells to a younger state to avoid dying.
-**Hook (true fact that is hard to believe):** This animal can technically live forever.
-**Why chosen:** Immortality is the ultimate curiosity hook.
+**Idea:** Humpback whales perform long-distance migrations between feeding and breeding grounds annually.
+**Hook (unexpected ability):** Humpback whales travel thousands of miles every year.
+**Why chosen:** Migration is a relatable concept scaled up to a massive animal.
 
 ## Script
-Some jellyfish can biologically reset their life cycle. Most creatures age, but these jellyfish have a unique trick. When stressed, they revert their cells to a younger state. This process acts like a biological reset button. Would you want the ability to restart your own life cycle?
+Humpback whales often travel thousands of miles every year. They perform massive migrations between seasonal feeding and breeding grounds. Some travel vast distances to reach specific environments for survival. What drives these giants to complete such long journeys?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is wild to think that this tiny jellyfish can just decide to be young again whenever it wants. Nature is honestly full of surprises.
+Five thousand miles is a long way to swim just for a seasonal trip. Imagine the endurance these giants have!
 
 ## Question
-Would you want the ability to restart your own life cycle?
+Would you ever want to travel as far as a humpback whale?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Some jellyfish can biologically reset their life cycle.  ->  https://pixabay.com/videos/id-10480/
-2. [generic_by_design] Most creatures age, but these jellyfish have a unique trick.  ->  https://pixabay.com/videos/id-65560/
-3. [exact] When stressed, they revert their cells to a younger state.  ->  https://pixabay.com/videos/id-137572/
-4. [exact] This process acts like a biological reset button.  ->  https://pixabay.com/videos/id-240239/
-5. [exact] Would you want the ability to restart your own life cycle?  ->  https://pixabay.com/videos/id-345424/
+1. [exact] Humpback whales often travel thousands of miles every year.  ->  https://pixabay.com/videos/id-244188/
+2. [generic_by_design] They perform massive migrations between seasonal feeding and breeding grounds.  ->  https://pixabay.com/videos/id-394861/
+3. [exact] Some travel vast distances to reach specific environments for survival.  ->  https://pixabay.com/videos/id-387962/
+4. [generic_by_design] What drives these giants to complete such long journeys?  ->  https://pixabay.com/videos/id-30973/
