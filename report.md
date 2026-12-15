@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-15T10:01:25Z
+Updated: 2026-12-15T13:24:46Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 139 | measured (at least 2 days old): 135
+Videos logged: 140 | measured (at least 2 days old): 135
 
 ## By Hook type
 
@@ -26,7 +26,7 @@ Videos logged: 139 | measured (at least 2 days old): 135
 |---|---|---|---|---|
 | orca (too few to conclude) | 1 | 1341 | n/a | n/a |
 | moray eel (too few to conclude) | 2 | 1076 | n/a | n/a |
-| pufferfish (too few to conclude) | 2 | 938 | n/a | n/a |
+| pufferfish (too few to conclude) | 2 | 940 | n/a | n/a |
 | squid (too few to conclude) | 1 | 933 | n/a | n/a |
 | whale shark | 5 | 891 | n/a | n/a |
 | manta ray (too few to conclude) | 1 | 871 | n/a | n/a |
@@ -61,7 +61,7 @@ Videos logged: 139 | measured (at least 2 days old): 135
 | Series | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | Biggest Animals In The Sea | 7 | 856 | n/a | n/a |
-| Ocean Survival Battles | 5 | 799 | n/a | n/a |
+| Ocean Survival Battles | 5 | 800 | n/a | n/a |
 | Sea Abilities That Sound Fake | 98 | 563 | n/a | n/a |
 | Strangest Hunting Tricks | 13 | 558 | n/a | n/a |
 | Scary-Looking But Surprising | 3 | 503 | n/a | n/a |
