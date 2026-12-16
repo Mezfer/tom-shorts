@@ -1,25 +1,25 @@
-# The Diving Ability of Emperor Penguins
+# Crabs Do Not Breathe Through Their Shells
 
-https://youtube.com/shorts/MkoCJQcsQrc  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/PAW647DOZA4  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Emperor penguins can dive for nearly 20 minutes on a single breath.
-**Hook (true fact that is hard to believe):** Can a bird hold its breath for 20 minutes?
-**Why chosen:** Contradicts the common perception of birds as land or air creatures.
+**Idea:** Crabs breathe through gills located inside their bodies, protected by their hard shell.
+**Hook (common mistake and its correction):** Most people don't know where a crab breathes.
+**Why chosen:** It challenges common assumptions about marine anatomy.
 
 ## Script
-Can a bird hold its breath for long periods? Most birds stay airborne, but these are deep-sea experts. Emperor penguins often dive for about 20 minutes. They endure pressure that would crush a human. Could you handle staying underwater that long?
+Most people don't know where a crab breathes. People assume they breathe through their hard outer shell. That is wrong because they use internal gills. These gills stay tucked inside, protected by their armor. Have you ever looked closely at a crab to find these hidden gills?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-These birds are built for the extreme cold and pressure of the Antarctic depths. Absolutely incredible.
+It is amazing how nature protects those delicate gills under such tough armor. Have you ever spotted them on a crab at the beach?
 
 ## Question
-Could you handle staying underwater for 20 minutes?
+Have you ever looked closely at a crab to find these hidden gills?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Can a bird hold its breath for long periods?  ->  https://pixabay.com/videos/id-115177/
-2. [generic_by_design] Most birds stay airborne, but these are deep-sea experts.  ->  https://pixabay.com/videos/id-25908/
-3. [exact] Emperor penguins often dive for about 20 minutes.  ->  https://pixabay.com/videos/id-327101/
-4. [generic_by_design] They endure pressure that would crush a human.  ->  https://pixabay.com/videos/id-186070/
-5. [exact] Could you handle staying underwater that long?  ->  https://pixabay.com/videos/id-114415/
+1. [exact] Most people don't know where a crab breathes.  ->  https://pixabay.com/videos/id-92545/
+2. [generic_by_design] People assume they breathe through their hard outer shell.  ->  https://pixabay.com/videos/id-16681/
+3. [exact] That is wrong because they use internal gills.  ->  https://pixabay.com/videos/id-47896/
+4. [exact] These gills stay tucked inside, protected by their armor.  ->  https://pixabay.com/videos/id-243619/
+5. [exact] Have you ever looked closely at a crab to find these hidden gills?  ->  https://pixabay.com/videos/id-216270/
