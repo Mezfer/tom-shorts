@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-16T09:40:23Z
+Updated: 2026-12-16T21:02:07Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 144 | measured (at least 2 days old): 137
+Videos logged: 145 | measured (at least 2 days old): 138
 
 ## By Hook type
 
@@ -13,11 +13,11 @@ Videos logged: 144 | measured (at least 2 days old): 137
 | surprising result first, then the reason | 6 | 680 | n/a | n/a |
 | behavior that looks impossible | 20 | 670 | n/a | n/a |
 | unexpected ability | 23 | 607 | n/a | n/a |
-| survival problem and a strange solution | 15 | 603 | n/a | n/a |
+| survival problem and a strange solution | 15 | 602 | n/a | n/a |
 | curiosity-raising science question | 8 | 584 | n/a | n/a |
 | gradual reveal of an anatomical secret | 20 | 576 | n/a | n/a |
 | comparison with something familiar | 19 | 432 | n/a | n/a |
-| true fact that is hard to believe | 13 | 403 | n/a | n/a |
+| true fact that is hard to believe | 14 | 390 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
 ## By Animal
@@ -48,8 +48,8 @@ Videos logged: 144 | measured (at least 2 days old): 137
 | seahorse | 4 | 429 | n/a | n/a |
 | clownfish | 4 | 380 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
-| lionfish (too few to conclude) | 2 | 291 | n/a | n/a |
-| jellyfish | 8 | 253 | n/a | n/a |
+| lionfish (too few to conclude) | 2 | 294 | n/a | n/a |
+| jellyfish | 9 | 249 | n/a | n/a |
 | humpback whale (too few to conclude) | 2 | 230 | n/a | n/a |
 | coral reef | 8 | 184 | n/a | n/a |
 | sea otter (too few to conclude) | 1 | 178 | n/a | n/a |
@@ -62,7 +62,7 @@ Videos logged: 144 | measured (at least 2 days old): 137
 |---|---|---|---|---|
 | Biggest Animals In The Sea | 7 | 856 | n/a | n/a |
 | Ocean Survival Battles | 5 | 801 | n/a | n/a |
-| Sea Abilities That Sound Fake | 100 | 563 | n/a | n/a |
+| Sea Abilities That Sound Fake | 101 | 559 | n/a | n/a |
 | Strangest Hunting Tricks | 13 | 558 | n/a | n/a |
 | Scary-Looking But Surprising | 3 | 503 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
@@ -72,7 +72,7 @@ Videos logged: 144 | measured (at least 2 days old): 137
 
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| clear_fact | 70 | 595 | n/a | n/a |
+| clear_fact | 71 | 589 | n/a | n/a |
 | comparison_puzzle | 50 | 559 | n/a | n/a |
 | behavior_story | 11 | 532 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
@@ -81,7 +81,7 @@ Videos logged: 144 | measured (at least 2 days old): 137
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 117 | 597 | n/a | n/a |
+| under 25s | 118 | 594 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos
