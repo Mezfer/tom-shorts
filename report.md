@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-16T21:02:07Z
+Updated: 2026-12-16T23:30:59Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 145 | measured (at least 2 days old): 138
+Videos logged: 146 | measured (at least 2 days old): 138
 
 ## By Hook type
 
@@ -26,7 +26,7 @@ Videos logged: 145 | measured (at least 2 days old): 138
 |---|---|---|---|---|
 | orca (too few to conclude) | 1 | 1341 | n/a | n/a |
 | moray eel (too few to conclude) | 2 | 1076 | n/a | n/a |
-| pufferfish (too few to conclude) | 2 | 940 | n/a | n/a |
+| pufferfish (too few to conclude) | 2 | 941 | n/a | n/a |
 | squid (too few to conclude) | 1 | 933 | n/a | n/a |
 | whale shark | 5 | 891 | n/a | n/a |
 | manta ray (too few to conclude) | 1 | 871 | n/a | n/a |
@@ -48,7 +48,7 @@ Videos logged: 145 | measured (at least 2 days old): 138
 | seahorse | 4 | 429 | n/a | n/a |
 | clownfish | 4 | 380 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
-| lionfish (too few to conclude) | 2 | 294 | n/a | n/a |
+| lionfish (too few to conclude) | 2 | 295 | n/a | n/a |
 | jellyfish | 9 | 249 | n/a | n/a |
 | humpback whale (too few to conclude) | 2 | 230 | n/a | n/a |
 | coral reef | 8 | 184 | n/a | n/a |

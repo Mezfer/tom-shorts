@@ -1,25 +1,24 @@
-# The Truth About Clownfish Gender Transitions
+# Hermit Crabs Are Biologically Dependent On Stolen Shells
 
-https://youtube.com/shorts/_AfKG0j0t-0  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/eOBsXyUvg2s  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Clownfish are sequential hermaphrodites and can change their sex from male to female.
-**Hook (unexpected ability):** Why every clownfish can become a female.
-**Why chosen:** It subverts common biological assumptions held by the audience.
+**Idea:** Hermit crabs do not grow their own shells and must trade up to larger abandoned snail shells as they grow.
+**Hook (survival problem and a strange solution):** Meet the animal that lives in stolen property.
+**Why chosen:** It is a relatable and fascinating survival dependency.
 
 ## Script
-Did you know some clownfish can change sex? These fish are sequential hermaphrodites. The dominant male may transition into a female. This shift depends on their strict social hierarchy. Biology allows this to maintain group stability. Could you imagine changing your gender?
+Meet the animal that lives in stolen property. Hermit crabs cannot grow their own protective shells. To survive, they must trade up to larger abandoned snail shells as they grow. These creatures are biologically dependent on these discarded items.
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Nature finds some wild ways to keep a colony going. Who knew clownfish had this hidden switch?
+It is fascinating how their entire growth cycle depends on what other animals leave behind. Nature is wild.
 
 ## Question
-Does this strange ability surprise you?
+If you were a hermit crab, would you rather keep your old shell or risk finding a bigger one?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Did you know some clownfish can change sex?  ->  https://pixabay.com/videos/id-182908/
-2. [exact] These fish are sequential hermaphrodites.  ->  https://pixabay.com/videos/id-109181/
-3. [exact] The dominant male may transition into a female.  ->  https://pixabay.com/videos/id-5648/
-4. [generic_by_design] This shift depends on their strict social hierarchy.  ->  https://pixabay.com/videos/id-312/
-5. [exact] Biology allows this to maintain group stability. Could you imagine changing your gender?  ->  https://pixabay.com/videos/id-5663/
+1. [exact] Meet the animal that lives in stolen property.  ->  https://pixabay.com/videos/id-9891/
+2. [generic_by_design] Hermit crabs cannot grow their own protective shells.  ->  https://pixabay.com/videos/id-318654/
+3. [exact] To survive, they must trade up to larger abandoned snail shells as they grow.  ->  https://pixabay.com/videos/id-229302/
+4. [generic_by_design] These creatures are biologically dependent on these discarded items.  ->  https://pixabay.com/videos/id-338904/
