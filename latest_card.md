@@ -1,25 +1,25 @@
-# Crabs Do Not Breathe Through Their Shells
+# This Sea Slug Is A Walking Warning Sign
 
-https://youtube.com/shorts/PAW647DOZA4  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/cjNtpZkxg6A  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Crabs breathe through gills located inside their bodies, protected by their hard shell.
-**Hook (common mistake and its correction):** Most people don't know where a crab breathes.
-**Why chosen:** It challenges common assumptions about marine anatomy.
+**Idea:** Nudibranchs are shell-less mollusks that display bright colors to warn predators of their toxicity.
+**Hook (true fact that is hard to believe):** This sea slug is a walking warning sign.
+**Why chosen:** Visually arresting and conceptually easy to grasp.
 
 ## Script
-Most people don't know where a crab breathes. People assume they breathe through their hard outer shell. That is wrong because they use internal gills. These gills stay tucked inside, protected by their armor. Have you ever looked closely at a crab to find these hidden gills?
+This sea slug is a walking warning sign. Nudibranchs are shell-less mollusks that flaunt bright colors. It is a bold strategy to keep predators away. These patterns warn others of their toxicity. Could you live with colors that scream stay away?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is amazing how nature protects those delicate gills under such tough armor. Have you ever spotted them on a crab at the beach?
+Nature's way of saying 'don't touch' is honestly pretty beautiful. Would you want these colors in your garden?
 
 ## Question
-Have you ever looked closely at a crab to find these hidden gills?
+Could you live with colors that scream stay away?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Most people don't know where a crab breathes.  ->  https://pixabay.com/videos/id-92545/
-2. [generic_by_design] People assume they breathe through their hard outer shell.  ->  https://pixabay.com/videos/id-16681/
-3. [exact] That is wrong because they use internal gills.  ->  https://pixabay.com/videos/id-47896/
-4. [exact] These gills stay tucked inside, protected by their armor.  ->  https://pixabay.com/videos/id-243619/
-5. [exact] Have you ever looked closely at a crab to find these hidden gills?  ->  https://pixabay.com/videos/id-216270/
+1. [exact] This sea slug is a walking warning sign.  ->  https://pixabay.com/videos/id-219695/
+2. [exact] Nudibranchs are shell-less mollusks that flaunt bright colors.  ->  https://pixabay.com/videos/id-216295/
+3. [generic_by_design] It is a bold strategy to keep predators away.  ->  https://pixabay.com/videos/id-253704/
+4. [exact] These patterns warn others of their toxicity.  ->  https://pixabay.com/videos/id-219690/
+5. [generic_by_design] Could you live with colors that scream stay away?  ->  https://pixabay.com/videos/id-127490/

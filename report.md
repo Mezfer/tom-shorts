@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-16T08:08:34Z
+Updated: 2026-12-16T09:40:23Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 143 | measured (at least 2 days old): 137
+Videos logged: 144 | measured (at least 2 days old): 137
 
 ## By Hook type
 
@@ -15,7 +15,7 @@ Videos logged: 143 | measured (at least 2 days old): 137
 | unexpected ability | 23 | 607 | n/a | n/a |
 | survival problem and a strange solution | 15 | 603 | n/a | n/a |
 | curiosity-raising science question | 8 | 584 | n/a | n/a |
-| gradual reveal of an anatomical secret | 20 | 575 | n/a | n/a |
+| gradual reveal of an anatomical secret | 20 | 576 | n/a | n/a |
 | comparison with something familiar | 19 | 432 | n/a | n/a |
 | true fact that is hard to believe | 13 | 403 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
@@ -32,7 +32,7 @@ Videos logged: 143 | measured (at least 2 days old): 137
 | manta ray (too few to conclude) | 1 | 871 | n/a | n/a |
 | sea lion | 7 | 855 | n/a | n/a |
 | stingray | 7 | 835 | n/a | n/a |
-| seal | 8 | 763 | n/a | n/a |
+| seal | 8 | 764 | n/a | n/a |
 | nudibranch | 3 | 744 | n/a | n/a |
 | dolphin | 8 | 621 | n/a | n/a |
 | starfish | 9 | 615 | n/a | n/a |
@@ -61,7 +61,7 @@ Videos logged: 143 | measured (at least 2 days old): 137
 | Series | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | Biggest Animals In The Sea | 7 | 856 | n/a | n/a |
-| Ocean Survival Battles | 5 | 800 | n/a | n/a |
+| Ocean Survival Battles | 5 | 801 | n/a | n/a |
 | Sea Abilities That Sound Fake | 100 | 563 | n/a | n/a |
 | Strangest Hunting Tricks | 13 | 558 | n/a | n/a |
 | Scary-Looking But Surprising | 3 | 503 | n/a | n/a |
