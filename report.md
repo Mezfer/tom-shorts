@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-17T17:55:08Z
+Updated: 2026-12-17T21:22:27Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 148 | measured (at least 2 days old): 141
+Videos logged: 149 | measured (at least 2 days old): 141
 
 ## By Hook type
 
@@ -30,8 +30,8 @@ Videos logged: 148 | measured (at least 2 days old): 141
 | squid (too few to conclude) | 1 | 933 | n/a | n/a |
 | whale shark | 5 | 891 | n/a | n/a |
 | manta ray (too few to conclude) | 1 | 871 | n/a | n/a |
-| sea lion | 7 | 856 | n/a | n/a |
-| stingray | 7 | 835 | n/a | n/a |
+| sea lion | 7 | 857 | n/a | n/a |
+| stingray | 7 | 836 | n/a | n/a |
 | seal | 8 | 764 | n/a | n/a |
 | nudibranch | 3 | 744 | n/a | n/a |
 | dolphin | 8 | 621 | n/a | n/a |

@@ -1,25 +1,24 @@
-# Is This Cuttlefish Real or a Hologram?
+# Dolphins Use Sound To Detect Buried Prey
 
-https://youtube.com/shorts/QUcpdHkBBSk  |  slot: behavior_story  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/ThSIHPkztmE  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Cuttlefish use chromatophores, specialized skin cells, to manipulate light and create hypnotic patterns to confuse prey or communicate.
-**Hook (behavior that looks impossible):** Is this cuttlefish real or a hologram?
-**Why chosen:** The visual speed of change is perfect for high-retention Shorts.
+**Idea:** Dolphins use a specialized biological sonar called echolocation to detect objects hidden beneath the sand.
+**Hook (unexpected ability):** Dolphins can see right through the ocean floor.
+**Why chosen:** It sounds like a superpower, which is very engaging.
 
 ## Script
-Is this cuttlefish real or a hologram? These creatures use specialized skin cells called chromatophores to manipulate light. They create hypnotic patterns to confuse prey or communicate. The craziest part is how they change skin texture and color in milliseconds. Could you hide in plain sight if your skin moved this fast?
+Dolphins can detect objects hidden within soft sediment. They use biological sonar called echolocation to locate hidden prey. Sound waves travel into the loose sand to reveal buried items. This method helps them find food. Can you imagine hearing through sand?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Cuttlefish are basically living disco balls with a master's degree in stealth. Which transition was your favorite?
+It is wild how they essentially use sound like an X-ray machine to hunt for food.
 
 ## Question
-If you could change your skin texture instantly, what pattern would you choose to blend in with?
+If you had sonar vision, what is the first thing you would try to find?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Is this cuttlefish real or a hologram?  ->  https://pixabay.com/videos/id-277224/
-2. [exact] These creatures use specialized skin cells called chromatophores to manipulate light.  ->  https://pixabay.com/videos/id-277231/
-3. [exact] They create hypnotic patterns to confuse prey or communicate.  ->  https://pixabay.com/videos/id-277227/
-4. [exact] The craziest part is how they change skin texture and color in milliseconds.  ->  https://pixabay.com/videos/id-173219/
-5. [exact] Could you hide in plain sight if your skin moved this fast?  ->  https://pixabay.com/videos/id-381014/
+1. [exact] Dolphins can detect objects hidden within soft sediment.  ->  https://pixabay.com/videos/id-30968/
+2. [exact] They use biological sonar called echolocation to locate hidden prey.  ->  https://pixabay.com/videos/id-110315/
+3. [generic_by_design] Sound waves travel into the loose sand to reveal buried items.  ->  https://pixabay.com/videos/id-225046/
+4. [exact] This method helps them find food. Can you imagine hearing through sand?  ->  https://pixabay.com/videos/id-74700/
