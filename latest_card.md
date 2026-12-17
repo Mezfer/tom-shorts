@@ -1,25 +1,25 @@
-# The Secret Oxygen Tanks Inside Seal Muscles
+# Is This Cuttlefish Real or a Hologram?
 
-https://youtube.com/shorts/rJCW1lG14Co  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/QUcpdHkBBSk  |  slot: behavior_story  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Seals store high concentrations of oxygen in their blood and muscles to stay underwater.
-**Hook (survival problem and a strange solution):** How do seals hold their breath so long?
-**Why chosen:** Explains an impossible-looking behavior with biology.
+**Idea:** Cuttlefish use chromatophores, specialized skin cells, to manipulate light and create hypnotic patterns to confuse prey or communicate.
+**Hook (behavior that looks impossible):** Is this cuttlefish real or a hologram?
+**Why chosen:** The visual speed of change is perfect for high-retention Shorts.
 
 ## Script
-How do seals hold their breath so long? They stay submerged by packing their blood with oxygen. But that is not their only trick. Their muscles actually act as extra oxygen tanks. It keeps them going while deep below the surface.
+Is this cuttlefish real or a hologram? These creatures use specialized skin cells called chromatophores to manipulate light. They create hypnotic patterns to confuse prey or communicate. The craziest part is how they change skin texture and color in milliseconds. Could you hide in plain sight if your skin moved this fast?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Nature is pretty wild. The way seals store oxygen in their muscles is the ultimate survival hack for deep dives.
+Cuttlefish are basically living disco balls with a master's degree in stealth. Which transition was your favorite?
 
 ## Question
-If you could hold your breath as long as a seal, where would you dive first?
+If you could change your skin texture instantly, what pattern would you choose to blend in with?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] How do seals hold their breath so long?  ->  https://pixabay.com/videos/id-261267/
-2. [generic_by_design] They stay submerged by packing their blood with oxygen.  ->  https://pixabay.com/videos/id-63427/
-3. [exact] But that is not their only trick.  ->  https://pixabay.com/videos/id-1766/
-4. [exact] Their muscles actually act as extra oxygen tanks.  ->  https://pixabay.com/videos/id-41473/
-5. [generic_by_design] It keeps them going while deep below the surface.  ->  https://pixabay.com/videos/id-159703/
+1. [exact] Is this cuttlefish real or a hologram?  ->  https://pixabay.com/videos/id-277224/
+2. [exact] These creatures use specialized skin cells called chromatophores to manipulate light.  ->  https://pixabay.com/videos/id-277231/
+3. [exact] They create hypnotic patterns to confuse prey or communicate.  ->  https://pixabay.com/videos/id-277227/
+4. [exact] The craziest part is how they change skin texture and color in milliseconds.  ->  https://pixabay.com/videos/id-173219/
+5. [exact] Could you hide in plain sight if your skin moved this fast?  ->  https://pixabay.com/videos/id-381014/
