@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-16T23:30:59Z
+Updated: 2026-12-17T01:58:32Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 146 | measured (at least 2 days old): 138
+Videos logged: 147 | measured (at least 2 days old): 138
 
 ## By Hook type
 
@@ -35,7 +35,7 @@ Videos logged: 146 | measured (at least 2 days old): 138
 | seal | 8 | 764 | n/a | n/a |
 | nudibranch | 3 | 744 | n/a | n/a |
 | dolphin | 8 | 621 | n/a | n/a |
-| starfish | 9 | 615 | n/a | n/a |
+| starfish | 9 | 616 | n/a | n/a |
 | penguin | 5 | 608 | n/a | n/a |
 | octopus | 6 | 568 | n/a | n/a |
 | cuttlefish | 6 | 565 | n/a | n/a |
