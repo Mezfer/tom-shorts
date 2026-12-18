@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-17T21:22:27Z
+Updated: 2026-12-18T01:02:22Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 149 | measured (at least 2 days old): 141
+Videos logged: 150 | measured (at least 2 days old): 141
 
 ## By Hook type
 
@@ -17,7 +17,7 @@ Videos logged: 149 | measured (at least 2 days old): 141
 | curiosity-raising science question | 8 | 584 | n/a | n/a |
 | gradual reveal of an anatomical secret | 20 | 576 | n/a | n/a |
 | comparison with something familiar | 19 | 432 | n/a | n/a |
-| true fact that is hard to believe | 14 | 390 | n/a | n/a |
+| true fact that is hard to believe | 14 | 391 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
 ## By Animal
@@ -48,7 +48,7 @@ Videos logged: 149 | measured (at least 2 days old): 141
 | seahorse | 4 | 430 | n/a | n/a |
 | clownfish | 4 | 380 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
-| lionfish (too few to conclude) | 2 | 298 | n/a | n/a |
+| lionfish (too few to conclude) | 2 | 300 | n/a | n/a |
 | jellyfish | 9 | 249 | n/a | n/a |
 | humpback whale | 3 | 223 | n/a | n/a |
 | coral reef | 9 | 178 | n/a | n/a |
@@ -63,7 +63,7 @@ Videos logged: 149 | measured (at least 2 days old): 141
 | Ocean Survival Battles | 5 | 801 | n/a | n/a |
 | Biggest Animals In The Sea | 8 | 775 | n/a | n/a |
 | Strangest Hunting Tricks | 13 | 558 | n/a | n/a |
-| Sea Abilities That Sound Fake | 103 | 555 | n/a | n/a |
+| Sea Abilities That Sound Fake | 103 | 556 | n/a | n/a |
 | Scary-Looking But Surprising | 3 | 503 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 | Deep Ocean Secrets | 3 | 141 | n/a | n/a |
