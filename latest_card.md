@@ -1,25 +1,25 @@
-# Adélie Penguins Are Professional Pebble Thieves
+# The Secret Difference Between Seals And Sea Lions
 
-https://youtube.com/shorts/jH38LSTsePo  |  slot: behavior_story  |  series: Ocean Survival Battles
+https://youtube.com/shorts/SxO8WrLopwE  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Adélie penguins build nests from stones, often stealing them from neighbors to protect eggs from freezing meltwater.
-**Hook (survival problem and a strange solution):** Why penguins are professional pebble thieves.
-**Why chosen:** It features relatable human-like behavior (stealing) in a wild context.
+**Idea:** Sea lions have external ear flaps, which differentiate them from true seals.
+**Hook (common mistake and its correction):** Is that a seal or a sea lion?
+**Why chosen:** Gives the viewer a 'pro-tip' they can use immediately.
 
 ## Script
-Why penguins are professional pebble thieves. For Adélie penguins, a nest must be made of stones. These rocks keep their eggs above freezing meltwater. Since stones are scarce, they often snatch them from neighbors. It is a daily social drama just to survive.
+Is that a seal or a sea lion? People confuse them all the time. The secret is hidden right on their head. Look closely for the external ear flaps. True seals simply lack these little flaps.
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Living in the Antarctic means doing whatever it takes to keep those eggs dry. Even if it means being a bit of a thief!
+It is all in the ears! Next time you see one, look for those tiny flaps to know exactly what you are looking at.
 
 ## Question
-Would you steal from your neighbor to protect your home?
+Have you ever spotted the ear flaps on a wild sea lion?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Why penguins are professional pebble thieves.  ->  https://pixabay.com/videos/id-30474/
-2. [exact] For Adélie penguins, a nest must be made of stones.  ->  https://pixabay.com/videos/id-137574/
-3. [generic_by_design] These rocks keep their eggs above freezing meltwater.  ->  https://pixabay.com/videos/id-83926/
-4. [exact] Since stones are scarce, they often snatch them from neighbors.  ->  https://pixabay.com/videos/id-178335/
-5. [exact] It is a daily social drama just to survive.  ->  https://pixabay.com/videos/id-180676/
+1. [exact] Is that a seal or a sea lion?  ->  https://pixabay.com/videos/id-129597/
+2. [generic_by_design] People confuse them all the time.  ->  https://pixabay.com/videos/id-33194/
+3. [exact] The secret is hidden right on their head.  ->  https://pixabay.com/videos/id-120524/
+4. [exact] Look closely for the external ear flaps.  ->  https://pixabay.com/videos/id-132664/
+5. [exact] True seals simply lack these little flaps.  ->  https://pixabay.com/videos/id-136354/

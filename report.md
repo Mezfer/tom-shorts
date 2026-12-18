@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-18T17:41:45Z
+Updated: 2026-12-18T21:16:15Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 151 | measured (at least 2 days old): 144
+Videos logged: 152 | measured (at least 2 days old): 145
 
 ## By Hook type
 
@@ -13,11 +13,11 @@ Videos logged: 151 | measured (at least 2 days old): 144
 | behavior that looks impossible | 20 | 672 | n/a | n/a |
 | survival problem and a strange solution | 15 | 603 | n/a | n/a |
 | surprising result first, then the reason | 7 | 602 | n/a | n/a |
-| unexpected ability | 25 | 590 | n/a | n/a |
 | curiosity-raising science question | 8 | 584 | n/a | n/a |
 | gradual reveal of an anatomical secret | 20 | 576 | n/a | n/a |
+| unexpected ability | 26 | 571 | n/a | n/a |
 | comparison with something familiar | 19 | 432 | n/a | n/a |
-| true fact that is hard to believe | 16 | 419 | n/a | n/a |
+| true fact that is hard to believe | 16 | 420 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
 ## By Animal
@@ -32,10 +32,10 @@ Videos logged: 151 | measured (at least 2 days old): 144
 | manta ray (too few to conclude) | 1 | 871 | n/a | n/a |
 | sea lion | 7 | 857 | n/a | n/a |
 | stingray | 7 | 836 | n/a | n/a |
-| seal | 8 | 765 | n/a | n/a |
-| nudibranch | 4 | 756 | n/a | n/a |
+| seal | 8 | 764 | n/a | n/a |
+| nudibranch | 4 | 757 | n/a | n/a |
 | dolphin | 8 | 621 | n/a | n/a |
-| starfish | 9 | 617 | n/a | n/a |
+| starfish | 9 | 618 | n/a | n/a |
 | crab | 7 | 611 | n/a | n/a |
 | penguin | 6 | 580 | n/a | n/a |
 | octopus | 6 | 569 | n/a | n/a |
@@ -46,9 +46,9 @@ Videos logged: 151 | measured (at least 2 days old): 144
 | lobster (too few to conclude) | 2 | 500 | n/a | n/a |
 | blue whale (too few to conclude) | 2 | 498 | n/a | n/a |
 | seahorse | 4 | 430 | n/a | n/a |
-| clownfish | 4 | 380 | n/a | n/a |
+| clownfish | 5 | 326 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
-| lionfish (too few to conclude) | 2 | 302 | n/a | n/a |
+| lionfish (too few to conclude) | 2 | 304 | n/a | n/a |
 | jellyfish | 9 | 249 | n/a | n/a |
 | humpback whale | 3 | 223 | n/a | n/a |
 | coral reef | 9 | 178 | n/a | n/a |
@@ -62,8 +62,8 @@ Videos logged: 151 | measured (at least 2 days old): 144
 |---|---|---|---|---|
 | Ocean Survival Battles | 5 | 801 | n/a | n/a |
 | Biggest Animals In The Sea | 8 | 775 | n/a | n/a |
-| Sea Abilities That Sound Fake | 106 | 561 | n/a | n/a |
 | Strangest Hunting Tricks | 13 | 559 | n/a | n/a |
+| Sea Abilities That Sound Fake | 107 | 557 | n/a | n/a |
 | Scary-Looking But Surprising | 3 | 503 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 | Deep Ocean Secrets | 3 | 141 | n/a | n/a |
@@ -73,7 +73,7 @@ Videos logged: 151 | measured (at least 2 days old): 144
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | clear_fact | 76 | 591 | n/a | n/a |
-| comparison_puzzle | 50 | 559 | n/a | n/a |
+| comparison_puzzle | 51 | 550 | n/a | n/a |
 | behavior_story | 12 | 499 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
@@ -81,7 +81,7 @@ Videos logged: 151 | measured (at least 2 days old): 144
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 124 | 591 | n/a | n/a |
+| under 25s | 125 | 587 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos
