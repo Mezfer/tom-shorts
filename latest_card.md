@@ -1,25 +1,25 @@
-# Sea Turtles Cry To Get Rid Of Salt
+# Adélie Penguins Are Professional Pebble Thieves
 
-https://youtube.com/shorts/7u6pF5vm4oI  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/jH38LSTsePo  |  slot: behavior_story  |  series: Ocean Survival Battles
 
-**Idea:** Sea turtles excrete excess salt through specialized glands located near their eyes.
-**Hook (surprising result first, then the reason):** This sea turtle is crying for a scientific reason.
-**Why chosen:** It explains a common visual observation with science.
+**Idea:** Adélie penguins build nests from stones, often stealing them from neighbors to protect eggs from freezing meltwater.
+**Hook (survival problem and a strange solution):** Why penguins are professional pebble thieves.
+**Why chosen:** It features relatable human-like behavior (stealing) in a wild context.
 
 ## Script
-This sea turtle is crying for a scientific reason. It drinks a lot of salt water while living in the ocean. That much salt is dangerous for its body. These tears are actually excess salt being pumped out of glands near its eyes. Would you want a built-in salt-crying superpower?
+Why penguins are professional pebble thieves. For Adélie penguins, a nest must be made of stones. These rocks keep their eggs above freezing meltwater. Since stones are scarce, they often snatch them from neighbors. It is a daily social drama just to survive.
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-If we tried this, we would just get dehydrated! Subscribe for more amazing ocean animal facts.
+Living in the Antarctic means doing whatever it takes to keep those eggs dry. Even if it means being a bit of a thief!
 
 ## Question
-Would you want a built-in salt-crying superpower?
+Would you steal from your neighbor to protect your home?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] This sea turtle is crying for a scientific reason.  ->  https://pixabay.com/videos/id-35427/
-2. [exact] It drinks a lot of salt water while living in the ocean.  ->  https://pixabay.com/videos/id-131645/
-3. [generic_by_design] That much salt is dangerous for its body.  ->  https://pixabay.com/videos/id-110877/
-4. [exact] These tears are actually excess salt being pumped out of glands near its eyes.  ->  https://pixabay.com/videos/id-797/
-5. [exact] Would you want a built-in salt-crying superpower?  ->  https://pixabay.com/videos/id-251961/
+1. [exact] Why penguins are professional pebble thieves.  ->  https://pixabay.com/videos/id-30474/
+2. [exact] For Adélie penguins, a nest must be made of stones.  ->  https://pixabay.com/videos/id-137574/
+3. [generic_by_design] These rocks keep their eggs above freezing meltwater.  ->  https://pixabay.com/videos/id-83926/
+4. [exact] Since stones are scarce, they often snatch them from neighbors.  ->  https://pixabay.com/videos/id-178335/
+5. [exact] It is a daily social drama just to survive.  ->  https://pixabay.com/videos/id-180676/
