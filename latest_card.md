@@ -1,25 +1,24 @@
-# One Of The World's Largest Structures Is Built By Life
+# The Secret Behind Clownfish Immunity
 
-https://youtube.com/shorts/yE-Jmwo_-pY  |  slot: behavior_story  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/1wE28JxpbGQ  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Coral reefs are built by thousands of individual polyps working as a colony.
-**Hook (true fact that is hard to believe):** One of the world's largest structures is actually alive.
-**Why chosen:** It changes the viewer's perspective on what a reef actually is.
+**Idea:** Clownfish have a symbiotic relationship where their mucus layer prevents them from being stung by anemones.
+**Hook (survival problem and a strange solution):** Why doesn't the anemone sting the clownfish?
+**Why chosen:** It's a classic paradox of ocean life.
 
 ## Script
-One of the world's largest structures is actually built by living organisms. It appears rock-like, but is formed by billions of tiny animals. These polyps function as colonies to create these massive calcium carbonate formations. Reefs are complex ecosystems supported by these small, collective animal builders. Could you imagine building something that large with your neighbors?
+Why doesn't the anemone sting the clownfish? These tentacles are packed with venom meant to paralyze. The clownfish survives because of its special mucus layer. This slime acts as a chemical shield, tricking the anemone.
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is wild to think that every inch of a coral reef is actually made of thousands of tiny living polyps working as a team.
+It is basically a real-life force field made of slime. Nature is pretty wild.
 
 ## Question
-Could you imagine building something that large with your neighbors?
+If you had a chemical shield, what danger would you hide in?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] One of the world's largest structures is actually built by living organisms.  ->  https://pixabay.com/videos/id-155558/
-2. [exact] It appears rock-like, but is formed by billions of tiny animals.  ->  https://pixabay.com/videos/id-156151/
-3. [exact] These polyps function as colonies to create these massive calcium carbonate formations.  ->  https://pixabay.com/videos/id-123272/
-4. [exact] Reefs are complex ecosystems supported by these small, collective animal builders.  ->  https://pixabay.com/videos/id-156148/
-5. [exact] Could you imagine building something that large with your neighbors?  ->  https://pixabay.com/videos/id-130239/
+1. [exact] Why doesn't the anemone sting the clownfish?  ->  https://pixabay.com/videos/id-198790/
+2. [generic_by_design] These tentacles are packed with venom meant to paralyze.  ->  https://pixabay.com/videos/id-79998/
+3. [exact] The clownfish survives because of its special mucus layer.  ->  https://pixabay.com/videos/id-263255/
+4. [exact] This slime acts as a chemical shield, tricking the anemone.  ->  https://pixabay.com/videos/id-39168/
