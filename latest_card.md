@@ -1,25 +1,25 @@
-# The Unique Way Land Crabs Breathe
+# Certain Sea Anemones Can Detach And Swim Away
 
-https://youtube.com/shorts/KrbXHzICXZc  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/-lnupsJGEeo  |  slot: behavior_story  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Crabs use their gills to breathe, but they must keep them moist to survive on land.
-**Hook (common mistake and its correction):** Stop thinking crabs breathe air like us.
-**Why chosen:** Corrects a common assumption about respiratory systems.
+**Idea:** When threatened by sea stars, certain sea anemones can detach their base and 'swim' away by using rhythmic, thrashing undulations of their body column.
+**Hook (unexpected ability):** This plant-like animal can actually run away.
+**Why chosen:** It challenges the common misconception that sea anemones are stationary plants.
 
 ## Script
-Stop thinking crabs breathe air like us. While some species evolved specialized pseudolungs, many still rely on gills. These crabs must keep their gill chambers moist to function. They often carry water reservoirs to prevent their respiratory organs from drying. Without moisture, could they survive on land?
+This plant-like animal can actually run away. When threatened by sea stars, certain sea anemones refuse to sit still. They completely detach their base from the rock. Rhythmic thrashing of their body lets them swim through the water. Would you ever guess an anemone could swim like that?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is fascinating how they adapted their gills to function outside of the water. Nature finds a way to survive!
+Seeing a sea anemone detach and thrash through the water is wild! Would you ever expect it to swim?
 
 ## Question
-Have you ever spotted a crab wandering far from the water?
+Have you ever seen a sea anemone swim to escape danger?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Stop thinking crabs breathe air like us.  ->  https://pixabay.com/videos/id-286992/
-2. [generic_by_design] While some species evolved specialized pseudolungs, many still rely on gills.  ->  https://pixabay.com/videos/id-23334/
-3. [exact] These crabs must keep their gill chambers moist to function.  ->  https://pixabay.com/videos/id-70597/
-4. [exact] They often carry water reservoirs to prevent their respiratory organs from drying.  ->  https://pixabay.com/videos/id-136463/
-5. [exact] Without moisture, could they survive on land?  ->  https://pixabay.com/videos/id-85305/
+1. [exact] This plant-like animal can actually run away.  ->  https://pixabay.com/videos/id-265144/
+2. [generic_by_design] When threatened by sea stars, certain sea anemones refuse to sit still.  ->  https://pixabay.com/videos/id-216275/
+3. [exact] They completely detach their base from the rock.  ->  https://pixabay.com/videos/id-273756/
+4. [exact] Rhythmic thrashing of their body lets them swim through the water.  ->  https://pixabay.com/videos/id-265145/
+5. [exact] Would you ever guess an anemone could swim like that?  ->  https://pixabay.com/videos/id-134169/
