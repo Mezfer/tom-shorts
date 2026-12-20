@@ -1,25 +1,24 @@
-# Certain Sea Anemones Can Detach And Swim Away
+# Hermit Crabs Hold Organized House-Swapping Parties
 
-https://youtube.com/shorts/-lnupsJGEeo  |  slot: behavior_story  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/Bppu89Xnm1M  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
 
-**Idea:** When threatened by sea stars, certain sea anemones can detach their base and 'swim' away by using rhythmic, thrashing undulations of their body column.
-**Hook (unexpected ability):** This plant-like animal can actually run away.
-**Why chosen:** It challenges the common misconception that sea anemones are stationary plants.
+**Idea:** Hermit crabs go through an inheritance-like social event called a vacancy chain to trade shells.
+**Hook (survival problem and a strange solution):** The most organized house-swapping event in the ocean.
+**Why chosen:** The organized chaos is visually satisfying and informative.
 
 ## Script
-This plant-like animal can actually run away. When threatened by sea stars, certain sea anemones refuse to sit still. They completely detach their base from the rock. Rhythmic thrashing of their body lets them swim through the water. Would you ever guess an anemone could swim like that?
+The most organized house-swapping event in the ocean. Finding a new shell is a major survival problem for a growing hermit crab. Instead of fighting, they form a line by size. They coordinate a vacancy chain so everyone gets a better home.
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Seeing a sea anemone detach and thrash through the water is wild! Would you ever expect it to swim?
+It is amazing how they coordinate this perfectly without saying a word. Nature is truly a team effort.
 
 ## Question
-Have you ever seen a sea anemone swim to escape danger?
+Would you trade your house if it meant everyone else got a better one too?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] This plant-like animal can actually run away.  ->  https://pixabay.com/videos/id-265144/
-2. [generic_by_design] When threatened by sea stars, certain sea anemones refuse to sit still.  ->  https://pixabay.com/videos/id-216275/
-3. [exact] They completely detach their base from the rock.  ->  https://pixabay.com/videos/id-273756/
-4. [exact] Rhythmic thrashing of their body lets them swim through the water.  ->  https://pixabay.com/videos/id-265145/
-5. [exact] Would you ever guess an anemone could swim like that?  ->  https://pixabay.com/videos/id-134169/
+1. [exact] The most organized house-swapping event in the ocean.  ->  https://pixabay.com/videos/id-128420/
+2. [exact] Finding a new shell is a major survival problem for a growing hermit crab.  ->  https://pixabay.com/videos/id-3918/
+3. [exact] Instead of fighting, they form a line by size.  ->  https://pixabay.com/videos/id-148247/
+4. [generic_by_design] They coordinate a vacancy chain so everyone gets a better home.  ->  https://pixabay.com/videos/id-213616/
