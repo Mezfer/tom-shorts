@@ -1,24 +1,24 @@
-# Hermit Crabs Hold Organized House-Swapping Parties
+# Sea Turtles Navigate Back to Their Natal Regions
 
-https://youtube.com/shorts/Bppu89Xnm1M  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/YrUsVDa9fxY  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Hermit crabs go through an inheritance-like social event called a vacancy chain to trade shells.
-**Hook (survival problem and a strange solution):** The most organized house-swapping event in the ocean.
-**Why chosen:** The organized chaos is visually satisfying and informative.
+**Idea:** Sea turtles return to the exact beach where they hatched to lay their own eggs.
+**Hook (behavior that looks impossible):** How do sea turtles find their birthplace?
+**Why chosen:** The precision of their navigation is genuinely fascinating.
 
 ## Script
-The most organized house-swapping event in the ocean. Finding a new shell is a major survival problem for a growing hermit crab. Instead of fighting, they form a line by size. They coordinate a vacancy chain so everyone gets a better home.
+Can sea turtles navigate back to their birthplace? These creatures travel across vast, open oceans. Many return to the general coastal region where they hatched. Do they use magnetic fields to find their home?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is amazing how they coordinate this perfectly without saying a word. Nature is truly a team effort.
+It is mind-blowing how they navigate such huge distances just to return to the exact spot where they started life.
 
 ## Question
-Would you trade your house if it meant everyone else got a better one too?
+Do you think they use the stars or the magnetic field to find their way back?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] The most organized house-swapping event in the ocean.  ->  https://pixabay.com/videos/id-128420/
-2. [exact] Finding a new shell is a major survival problem for a growing hermit crab.  ->  https://pixabay.com/videos/id-3918/
-3. [exact] Instead of fighting, they form a line by size.  ->  https://pixabay.com/videos/id-148247/
-4. [generic_by_design] They coordinate a vacancy chain so everyone gets a better home.  ->  https://pixabay.com/videos/id-213616/
+1. [exact] Can sea turtles navigate back to their birthplace?  ->  https://pixabay.com/videos/id-273304/
+2. [generic_by_design] These creatures travel across vast, open oceans.  ->  https://pixabay.com/videos/id-87211/
+3. [exact] Many return to the general coastal region where they hatched.  ->  https://pixabay.com/videos/id-244755/
+4. [exact] Do they use magnetic fields to find their home?  ->  https://pixabay.com/videos/id-243732/
