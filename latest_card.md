@@ -1,24 +1,25 @@
-# Sea Turtles Navigate Back to Their Natal Regions
+# Dolphin Echolocation Capabilities
 
-https://youtube.com/shorts/YrUsVDa9fxY  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/p23O6z0DlQY  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Sea turtles return to the exact beach where they hatched to lay their own eggs.
-**Hook (behavior that looks impossible):** How do sea turtles find their birthplace?
-**Why chosen:** The precision of their navigation is genuinely fascinating.
+**Idea:** Dolphins utilize echolocation by clicking and receiving returning echoes to map their environment in high detail.
+**Hook (curiosity-raising science question):** How do dolphins see in pitch-black ocean water?
+**Why chosen:** It explains a 'superpower' using accessible science.
 
 ## Script
-Can sea turtles navigate back to their birthplace? These creatures travel across vast, open oceans. Many return to the general coastal region where they hatched. Do they use magnetic fields to find their home?
+How do dolphins navigate in murky ocean waters? While dolphins use their eyes, they also rely on echolocation. They emit rapid clicks that bounce off surrounding objects. Returning echoes help many species map their underwater environment. Could you navigate your own home using only sound?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is mind-blowing how they navigate such huge distances just to return to the exact spot where they started life.
+It is basically like having a biological sonar system built into their heads. Pretty wild, right?
 
 ## Question
-Do you think they use the stars or the magnetic field to find their way back?
+Could you navigate your own home using only sound?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Can sea turtles navigate back to their birthplace?  ->  https://pixabay.com/videos/id-273304/
-2. [generic_by_design] These creatures travel across vast, open oceans.  ->  https://pixabay.com/videos/id-87211/
-3. [exact] Many return to the general coastal region where they hatched.  ->  https://pixabay.com/videos/id-244755/
-4. [exact] Do they use magnetic fields to find their home?  ->  https://pixabay.com/videos/id-243732/
+1. [exact] How do dolphins navigate in murky ocean waters?  ->  https://pixabay.com/videos/id-176275/
+2. [exact] While dolphins use their eyes, they also rely on echolocation.  ->  https://pixabay.com/videos/id-74891/
+3. [exact] They emit rapid clicks that bounce off surrounding objects.  ->  https://pixabay.com/videos/id-372240/
+4. [exact] Returning echoes help many species map their underwater environment.  ->  https://pixabay.com/videos/id-378772/
+5. [generic_by_design] Could you navigate your own home using only sound?  ->  https://pixabay.com/videos/id-253371/
