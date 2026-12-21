@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-21T21:05:34Z
+Updated: 2026-12-21T23:41:26Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 160 | measured (at least 2 days old): 155
+Videos logged: 161 | measured (at least 2 days old): 155
 
 ## By Hook type
 
@@ -16,7 +16,7 @@ Videos logged: 160 | measured (at least 2 days old): 155
 | survival problem and a strange solution | 19 | 581 | n/a | n/a |
 | gradual reveal of an anatomical secret | 20 | 577 | n/a | n/a |
 | unexpected ability | 27 | 557 | n/a | n/a |
-| comparison with something familiar | 20 | 464 | n/a | n/a |
+| comparison with something familiar | 20 | 463 | n/a | n/a |
 | true fact that is hard to believe | 17 | 403 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
@@ -31,7 +31,7 @@ Videos logged: 160 | measured (at least 2 days old): 155
 | sea lion | 8 | 900 | n/a | n/a |
 | whale shark | 5 | 892 | n/a | n/a |
 | manta ray (too few to conclude) | 1 | 872 | n/a | n/a |
-| stingray | 8 | 864 | n/a | n/a |
+| stingray | 8 | 863 | n/a | n/a |
 | seal | 9 | 772 | n/a | n/a |
 | nudibranch | 4 | 758 | n/a | n/a |
 | starfish | 9 | 625 | n/a | n/a |
@@ -52,7 +52,7 @@ Videos logged: 160 | measured (at least 2 days old): 155
 | jellyfish | 9 | 249 | n/a | n/a |
 | humpback whale | 3 | 224 | n/a | n/a |
 | sea otter (too few to conclude) | 1 | 178 | n/a | n/a |
-| coral reef | 10 | 171 | n/a | n/a |
+| coral reef | 10 | 172 | n/a | n/a |
 | sea urchin (too few to conclude) | 2 | 128 | n/a | n/a |
 | great white shark (too few to conclude) | 1 | 30 | n/a | n/a |
 

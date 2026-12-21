@@ -1,25 +1,24 @@
-# Dolphin Echolocation Capabilities
+# You Are Misidentifying Seals On Land
 
-https://youtube.com/shorts/p23O6z0DlQY  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/iX0_j9LE-u0  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Dolphins utilize echolocation by clicking and receiving returning echoes to map their environment in high detail.
-**Hook (curiosity-raising science question):** How do dolphins see in pitch-black ocean water?
-**Why chosen:** It explains a 'superpower' using accessible science.
+**Idea:** Phocid seals (true seals) cannot rotate their hind flippers forward, meaning they must move on land by undulating their bodies.
+**Hook (common mistake and its correction):** You've been misidentifying seals on land.
+**Why chosen:** Clearing up a common misconception provides high educational value.
 
 ## Script
-How do dolphins navigate in murky ocean waters? While dolphins use their eyes, they also rely on echolocation. They emit rapid clicks that bounce off surrounding objects. Returning echoes help many species map their underwater environment. Could you navigate your own home using only sound?
+You've been misidentifying seals on land. Most people think they walk on all fours, but that is a sea lion. True seals cannot rotate their hind flippers forward. They are stuck undulating their bodies to move around.
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is basically like having a biological sonar system built into their heads. Pretty wild, right?
+It is easy to mix them up, but the flippers are the giveaway. True seals are built for the water, not for walking on the sand!
 
 ## Question
-Could you navigate your own home using only sound?
+Have you ever seen a seal moving on land in person?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] How do dolphins navigate in murky ocean waters?  ->  https://pixabay.com/videos/id-176275/
-2. [exact] While dolphins use their eyes, they also rely on echolocation.  ->  https://pixabay.com/videos/id-74891/
-3. [exact] They emit rapid clicks that bounce off surrounding objects.  ->  https://pixabay.com/videos/id-372240/
-4. [exact] Returning echoes help many species map their underwater environment.  ->  https://pixabay.com/videos/id-378772/
-5. [generic_by_design] Could you navigate your own home using only sound?  ->  https://pixabay.com/videos/id-253371/
+1. [exact] You've been misidentifying seals on land.  ->  https://pixabay.com/videos/id-205259/
+2. [exact] Most people think they walk on all fours, but that is a sea lion.  ->  https://pixabay.com/videos/id-136350/
+3. [exact] True seals cannot rotate their hind flippers forward.  ->  https://pixabay.com/videos/id-171604/
+4. [exact] They are stuck undulating their bodies to move around.  ->  https://pixabay.com/videos/id-273311/
