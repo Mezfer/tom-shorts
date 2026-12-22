@@ -1,25 +1,25 @@
-# Penguins Stay Dry With Specialized Feathers
+# Cuttlefish Are Rapid Color Changers
 
-https://youtube.com/shorts/Icm9M3rjtL8  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/9ZQRFiXWQr8  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Penguin feathers are densely packed and oily to create a waterproof barrier against freezing water.
-**Hook (survival problem and a strange solution):** How do penguins stay dry in freezing oceans?
-**Why chosen:** Explains a relatable survival mechanism for a charismatic animal.
+**Idea:** Cuttlefish use chromatophores to change skin color faster than any other animal.
+**Hook (behavior that looks impossible):** The fastest color-changing master in the ocean.
+**Why chosen:** Visually stunning footage does the heavy lifting.
 
 ## Script
-Penguins thrive in freezing oceans. Water could easily soak them. Instead, they possess densely packed, interlocking feathers. These structures, aided by some oils, repel water. Does this insulation keep them warm?
+Cuttlefish are among the fastest color-changing animals. They use specialized skin cells called chromatophores. Their nervous system controls these cells directly. This allows for rapid, complex camouflage adjustments. Could you imagine having skin that changes on command?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Nature's engineering is incredible. The way they lock those feathers together is like a natural dry suit.
+Nature's own high-speed display. The way these creatures sync their brain to their skin is absolutely wild to watch.
 
 ## Question
-Do you think you could survive in icy water with only a waterproof coat?
+If you could change your skin color to match your background, where would you hide?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Penguins thrive in freezing oceans.  ->  https://pixabay.com/videos/id-115176/
-2. [generic_by_design] Water could easily soak them.  ->  https://pixabay.com/videos/id-85674/
-3. [exact] Instead, they possess densely packed, interlocking feathers.  ->  https://pixabay.com/videos/id-136325/
-4. [exact] These structures, aided by some oils, repel water.  ->  https://pixabay.com/videos/id-94457/
-5. [exact] Does this insulation keep them warm?  ->  https://pixabay.com/videos/id-6641/
+1. [exact] Cuttlefish are among the fastest color-changing animals.  ->  https://pixabay.com/videos/id-259361/
+2. [exact] They use specialized skin cells called chromatophores.  ->  https://pixabay.com/videos/id-277228/
+3. [generic_by_design] Their nervous system controls these cells directly.  ->  https://pixabay.com/videos/id-106870/
+4. [exact] This allows for rapid, complex camouflage adjustments.  ->  https://pixabay.com/videos/id-277223/
+5. [exact] Could you imagine having skin that changes on command?  ->  https://pixabay.com/videos/id-277225/
