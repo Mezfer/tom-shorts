@@ -1,14 +1,14 @@
 # Tom Facts performance report
 
-Updated: 2026-12-21T23:41:26Z
+Updated: 2026-12-22T02:55:03Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 161 | measured (at least 2 days old): 155
+Videos logged: 162 | measured (at least 2 days old): 156
 
 ## By Hook type
 
 | Hook type | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| common mistake and its correction | 4 | 926 | n/a | n/a |
+| common mistake and its correction | 5 | 945 | n/a | n/a |
 | comparison between two animals | 5 | 763 | n/a | n/a |
 | behavior that looks impossible | 21 | 660 | n/a | n/a |
 | curiosity-raising science question | 8 | 585 | n/a | n/a |
@@ -34,8 +34,8 @@ Videos logged: 161 | measured (at least 2 days old): 155
 | stingray | 8 | 863 | n/a | n/a |
 | seal | 9 | 772 | n/a | n/a |
 | nudibranch | 4 | 758 | n/a | n/a |
+| crab | 8 | 662 | n/a | n/a |
 | starfish | 9 | 625 | n/a | n/a |
-| crab | 7 | 611 | n/a | n/a |
 | dolphin | 9 | 570 | n/a | n/a |
 | octopus | 6 | 569 | n/a | n/a |
 | sea anemone | 9 | 550 | n/a | n/a |
@@ -63,7 +63,7 @@ Videos logged: 161 | measured (at least 2 days old): 155
 | Biggest Animals In The Sea | 8 | 776 | n/a | n/a |
 | Ocean Survival Battles | 6 | 690 | n/a | n/a |
 | Strangest Hunting Tricks | 13 | 564 | n/a | n/a |
-| Sea Abilities That Sound Fake | 116 | 559 | n/a | n/a |
+| Sea Abilities That Sound Fake | 117 | 563 | n/a | n/a |
 | Scary-Looking But Surprising | 3 | 505 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 | Deep Ocean Secrets | 3 | 141 | n/a | n/a |
@@ -72,7 +72,7 @@ Videos logged: 161 | measured (at least 2 days old): 155
 
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| clear_fact | 79 | 599 | n/a | n/a |
+| clear_fact | 80 | 605 | n/a | n/a |
 | comparison_puzzle | 55 | 554 | n/a | n/a |
 | behavior_story | 15 | 440 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
@@ -81,14 +81,14 @@ Videos logged: 161 | measured (at least 2 days old): 155
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 135 | 584 | n/a | n/a |
+| under 25s | 136 | 587 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos
 
 - 1344 views: Orcas Are Actually The Largest Dolphins (common mistake and its correction)
 - 1228 views: The Whale Shark's Mysterious Tiny Teeth (gradual reveal of an anatomical secret)
-- 1197 views: The Secret Difference Between Seals And Sea Lions (common mistake and its correction)
+- 1200 views: The Secret Difference Between Seals And Sea Lions (common mistake and its correction)
 - 1129 views: The Moray Eel Has Hidden Throat Jaws (gradual reveal of an anatomical secret)
 - 1114 views: Dolphins Sleep With One Eye Open (unexpected ability)
 

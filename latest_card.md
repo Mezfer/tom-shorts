@@ -1,24 +1,25 @@
-# You Are Misidentifying Seals On Land
+# The Truth About The Moray Eel's Scary Expression
 
-https://youtube.com/shorts/iX0_j9LE-u0  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/3XMwINjE0ok  |  slot: clear_fact  |  series: Scary-Looking But Surprising
 
-**Idea:** Phocid seals (true seals) cannot rotate their hind flippers forward, meaning they must move on land by undulating their bodies.
-**Hook (common mistake and its correction):** You've been misidentifying seals on land.
-**Why chosen:** Clearing up a common misconception provides high educational value.
+**Idea:** Moray eels must keep their mouths open to pump water over their gills for breathing.
+**Hook (unexpected ability):** Why does the moray eel look aggressive?
+**Why chosen:** Humanizes a 'scary' looking animal.
 
 ## Script
-You've been misidentifying seals on land. Most people think they walk on all fours, but that is a sea lion. True seals cannot rotate their hind flippers forward. They are stuck undulating their bodies to move around.
+Why does the moray eel look aggressive? It looks like it is ready to strike at anything nearby. But that open mouth is actually for ventilation. The eel must keep its mouth open to pump water over its gills to breathe. It is just trying to get enough oxygen.
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is easy to mix them up, but the flippers are the giveaway. True seals are built for the water, not for walking on the sand!
+They definitely have a scary look, but it is really just about breathing! Nature is full of surprises.
 
 ## Question
-Have you ever seen a seal moving on land in person?
+Did you think they were just being aggressive?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] You've been misidentifying seals on land.  ->  https://pixabay.com/videos/id-205259/
-2. [exact] Most people think they walk on all fours, but that is a sea lion.  ->  https://pixabay.com/videos/id-136350/
-3. [exact] True seals cannot rotate their hind flippers forward.  ->  https://pixabay.com/videos/id-171604/
-4. [exact] They are stuck undulating their bodies to move around.  ->  https://pixabay.com/videos/id-273311/
+1. [exact] Why does the moray eel look aggressive?  ->  https://pixabay.com/videos/id-216273/
+2. [exact] It looks like it is ready to strike at anything nearby.  ->  https://pixabay.com/videos/id-219676/
+3. [generic_by_design] But that open mouth is actually for ventilation.  ->  https://pixabay.com/videos/id-342815/
+4. [exact] The eel must keep its mouth open to pump water over its gills to breathe.  ->  https://pixabay.com/videos/id-216289/
+5. [exact] It is just trying to get enough oxygen.  ->  https://pixabay.com/videos/id-254703/
