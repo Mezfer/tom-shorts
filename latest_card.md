@@ -1,24 +1,25 @@
-# This Starfish Will Cut Off Its Own Arm
+# The Remarkable Longevity of Sea Anemones
 
-https://youtube.com/shorts/78Feqn0NDMw  |  slot: behavior_story  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/jTErb5YyOR4  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Some starfish species can voluntarily shed an arm to distract a predator and escape certain death.
-**Hook (survival problem and a strange solution):** This starfish will cut off its own arm today.
-**Why chosen:** Autotomy is a high-stakes survival behavior that is visceral and easy to understand.
+**Idea:** Some sea anemones are known to be long-lived, with some estimates suggesting they can live for centuries in the wild.
+**Hook (curiosity-raising science question):** Can this animal live for centuries?
+**Why chosen:** Longevity always peaks human curiosity.
 
 ## Script
-This starfish will cut off its own arm today. If a predator grabs it, the starfish faces a choice: lose a limb or lose its life. It triggers a chemical signal to instantly soften its connective tissue. The arm drops off, leaving the attacker behind while the body crawls to safety.
+Can sea anemones live for centuries? Though plant-like, these are complex, predatory animals. Many species exhibit impressive, long-term survival capabilities. Some estimates suggest lifespans potentially spanning centuries. What allows such stationary creatures to persist so long?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is wild how they just let the arm go to survive. Nature is truly strange sometimes.
+It is wild to think about an animal being that old while staying in the same spot for its entire life. Nature is full of surprises.
 
 ## Question
-Would you drop a limb to escape if you were a starfish?
+If you could live for centuries, would you choose to stay in one place like this anemone?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] This starfish will cut off its own arm today.  ->  https://pixabay.com/videos/id-350693/
-2. [generic_by_design] If a predator grabs it, the starfish faces a choice: lose a limb or lose its life.  ->  https://pixabay.com/videos/id-19609/
-3. [generic_by_design] It triggers a chemical signal to instantly soften its connective tissue.  ->  https://pixabay.com/videos/id-64630/
-4. [generic_by_design] The arm drops off, leaving the attacker behind while the body crawls to safety.  ->  https://pixabay.com/videos/id-136600/
+1. [exact] Can sea anemones live for centuries?  ->  https://pixabay.com/videos/id-229137/
+2. [exact] Though plant-like, these are complex, predatory animals.  ->  https://pixabay.com/videos/id-49714/
+3. [generic_by_design] Many species exhibit impressive, long-term survival capabilities.  ->  https://pixabay.com/videos/id-26572/
+4. [exact] Some estimates suggest lifespans potentially spanning centuries.  ->  https://pixabay.com/videos/id-129697/
+5. [exact] What allows such stationary creatures to persist so long?  ->  https://pixabay.com/videos/id-164686/

@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-23T18:58:24Z
+Updated: 2026-12-23T22:01:45Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 166 | measured (at least 2 days old): 159
+Videos logged: 167 | measured (at least 2 days old): 160
 
 ## By Hook type
 
@@ -12,10 +12,10 @@ Videos logged: 166 | measured (at least 2 days old): 159
 | comparison between two animals | 5 | 763 | n/a | n/a |
 | behavior that looks impossible | 22 | 650 | n/a | n/a |
 | survival problem and a strange solution | 20 | 597 | n/a | n/a |
-| curiosity-raising science question | 8 | 585 | n/a | n/a |
 | surprising result first, then the reason | 8 | 582 | n/a | n/a |
 | gradual reveal of an anatomical secret | 20 | 577 | n/a | n/a |
 | unexpected ability | 28 | 542 | n/a | n/a |
+| curiosity-raising science question | 9 | 523 | n/a | n/a |
 | comparison with something familiar | 20 | 464 | n/a | n/a |
 | true fact that is hard to believe | 17 | 403 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
@@ -37,11 +37,11 @@ Videos logged: 166 | measured (at least 2 days old): 159
 | crab | 8 | 664 | n/a | n/a |
 | starfish | 9 | 625 | n/a | n/a |
 | hermit crab | 4 | 624 | n/a | n/a |
-| dolphin | 9 | 570 | n/a | n/a |
 | octopus | 6 | 569 | n/a | n/a |
 | cuttlefish | 7 | 538 | n/a | n/a |
 | penguin | 7 | 518 | n/a | n/a |
 | sea turtle | 10 | 517 | n/a | n/a |
+| dolphin | 10 | 516 | n/a | n/a |
 | sea anemone | 10 | 510 | n/a | n/a |
 | lobster (too few to conclude) | 2 | 500 | n/a | n/a |
 | blue whale (too few to conclude) | 2 | 498 | n/a | n/a |
@@ -63,7 +63,7 @@ Videos logged: 166 | measured (at least 2 days old): 159
 | Biggest Animals In The Sea | 8 | 776 | n/a | n/a |
 | Ocean Survival Battles | 6 | 691 | n/a | n/a |
 | Strangest Hunting Tricks | 13 | 564 | n/a | n/a |
-| Sea Abilities That Sound Fake | 120 | 561 | n/a | n/a |
+| Sea Abilities That Sound Fake | 121 | 557 | n/a | n/a |
 | Scary-Looking But Surprising | 3 | 505 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 | Deep Ocean Secrets | 3 | 141 | n/a | n/a |
@@ -73,7 +73,7 @@ Videos logged: 166 | measured (at least 2 days old): 159
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | clear_fact | 81 | 603 | n/a | n/a |
-| comparison_puzzle | 56 | 561 | n/a | n/a |
+| comparison_puzzle | 57 | 551 | n/a | n/a |
 | behavior_story | 16 | 422 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
@@ -81,7 +81,7 @@ Videos logged: 166 | measured (at least 2 days old): 159
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 139 | 585 | n/a | n/a |
+| under 25s | 140 | 581 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos
