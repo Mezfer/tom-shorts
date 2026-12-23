@@ -1,25 +1,25 @@
-# Cuttlefish Are Rapid Color Changers
+# Sea Lions Glide Like Birds Underwater
 
-https://youtube.com/shorts/9ZQRFiXWQr8  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/Gund8zIdo0A  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Cuttlefish use chromatophores to change skin color faster than any other animal.
-**Hook (behavior that looks impossible):** The fastest color-changing master in the ocean.
-**Why chosen:** Visually stunning footage does the heavy lifting.
+**Idea:** Sea lions use their large flippers to 'fly' through the water.
+**Hook (comparison with something familiar):** Sea lions don't swim, they fly.
+**Why chosen:** Strong visual contrast between land clumsiness and water grace.
 
 ## Script
-Cuttlefish are among the fastest color-changing animals. They use specialized skin cells called chromatophores. Their nervous system controls these cells directly. This allows for rapid, complex camouflage adjustments. Could you imagine having skin that changes on command?
+Sea lions use their flippers to glide through the water. Watch their large front flippers propel them forward. This motion resembles a bird flapping its wings in the air. They maneuver gracefully through the deep ocean currents. Do you think this movement style is efficient for hunting fish?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Nature's own high-speed display. The way these creatures sync their brain to their skin is absolutely wild to watch.
+It is wild how much their movement mimics birds in flight. Imagine if they had feathers instead of fur!
 
 ## Question
-If you could change your skin color to match your background, where would you hide?
+Do you think this flight style makes them faster than fish?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Cuttlefish are among the fastest color-changing animals.  ->  https://pixabay.com/videos/id-259361/
-2. [exact] They use specialized skin cells called chromatophores.  ->  https://pixabay.com/videos/id-277228/
-3. [generic_by_design] Their nervous system controls these cells directly.  ->  https://pixabay.com/videos/id-106870/
-4. [exact] This allows for rapid, complex camouflage adjustments.  ->  https://pixabay.com/videos/id-277223/
-5. [exact] Could you imagine having skin that changes on command?  ->  https://pixabay.com/videos/id-277225/
+1. [exact] Sea lions use their flippers to glide through the water.  ->  https://pixabay.com/videos/id-139245/
+2. [exact] Watch their large front flippers propel them forward.  ->  https://pixabay.com/videos/id-139248/
+3. [generic_by_design] This motion resembles a bird flapping its wings in the air.  ->  https://pixabay.com/videos/id-15886/
+4. [exact] They maneuver gracefully through the deep ocean currents.  ->  https://pixabay.com/videos/id-139246/
+5. [exact] Do you think this movement style is efficient for hunting fish?  ->  https://pixabay.com/videos/id-130849/
