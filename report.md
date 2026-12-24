@@ -1,14 +1,14 @@
 # Tom Facts performance report
 
-Updated: 2026-12-23T22:01:45Z
+Updated: 2026-12-24T01:58:29Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 167 | measured (at least 2 days old): 160
+Videos logged: 168 | measured (at least 2 days old): 161
 
 ## By Hook type
 
 | Hook type | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| common mistake and its correction | 5 | 947 | n/a | n/a |
+| common mistake and its correction | 6 | 941 | n/a | n/a |
 | comparison between two animals | 5 | 763 | n/a | n/a |
 | behavior that looks impossible | 22 | 650 | n/a | n/a |
 | survival problem and a strange solution | 20 | 597 | n/a | n/a |
@@ -32,7 +32,7 @@ Videos logged: 167 | measured (at least 2 days old): 160
 | whale shark | 5 | 892 | n/a | n/a |
 | manta ray (too few to conclude) | 1 | 872 | n/a | n/a |
 | stingray | 8 | 864 | n/a | n/a |
-| seal | 9 | 772 | n/a | n/a |
+| seal | 10 | 786 | n/a | n/a |
 | nudibranch | 4 | 758 | n/a | n/a |
 | crab | 8 | 664 | n/a | n/a |
 | starfish | 9 | 625 | n/a | n/a |
@@ -46,7 +46,7 @@ Videos logged: 167 | measured (at least 2 days old): 160
 | lobster (too few to conclude) | 2 | 500 | n/a | n/a |
 | blue whale (too few to conclude) | 2 | 498 | n/a | n/a |
 | seahorse | 4 | 430 | n/a | n/a |
-| clownfish | 6 | 361 | n/a | n/a |
+| clownfish | 6 | 362 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 | lionfish (too few to conclude) | 2 | 306 | n/a | n/a |
 | jellyfish | 9 | 249 | n/a | n/a |
@@ -63,7 +63,7 @@ Videos logged: 167 | measured (at least 2 days old): 160
 | Biggest Animals In The Sea | 8 | 776 | n/a | n/a |
 | Ocean Survival Battles | 6 | 691 | n/a | n/a |
 | Strangest Hunting Tricks | 13 | 564 | n/a | n/a |
-| Sea Abilities That Sound Fake | 121 | 557 | n/a | n/a |
+| Sea Abilities That Sound Fake | 122 | 560 | n/a | n/a |
 | Scary-Looking But Surprising | 3 | 505 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 | Deep Ocean Secrets | 3 | 141 | n/a | n/a |
@@ -73,7 +73,7 @@ Videos logged: 167 | measured (at least 2 days old): 160
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | clear_fact | 81 | 603 | n/a | n/a |
-| comparison_puzzle | 57 | 551 | n/a | n/a |
+| comparison_puzzle | 58 | 558 | n/a | n/a |
 | behavior_story | 16 | 422 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
@@ -81,7 +81,7 @@ Videos logged: 167 | measured (at least 2 days old): 160
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 140 | 581 | n/a | n/a |
+| under 25s | 141 | 584 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos
