@@ -1,25 +1,25 @@
-# The Octopus That Carries Its Own Home
+# Dolphins Are Watching You From The Surface
 
-https://youtube.com/shorts/fQw-IlY2emI  |  slot: behavior_story  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/S_NZHj86bJ0  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
 
-**Idea:** When threatened, some octopuses pile up coconut shells or rocks to hide inside for protection.
-**Hook (behavior that looks impossible):** See the octopus that carries its own home.
-**Why chosen:** Tool use in invertebrates is highly counterintuitive and viral.
+**Idea:** Dolphins have a specialized behavior where they 'spyhop' to view objects above the water's surface.
+**Hook (behavior that looks impossible):** Dolphins are watching you from the surface.
+**Why chosen:** It frames the animal as an observer rather than just a swimmer.
 
 ## Script
-See the octopus that carries its own home. In open sand, there is nowhere to hide from predators. Some octopuses find coconut shells or rocks to carry across the seafloor. When threatened, they quickly pile them up to build a portable fortress. Would you carry your house around if you were in danger?
+Dolphins are watching you from the surface. It looks like they are just poking their heads out for fun. This behavior is called spyhopping. They are actually intentionally observing the world above the surface. Would you feel watched if you saw a dolphin staring at you?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is amazing to see an animal plan ahead for its own safety like this. Nature is full of surprises!
+Imagine being on a boat and locking eyes with a dolphin spyhopping right next to you. Pretty wild, right?
 
 ## Question
-Would you carry your house around if you were in danger?
+Would you feel watched if you saw a dolphin staring at you?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] See the octopus that carries its own home.  ->  https://pixabay.com/videos/id-152482/
-2. [generic_by_design] In open sand, there is nowhere to hide from predators.  ->  https://pixabay.com/videos/id-300204/
-3. [generic_by_design] Some octopuses find coconut shells or rocks to carry across the seafloor.  ->  https://pixabay.com/videos/id-127256/
-4. [generic_by_design] When threatened, they quickly pile them up to build a portable fortress.  ->  https://pixabay.com/videos/id-81165/
-5. [generic_by_design] Would you carry your house around if you were in danger?  ->  https://pixabay.com/videos/id-124840/
+1. [exact] Dolphins are watching you from the surface.  ->  https://pixabay.com/videos/id-30966/
+2. [exact] It looks like they are just poking their heads out for fun.  ->  https://pixabay.com/videos/id-110317/
+3. [generic_by_design] This behavior is called spyhopping.  ->  https://pixabay.com/videos/id-129169/
+4. [exact] They are actually intentionally observing the world above the surface.  ->  https://pixabay.com/videos/id-149766/
+5. [exact] Would you feel watched if you saw a dolphin staring at you?  ->  https://pixabay.com/videos/id-110313/

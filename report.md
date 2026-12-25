@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-25T18:41:13Z
+Updated: 2026-12-25T22:00:36Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 171 | measured (at least 2 days old): 165
+Videos logged: 172 | measured (at least 2 days old): 166
 
 ## By Hook type
 
@@ -11,7 +11,7 @@ Videos logged: 171 | measured (at least 2 days old): 165
 | common mistake and its correction | 6 | 943 | n/a | n/a |
 | comparison between two animals | 5 | 763 | n/a | n/a |
 | behavior that looks impossible | 23 | 664 | n/a | n/a |
-| survival problem and a strange solution | 21 | 601 | n/a | n/a |
+| survival problem and a strange solution | 22 | 616 | n/a | n/a |
 | surprising result first, then the reason | 8 | 584 | n/a | n/a |
 | gradual reveal of an anatomical secret | 20 | 578 | n/a | n/a |
 | unexpected ability | 29 | 531 | n/a | n/a |
@@ -35,7 +35,7 @@ Videos logged: 171 | measured (at least 2 days old): 165
 | seal | 10 | 787 | n/a | n/a |
 | nudibranch | 4 | 758 | n/a | n/a |
 | crab | 8 | 665 | n/a | n/a |
-| starfish | 9 | 626 | n/a | n/a |
+| starfish | 10 | 656 | n/a | n/a |
 | hermit crab | 4 | 626 | n/a | n/a |
 | cuttlefish | 8 | 591 | n/a | n/a |
 | octopus | 6 | 569 | n/a | n/a |
@@ -62,7 +62,7 @@ Videos logged: 171 | measured (at least 2 days old): 165
 |---|---|---|---|---|
 | Biggest Animals In The Sea | 8 | 777 | n/a | n/a |
 | Ocean Survival Battles | 6 | 692 | n/a | n/a |
-| Sea Abilities That Sound Fake | 125 | 568 | n/a | n/a |
+| Sea Abilities That Sound Fake | 126 | 571 | n/a | n/a |
 | Strangest Hunting Tricks | 13 | 564 | n/a | n/a |
 | Scary-Looking But Surprising | 4 | 433 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
@@ -74,21 +74,21 @@ Videos logged: 171 | measured (at least 2 days old): 165
 |---|---|---|---|---|
 | clear_fact | 83 | 604 | n/a | n/a |
 | comparison_puzzle | 60 | 567 | n/a | n/a |
-| behavior_story | 16 | 423 | n/a | n/a |
+| behavior_story | 17 | 452 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
 ## By Length
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 145 | 588 | n/a | n/a |
+| under 25s | 146 | 590 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos
 
 - 1345 views: Orcas Are Actually The Largest Dolphins (common mistake and its correction)
 - 1229 views: The Whale Shark's Mysterious Tiny Teeth (gradual reveal of an anatomical secret)
-- 1203 views: The Secret Difference Between Seals And Sea Lions (common mistake and its correction)
+- 1204 views: The Secret Difference Between Seals And Sea Lions (common mistake and its correction)
 - 1129 views: The Moray Eel Has Hidden Throat Jaws (gradual reveal of an anatomical secret)
 - 1114 views: Dolphins Sleep With One Eye Open (unexpected ability)
 
