@@ -1,25 +1,25 @@
-# Coral Is An Active Predator
+# Sea Turtles Can Sleep Underwater for Hours
 
-https://youtube.com/shorts/aRAlWW6itwA  |  slot: behavior_story  |  series: Strangest Hunting Tricks
+https://youtube.com/shorts/5YnpF466w0k  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Coral polyps use specialized stinging cells called cnidocytes to capture microscopic plankton during the night.
-**Hook (true fact that is hard to believe):** Coral is actually an active predator.
-**Why chosen:** The contrast between 'stationary object' and 'predator' is high impact.
+**Idea:** Sea turtles can hold their breath for up to seven hours while sleeping underwater.
+**Hook (behavior that looks impossible):** This turtle can sleep for hours without breathing.
+**Why chosen:** Sounds physically impossible for an air-breathing reptile.
 
 ## Script
-Coral is actually an active predator. While they look like rocks, they are hungry hunters. When night falls, these polyps extend stinging cells. They use these to capture and eat living plankton. Does it surprise you that these stony structures are actually eating?
+Sea turtles can sleep underwater for extended periods. While resting, their heart rates and metabolism significantly slow down. This helps conserve oxygen while they remain motionless. Under specific conditions, some can hold their breath for several hours. Could you stay underwater for hours on a single breath?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is wild to think about these reefs as active hunters rather than just stationary rocks. Nature is full of surprises.
+Sea turtles can slow their bodies down to sleep underwater for up to about seven hours! Imagine taking just one breath before bed.
 
 ## Question
-Does it surprise you that these stony structures are actually eating?
+Could you stay underwater for seven hours on a single breath?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Coral is actually an active predator.  ->  https://pixabay.com/videos/id-155564/
-2. [generic_by_design] While they look like rocks, they are hungry hunters.  ->  https://pixabay.com/videos/id-219686/
-3. [fallback_generic] When night falls, these polyps extend stinging cells.  ->  https://pixabay.com/videos/id-161578/
-4. [generic_by_design] They use these to capture and eat living plankton.  ->  https://pixabay.com/videos/id-107290/
-5. [generic_by_design] Does it surprise you that these stony structures are actually eating?  ->  https://pixabay.com/videos/id-145925/
+1. [exact] Sea turtles can sleep underwater for extended periods.  ->  https://pixabay.com/videos/id-120390/
+2. [exact] While resting, their heart rates and metabolism significantly slow down.  ->  https://pixabay.com/videos/id-185711/
+3. [exact] This helps conserve oxygen while they remain motionless.  ->  https://pixabay.com/videos/id-109185/
+4. [exact] Under specific conditions, some can hold their breath for several hours.  ->  https://pixabay.com/videos/id-155466/
+5. [generic_by_design] Could you stay underwater for hours on a single breath?  ->  https://pixabay.com/videos/id-347/
