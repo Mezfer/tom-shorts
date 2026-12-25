@@ -1,25 +1,25 @@
-# Sea Turtles Can Sleep Underwater for Hours
+# The Octopus That Carries Its Own Home
 
-https://youtube.com/shorts/5YnpF466w0k  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/fQw-IlY2emI  |  slot: behavior_story  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Sea turtles can hold their breath for up to seven hours while sleeping underwater.
-**Hook (behavior that looks impossible):** This turtle can sleep for hours without breathing.
-**Why chosen:** Sounds physically impossible for an air-breathing reptile.
+**Idea:** When threatened, some octopuses pile up coconut shells or rocks to hide inside for protection.
+**Hook (behavior that looks impossible):** See the octopus that carries its own home.
+**Why chosen:** Tool use in invertebrates is highly counterintuitive and viral.
 
 ## Script
-Sea turtles can sleep underwater for extended periods. While resting, their heart rates and metabolism significantly slow down. This helps conserve oxygen while they remain motionless. Under specific conditions, some can hold their breath for several hours. Could you stay underwater for hours on a single breath?
+See the octopus that carries its own home. In open sand, there is nowhere to hide from predators. Some octopuses find coconut shells or rocks to carry across the seafloor. When threatened, they quickly pile them up to build a portable fortress. Would you carry your house around if you were in danger?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Sea turtles can slow their bodies down to sleep underwater for up to about seven hours! Imagine taking just one breath before bed.
+It is amazing to see an animal plan ahead for its own safety like this. Nature is full of surprises!
 
 ## Question
-Could you stay underwater for seven hours on a single breath?
+Would you carry your house around if you were in danger?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Sea turtles can sleep underwater for extended periods.  ->  https://pixabay.com/videos/id-120390/
-2. [exact] While resting, their heart rates and metabolism significantly slow down.  ->  https://pixabay.com/videos/id-185711/
-3. [exact] This helps conserve oxygen while they remain motionless.  ->  https://pixabay.com/videos/id-109185/
-4. [exact] Under specific conditions, some can hold their breath for several hours.  ->  https://pixabay.com/videos/id-155466/
-5. [generic_by_design] Could you stay underwater for hours on a single breath?  ->  https://pixabay.com/videos/id-347/
+1. [exact] See the octopus that carries its own home.  ->  https://pixabay.com/videos/id-152482/
+2. [generic_by_design] In open sand, there is nowhere to hide from predators.  ->  https://pixabay.com/videos/id-300204/
+3. [generic_by_design] Some octopuses find coconut shells or rocks to carry across the seafloor.  ->  https://pixabay.com/videos/id-127256/
+4. [generic_by_design] When threatened, they quickly pile them up to build a portable fortress.  ->  https://pixabay.com/videos/id-81165/
+5. [generic_by_design] Would you carry your house around if you were in danger?  ->  https://pixabay.com/videos/id-124840/

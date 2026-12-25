@@ -1,18 +1,18 @@
 # Tom Facts performance report
 
-Updated: 2026-12-25T01:54:13Z
+Updated: 2026-12-25T18:41:13Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 170 | measured (at least 2 days old): 165
+Videos logged: 171 | measured (at least 2 days old): 165
 
 ## By Hook type
 
 | Hook type | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| common mistake and its correction | 6 | 942 | n/a | n/a |
+| common mistake and its correction | 6 | 943 | n/a | n/a |
 | comparison between two animals | 5 | 763 | n/a | n/a |
 | behavior that looks impossible | 23 | 664 | n/a | n/a |
 | survival problem and a strange solution | 21 | 601 | n/a | n/a |
-| surprising result first, then the reason | 8 | 583 | n/a | n/a |
+| surprising result first, then the reason | 8 | 584 | n/a | n/a |
 | gradual reveal of an anatomical secret | 20 | 578 | n/a | n/a |
 | unexpected ability | 29 | 531 | n/a | n/a |
 | curiosity-raising science question | 9 | 523 | n/a | n/a |
@@ -27,14 +27,14 @@ Videos logged: 170 | measured (at least 2 days old): 165
 | orca (too few to conclude) | 1 | 1345 | n/a | n/a |
 | pufferfish (too few to conclude) | 2 | 943 | n/a | n/a |
 | squid (too few to conclude) | 1 | 936 | n/a | n/a |
-| sea lion | 9 | 912 | n/a | n/a |
+| sea lion | 9 | 913 | n/a | n/a |
 | whale shark | 5 | 893 | n/a | n/a |
 | manta ray (too few to conclude) | 1 | 872 | n/a | n/a |
 | stingray | 8 | 864 | n/a | n/a |
 | moray eel | 3 | 790 | n/a | n/a |
 | seal | 10 | 787 | n/a | n/a |
 | nudibranch | 4 | 758 | n/a | n/a |
-| crab | 8 | 664 | n/a | n/a |
+| crab | 8 | 665 | n/a | n/a |
 | starfish | 9 | 626 | n/a | n/a |
 | hermit crab | 4 | 626 | n/a | n/a |
 | cuttlefish | 8 | 591 | n/a | n/a |
@@ -72,8 +72,8 @@ Videos logged: 170 | measured (at least 2 days old): 165
 
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| clear_fact | 83 | 603 | n/a | n/a |
-| comparison_puzzle | 60 | 566 | n/a | n/a |
+| clear_fact | 83 | 604 | n/a | n/a |
+| comparison_puzzle | 60 | 567 | n/a | n/a |
 | behavior_story | 16 | 423 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
@@ -88,7 +88,7 @@ Videos logged: 170 | measured (at least 2 days old): 165
 
 - 1345 views: Orcas Are Actually The Largest Dolphins (common mistake and its correction)
 - 1229 views: The Whale Shark's Mysterious Tiny Teeth (gradual reveal of an anatomical secret)
-- 1202 views: The Secret Difference Between Seals And Sea Lions (common mistake and its correction)
+- 1203 views: The Secret Difference Between Seals And Sea Lions (common mistake and its correction)
 - 1129 views: The Moray Eel Has Hidden Throat Jaws (gradual reveal of an anatomical secret)
 - 1114 views: Dolphins Sleep With One Eye Open (unexpected ability)
 
