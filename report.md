@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-25T22:00:36Z
+Updated: 2026-12-26T01:48:04Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 172 | measured (at least 2 days old): 166
+Videos logged: 173 | measured (at least 2 days old): 167
 
 ## By Hook type
 
@@ -15,8 +15,8 @@ Videos logged: 172 | measured (at least 2 days old): 166
 | surprising result first, then the reason | 8 | 584 | n/a | n/a |
 | gradual reveal of an anatomical secret | 20 | 578 | n/a | n/a |
 | unexpected ability | 29 | 531 | n/a | n/a |
-| curiosity-raising science question | 9 | 523 | n/a | n/a |
 | comparison with something familiar | 21 | 490 | n/a | n/a |
+| curiosity-raising science question | 10 | 482 | n/a | n/a |
 | true fact that is hard to believe | 17 | 403 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
@@ -42,9 +42,9 @@ Videos logged: 172 | measured (at least 2 days old): 166
 | penguin | 8 | 536 | n/a | n/a |
 | sea turtle | 10 | 518 | n/a | n/a |
 | dolphin | 10 | 516 | n/a | n/a |
-| sea anemone | 10 | 511 | n/a | n/a |
 | lobster (too few to conclude) | 2 | 500 | n/a | n/a |
 | blue whale (too few to conclude) | 2 | 498 | n/a | n/a |
+| sea anemone | 11 | 474 | n/a | n/a |
 | seahorse | 4 | 430 | n/a | n/a |
 | clownfish | 6 | 364 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
@@ -62,9 +62,9 @@ Videos logged: 172 | measured (at least 2 days old): 166
 |---|---|---|---|---|
 | Biggest Animals In The Sea | 8 | 777 | n/a | n/a |
 | Ocean Survival Battles | 6 | 692 | n/a | n/a |
-| Sea Abilities That Sound Fake | 126 | 571 | n/a | n/a |
+| Sea Abilities That Sound Fake | 127 | 567 | n/a | n/a |
 | Strangest Hunting Tricks | 13 | 564 | n/a | n/a |
-| Scary-Looking But Surprising | 4 | 433 | n/a | n/a |
+| Scary-Looking But Surprising | 4 | 434 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 | Deep Ocean Secrets | 3 | 141 | n/a | n/a |
 
@@ -73,15 +73,15 @@ Videos logged: 172 | measured (at least 2 days old): 166
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | clear_fact | 83 | 604 | n/a | n/a |
-| comparison_puzzle | 60 | 567 | n/a | n/a |
-| behavior_story | 17 | 452 | n/a | n/a |
+| comparison_puzzle | 61 | 559 | n/a | n/a |
+| behavior_story | 17 | 453 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
 ## By Length
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 146 | 590 | n/a | n/a |
+| under 25s | 147 | 587 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos
