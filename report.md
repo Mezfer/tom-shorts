@@ -1,23 +1,23 @@
 # Tom Facts performance report
 
-Updated: 2026-12-26T17:43:32Z
+Updated: 2026-12-26T21:01:04Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 174 | measured (at least 2 days old): 168
+Videos logged: 175 | measured (at least 2 days old): 169
 
 ## By Hook type
 
 | Hook type | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| common mistake and its correction | 6 | 943 | n/a | n/a |
+| common mistake and its correction | 6 | 944 | n/a | n/a |
 | comparison between two animals | 5 | 763 | n/a | n/a |
-| behavior that looks impossible | 24 | 675 | n/a | n/a |
+| behavior that looks impossible | 24 | 676 | n/a | n/a |
 | survival problem and a strange solution | 22 | 617 | n/a | n/a |
 | surprising result first, then the reason | 8 | 584 | n/a | n/a |
 | gradual reveal of an anatomical secret | 20 | 578 | n/a | n/a |
 | unexpected ability | 29 | 531 | n/a | n/a |
 | comparison with something familiar | 21 | 490 | n/a | n/a |
 | curiosity-raising science question | 10 | 482 | n/a | n/a |
-| true fact that is hard to believe | 17 | 403 | n/a | n/a |
+| true fact that is hard to believe | 18 | 404 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
 ## By Animal
@@ -34,7 +34,7 @@ Videos logged: 174 | measured (at least 2 days old): 168
 | moray eel | 3 | 790 | n/a | n/a |
 | seal | 10 | 787 | n/a | n/a |
 | nudibranch | 4 | 758 | n/a | n/a |
-| crab | 9 | 694 | n/a | n/a |
+| crab | 9 | 695 | n/a | n/a |
 | starfish | 10 | 656 | n/a | n/a |
 | hermit crab | 4 | 626 | n/a | n/a |
 | cuttlefish | 8 | 591 | n/a | n/a |
@@ -51,8 +51,8 @@ Videos logged: 174 | measured (at least 2 days old): 168
 | lionfish (too few to conclude) | 2 | 306 | n/a | n/a |
 | jellyfish | 9 | 250 | n/a | n/a |
 | humpback whale | 3 | 225 | n/a | n/a |
+| coral reef | 11 | 195 | n/a | n/a |
 | sea otter (too few to conclude) | 1 | 178 | n/a | n/a |
-| coral reef | 10 | 172 | n/a | n/a |
 | sea urchin (too few to conclude) | 2 | 128 | n/a | n/a |
 | great white shark (too few to conclude) | 1 | 30 | n/a | n/a |
 
@@ -61,9 +61,9 @@ Videos logged: 174 | measured (at least 2 days old): 168
 | Series | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | Biggest Animals In The Sea | 8 | 777 | n/a | n/a |
-| Ocean Survival Battles | 6 | 693 | n/a | n/a |
+| Ocean Survival Battles | 6 | 694 | n/a | n/a |
 | Sea Abilities That Sound Fake | 128 | 570 | n/a | n/a |
-| Strangest Hunting Tricks | 13 | 564 | n/a | n/a |
+| Strangest Hunting Tricks | 14 | 554 | n/a | n/a |
 | Scary-Looking But Surprising | 4 | 434 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 | Deep Ocean Secrets | 3 | 141 | n/a | n/a |
@@ -74,14 +74,14 @@ Videos logged: 174 | measured (at least 2 days old): 168
 |---|---|---|---|---|
 | clear_fact | 84 | 608 | n/a | n/a |
 | comparison_puzzle | 61 | 559 | n/a | n/a |
-| behavior_story | 17 | 453 | n/a | n/a |
+| behavior_story | 18 | 451 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
 ## By Length
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 148 | 589 | n/a | n/a |
+| under 25s | 149 | 588 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos
