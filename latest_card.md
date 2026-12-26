@@ -1,24 +1,24 @@
-# The Spiky Secret Inside A Penguin's Mouth
+# The Seal That Uses Its Teeth Like A Drill
 
-https://youtube.com/shorts/J31oba0XDsA  |  slot: clear_fact  |  series: Strangest Hunting Tricks
+https://youtube.com/shorts/Yn0WIOTlHLA  |  slot: behavior_story  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Penguins have specialized hooks on their tongues to grip slippery fish.
-**Hook (gradual reveal of an anatomical secret):** Look at a penguin's tongue, if you dare.
-**Why chosen:** It subverts the 'cute penguin' image with a gritty biological truth.
+**Idea:** Weddell seals use their specialized incisor teeth to rasp and widen ice breathing holes, preventing them from becoming trapped under the ice.
+**Hook (survival problem and a strange solution):** How to survive when your front door freezes shut.
+**Why chosen:** It shows a clever, tactile solution to a life-or-death problem.
 
 ## Script
-Look at a penguin's tongue, if you dare. These birds look cute, but their mouths hold a surprise. Inside, they have rows of specialized sharp hooks. These spines grip slippery fish tight so they cannot escape.
+How to survive when your front door freezes shut. Under the Antarctic ice, Weddell seals need air. If their breathing holes seal up, they are trapped. So, they use their specialized teeth to rasp and widen the ice.
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Nature is pretty wild, right? Those hooks make sure the penguin never misses its dinner.
+Imagine having to carve your way out of your house every single day just to grab a breath of fresh air. These seals have the toughest teeth in the ocean.
 
 ## Question
-Would you want to get that close to a penguin's beak?
+Would you want to use your teeth to clear a path?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Look at a penguin's tongue, if you dare.  ->  https://pixabay.com/videos/id-269913/
-2. [exact] These birds look cute, but their mouths hold a surprise.  ->  https://pixabay.com/videos/id-115178/
-3. [exact] Inside, they have rows of specialized sharp hooks.  ->  https://pixabay.com/videos/id-94458/
-4. [exact] These spines grip slippery fish tight so they cannot escape.  ->  https://pixabay.com/videos/id-110878/
+1. [exact] How to survive when your front door freezes shut.  ->  https://pixabay.com/videos/id-62031/
+2. [generic_by_design] Under the Antarctic ice, Weddell seals need air.  ->  https://pixabay.com/videos/id-203660/
+3. [exact] If their breathing holes seal up, they are trapped.  ->  https://pixabay.com/videos/id-325838/
+4. [exact] So, they use their specialized teeth to rasp and widen the ice.  ->  https://pixabay.com/videos/id-166496/
