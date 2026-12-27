@@ -1,25 +1,25 @@
-# The World's Largest Fish Eats Tiny Food
+# The Clownfish Is Actually A Gardener
 
-https://youtube.com/shorts/tbW4ValdWuc  |  slot: clear_fact  |  series: Biggest Animals In The Sea
+https://youtube.com/shorts/NEqASxGWI9U  |  slot: behavior_story  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Whale sharks are filter feeders that use their gills to extract plankton while simultaneously pumping water out.
-**Hook (unexpected ability):** The world's largest fish eats tiny food.
-**Why chosen:** High contrast between the shark's size and its prey's size.
+**Idea:** Clownfish actively maintain their anemone host by clearing debris and driving away fish that eat anemone tentacles.
+**Hook (survival problem and a strange solution):** The clownfish isn't just hiding; it's a gardener.
+**Why chosen:** It reframes a famous relationship into a working partnership.
 
 ## Script
-The world's largest fish eats tiny food. It might seem strange for such a giant to hunt microscopic organisms. These sharks act like living filters, pushing water through their gills. This process traps plankton while letting the water flow right back out. Could you grow to that size eating just tiny snacks?
+The clownfish isn't just hiding; it's a gardener. Anemones face a constant struggle against debris and hungry predators. Instead of just living there, the clownfish actively clears away dirt. It even chases off fish that try to eat the host tentacles. This friendship is a serious two-way street.
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is wild to think about how much plankton a whale shark needs to filter every day to keep that size!
+It turns out the clownfish is a pretty hard worker. They take their house chores seriously to stay safe!
 
 ## Question
-Could you grow to that size eating just tiny snacks?
+Would you have guessed that clownfish actually work to keep their home clean?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] The world's largest fish eats tiny food.  ->  https://pixabay.com/videos/id-32451/
-2. [generic_by_design] It might seem strange for such a giant to hunt microscopic organisms.  ->  https://pixabay.com/videos/id-191087/
-3. [generic_by_design] These sharks act like living filters, pushing water through their gills.  ->  https://pixabay.com/videos/id-213038/
-4. [generic_by_design] This process traps plankton while letting the water flow right back out.  ->  https://pixabay.com/videos/id-64759/
-5. [generic_by_design] Could you grow to that size eating just tiny snacks?  ->  https://pixabay.com/videos/id-132829/
+1. [exact] The clownfish isn't just hiding; it's a gardener.  ->  https://pixabay.com/videos/id-155465/
+2. [generic_by_design] Anemones face a constant struggle against debris and hungry predators.  ->  https://pixabay.com/videos/id-263034/
+3. [exact] Instead of just living there, the clownfish actively clears away dirt.  ->  https://pixabay.com/videos/id-157089/
+4. [exact] It even chases off fish that try to eat the host tentacles.  ->  https://pixabay.com/videos/id-292831/
+5. [exact] This friendship is a serious two-way street.  ->  https://pixabay.com/videos/id-301255/
