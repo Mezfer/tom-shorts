@@ -1,25 +1,25 @@
-# The Clownfish Is Actually A Gardener
+# Corals Turn Seawater Into Solid Stone
 
-https://youtube.com/shorts/NEqASxGWI9U  |  slot: behavior_story  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/oaf9I4z7Ql8  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Clownfish actively maintain their anemone host by clearing debris and driving away fish that eat anemone tentacles.
-**Hook (survival problem and a strange solution):** The clownfish isn't just hiding; it's a gardener.
-**Why chosen:** It reframes a famous relationship into a working partnership.
+**Idea:** Corals build their calcium carbonate skeletons using minerals absorbed directly from the surrounding seawater.
+**Hook (curiosity-raising science question):** How does liquid water build a solid rock structure?
+**Why chosen:** It bridges the gap between liquid and solid, appealing to curiosity.
 
 ## Script
-The clownfish isn't just hiding; it's a gardener. Anemones face a constant struggle against debris and hungry predators. Instead of just living there, the clownfish actively clears away dirt. It even chases off fish that try to eat the host tentacles. This friendship is a serious two-way street.
+Can liquid water build a solid rock structure? It seems impossible, yet corals are master builders. Many species absorb dissolved minerals from the surrounding seawater. They convert these minerals into rigid calcium carbonate skeletons. Could you build a home from the ocean itself?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It turns out the clownfish is a pretty hard worker. They take their house chores seriously to stay safe!
+Nature's architecture is wild. It's fascinating how these tiny polyps transform the ocean around them into solid, massive structures.
 
 ## Question
-Would you have guessed that clownfish actually work to keep their home clean?
+Can you imagine building your own house just by absorbing minerals from water?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] The clownfish isn't just hiding; it's a gardener.  ->  https://pixabay.com/videos/id-155465/
-2. [generic_by_design] Anemones face a constant struggle against debris and hungry predators.  ->  https://pixabay.com/videos/id-263034/
-3. [exact] Instead of just living there, the clownfish actively clears away dirt.  ->  https://pixabay.com/videos/id-157089/
-4. [exact] It even chases off fish that try to eat the host tentacles.  ->  https://pixabay.com/videos/id-292831/
-5. [exact] This friendship is a serious two-way street.  ->  https://pixabay.com/videos/id-301255/
+1. [exact] Can liquid water build a solid rock structure?  ->  https://pixabay.com/videos/id-207990/
+2. [exact] It seems impossible, yet corals are master builders.  ->  https://pixabay.com/videos/id-5270/
+3. [generic_by_design] Many species absorb dissolved minerals from the surrounding seawater.  ->  https://pixabay.com/videos/id-71763/
+4. [exact] They convert these minerals into rigid calcium carbonate skeletons.  ->  https://pixabay.com/videos/id-263235/
+5. [exact] Could you build a home from the ocean itself?  ->  https://pixabay.com/videos/id-259362/

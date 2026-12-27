@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-27T18:00:13Z
+Updated: 2026-12-27T21:33:12Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 177 | measured (at least 2 days old): 170
+Videos logged: 178 | measured (at least 2 days old): 171
 
 ## By Hook type
 
@@ -10,7 +10,7 @@ Videos logged: 177 | measured (at least 2 days old): 170
 |---|---|---|---|---|
 | common mistake and its correction | 6 | 944 | n/a | n/a |
 | comparison between two animals | 5 | 763 | n/a | n/a |
-| behavior that looks impossible | 25 | 693 | n/a | n/a |
+| behavior that looks impossible | 26 | 696 | n/a | n/a |
 | survival problem and a strange solution | 22 | 617 | n/a | n/a |
 | surprising result first, then the reason | 8 | 584 | n/a | n/a |
 | gradual reveal of an anatomical secret | 20 | 578 | n/a | n/a |
@@ -25,7 +25,7 @@ Videos logged: 177 | measured (at least 2 days old): 170
 | Animal | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | orca (too few to conclude) | 1 | 1345 | n/a | n/a |
-| pufferfish (too few to conclude) | 2 | 943 | n/a | n/a |
+| pufferfish (too few to conclude) | 2 | 944 | n/a | n/a |
 | squid (too few to conclude) | 1 | 936 | n/a | n/a |
 | sea lion | 9 | 914 | n/a | n/a |
 | whale shark | 5 | 893 | n/a | n/a |
@@ -37,10 +37,10 @@ Videos logged: 177 | measured (at least 2 days old): 170
 | crab | 9 | 695 | n/a | n/a |
 | starfish | 10 | 656 | n/a | n/a |
 | hermit crab | 4 | 626 | n/a | n/a |
+| octopus | 7 | 599 | n/a | n/a |
 | cuttlefish | 8 | 591 | n/a | n/a |
 | sea turtle | 11 | 572 | n/a | n/a |
-| octopus | 6 | 569 | n/a | n/a |
-| penguin | 8 | 537 | n/a | n/a |
+| penguin | 8 | 538 | n/a | n/a |
 | dolphin | 10 | 516 | n/a | n/a |
 | lobster (too few to conclude) | 2 | 500 | n/a | n/a |
 | blue whale (too few to conclude) | 2 | 498 | n/a | n/a |
@@ -62,9 +62,9 @@ Videos logged: 177 | measured (at least 2 days old): 170
 |---|---|---|---|---|
 | Biggest Animals In The Sea | 8 | 777 | n/a | n/a |
 | Ocean Survival Battles | 6 | 694 | n/a | n/a |
-| Sea Abilities That Sound Fake | 129 | 575 | n/a | n/a |
+| Sea Abilities That Sound Fake | 130 | 576 | n/a | n/a |
 | Strangest Hunting Tricks | 14 | 554 | n/a | n/a |
-| Scary-Looking But Surprising | 4 | 434 | n/a | n/a |
+| Scary-Looking But Surprising | 4 | 435 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 | Deep Ocean Secrets | 3 | 141 | n/a | n/a |
 
@@ -74,14 +74,14 @@ Videos logged: 177 | measured (at least 2 days old): 170
 |---|---|---|---|---|
 | clear_fact | 85 | 614 | n/a | n/a |
 | comparison_puzzle | 61 | 559 | n/a | n/a |
-| behavior_story | 18 | 451 | n/a | n/a |
+| behavior_story | 19 | 469 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
 ## By Length
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 150 | 592 | n/a | n/a |
+| under 25s | 151 | 593 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos
@@ -90,7 +90,7 @@ Videos logged: 177 | measured (at least 2 days old): 170
 - 1229 views: The Whale Shark's Mysterious Tiny Teeth (gradual reveal of an anatomical secret)
 - 1206 views: The Secret Difference Between Seals And Sea Lions (common mistake and its correction)
 - 1129 views: The Moray Eel Has Hidden Throat Jaws (gradual reveal of an anatomical secret)
-- 1114 views: Dolphins Sleep With One Eye Open (unexpected ability)
+- 1116 views: The Seal Is A Living Survival Battery (comparison with something familiar)
 
 ## Weakest videos (reasons are hypotheses to check, not facts)
 
