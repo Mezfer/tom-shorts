@@ -1,25 +1,25 @@
-# The Purpose of Fiddler Crab Claws
+# Sea Turtles Use Earth's Magnetic Field To Navigate
 
-https://youtube.com/shorts/oLL3t7LuON4  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/7iYZGhn4yH0  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Most crabs have one claw larger than the other, which they use for defense and communication.
-**Hook (gradual reveal of an anatomical secret):** Why is one crab claw always bigger?
-**Why chosen:** It points out a visible physical trait viewers often overlook.
+**Idea:** Sea turtles can navigate thousands of miles back to their exact natal beach using Earth's magnetic field.
+**Hook (true fact that is hard to believe):** The internal compass built into sea turtles.
+**Why chosen:** It is a profound natural mystery that connects to navigation.
 
 ## Script
-Some male crabs possess one oversized claw. This trait is common in specific families. It serves a distinct biological function. The heavy claw aids in defense and communication. Would you use your left or right hand to signal for help?
+Sea turtles possess a biological magnetic sense. Many species travel vast distances across open oceans. Some return to their general nesting region to breed. They likely use magnetic cues for this navigation. Could you navigate home using just the Earth's magnetic field?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Nature is pretty smart. That big claw is both a shield and a megaphone for these guys. Pretty cool, right?
+Nature is pretty wild. Imagine having a GPS built directly into your brain since birth!
 
 ## Question
-Would you use your left or right hand to signal for help?
+Could you navigate home using just the Earth's magnetic field?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Some male crabs possess one oversized claw.  ->  https://pixabay.com/videos/id-217517/
-2. [exact] This trait is common in specific families.  ->  https://pixabay.com/videos/id-171799/
-3. [generic_by_design] It serves a distinct biological function.  ->  https://pixabay.com/videos/id-275633/
-4. [exact] The heavy claw aids in defense and communication.  ->  https://pixabay.com/videos/id-74154/
-5. [exact] Would you use your left or right hand to signal for help?  ->  https://pixabay.com/videos/id-78535/
+1. [exact] Sea turtles possess a biological magnetic sense.  ->  https://pixabay.com/videos/id-273312/
+2. [exact] Many species travel vast distances across open oceans.  ->  https://pixabay.com/videos/id-140295/
+3. [exact] Some return to their general nesting region to breed.  ->  https://pixabay.com/videos/id-31909/
+4. [generic_by_design] They likely use magnetic cues for this navigation.  ->  https://pixabay.com/videos/id-246390/
+5. [exact] Could you navigate home using just the Earth's magnetic field?  ->  https://pixabay.com/videos/id-20906/
