@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-27T21:33:12Z
+Updated: 2026-12-28T01:47:36Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 178 | measured (at least 2 days old): 171
+Videos logged: 179 | measured (at least 2 days old): 172
 
 ## By Hook type
 
@@ -10,7 +10,7 @@ Videos logged: 178 | measured (at least 2 days old): 171
 |---|---|---|---|---|
 | common mistake and its correction | 6 | 944 | n/a | n/a |
 | comparison between two animals | 5 | 763 | n/a | n/a |
-| behavior that looks impossible | 26 | 696 | n/a | n/a |
+| behavior that looks impossible | 27 | 707 | n/a | n/a |
 | survival problem and a strange solution | 22 | 617 | n/a | n/a |
 | surprising result first, then the reason | 8 | 584 | n/a | n/a |
 | gradual reveal of an anatomical secret | 20 | 578 | n/a | n/a |
@@ -26,7 +26,7 @@ Videos logged: 178 | measured (at least 2 days old): 171
 |---|---|---|---|---|
 | orca (too few to conclude) | 1 | 1345 | n/a | n/a |
 | pufferfish (too few to conclude) | 2 | 944 | n/a | n/a |
-| squid (too few to conclude) | 1 | 936 | n/a | n/a |
+| squid (too few to conclude) | 1 | 937 | n/a | n/a |
 | sea lion | 9 | 914 | n/a | n/a |
 | whale shark | 5 | 893 | n/a | n/a |
 | manta ray (too few to conclude) | 1 | 872 | n/a | n/a |
@@ -40,8 +40,8 @@ Videos logged: 178 | measured (at least 2 days old): 171
 | octopus | 7 | 599 | n/a | n/a |
 | cuttlefish | 8 | 591 | n/a | n/a |
 | sea turtle | 11 | 572 | n/a | n/a |
+| dolphin | 11 | 559 | n/a | n/a |
 | penguin | 8 | 538 | n/a | n/a |
-| dolphin | 10 | 516 | n/a | n/a |
 | lobster (too few to conclude) | 2 | 500 | n/a | n/a |
 | blue whale (too few to conclude) | 2 | 498 | n/a | n/a |
 | sea anemone | 11 | 475 | n/a | n/a |
@@ -62,7 +62,7 @@ Videos logged: 178 | measured (at least 2 days old): 171
 |---|---|---|---|---|
 | Biggest Animals In The Sea | 8 | 777 | n/a | n/a |
 | Ocean Survival Battles | 6 | 694 | n/a | n/a |
-| Sea Abilities That Sound Fake | 130 | 576 | n/a | n/a |
+| Sea Abilities That Sound Fake | 131 | 579 | n/a | n/a |
 | Strangest Hunting Tricks | 14 | 554 | n/a | n/a |
 | Scary-Looking But Surprising | 4 | 435 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
@@ -73,7 +73,7 @@ Videos logged: 178 | measured (at least 2 days old): 171
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | clear_fact | 85 | 614 | n/a | n/a |
-| comparison_puzzle | 61 | 559 | n/a | n/a |
+| comparison_puzzle | 62 | 566 | n/a | n/a |
 | behavior_story | 19 | 469 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
@@ -81,7 +81,7 @@ Videos logged: 178 | measured (at least 2 days old): 171
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 151 | 593 | n/a | n/a |
+| under 25s | 152 | 596 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos
