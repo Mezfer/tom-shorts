@@ -1,21 +1,21 @@
 # Tom Facts performance report
 
-Updated: 2026-12-29T04:06:17Z
+Updated: 2026-12-29T19:54:41Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 182 | measured (at least 2 days old): 176
+Videos logged: 183 | measured (at least 2 days old): 177
 
 ## By Hook type
 
 | Hook type | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| common mistake and its correction | 6 | 945 | n/a | n/a |
+| common mistake and its correction | 6 | 946 | n/a | n/a |
 | comparison between two animals | 5 | 763 | n/a | n/a |
 | behavior that looks impossible | 27 | 708 | n/a | n/a |
-| survival problem and a strange solution | 23 | 635 | n/a | n/a |
+| survival problem and a strange solution | 24 | 622 | n/a | n/a |
 | gradual reveal of an anatomical secret | 22 | 614 | n/a | n/a |
 | surprising result first, then the reason | 8 | 585 | n/a | n/a |
 | unexpected ability | 30 | 547 | n/a | n/a |
-| comparison with something familiar | 21 | 490 | n/a | n/a |
+| comparison with something familiar | 21 | 491 | n/a | n/a |
 | curiosity-raising science question | 10 | 482 | n/a | n/a |
 | true fact that is hard to believe | 18 | 405 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
@@ -34,19 +34,19 @@ Videos logged: 182 | measured (at least 2 days old): 176
 | seal | 11 | 810 | n/a | n/a |
 | moray eel | 3 | 790 | n/a | n/a |
 | nudibranch | 4 | 759 | n/a | n/a |
-| crab | 9 | 695 | n/a | n/a |
+| crab | 9 | 696 | n/a | n/a |
 | starfish | 10 | 656 | n/a | n/a |
-| hermit crab | 4 | 626 | n/a | n/a |
+| hermit crab | 4 | 627 | n/a | n/a |
 | octopus | 7 | 599 | n/a | n/a |
 | penguin | 9 | 593 | n/a | n/a |
-| cuttlefish | 8 | 591 | n/a | n/a |
+| cuttlefish | 8 | 592 | n/a | n/a |
 | sea turtle | 11 | 573 | n/a | n/a |
 | dolphin | 11 | 559 | n/a | n/a |
 | lobster (too few to conclude) | 2 | 500 | n/a | n/a |
 | blue whale (too few to conclude) | 2 | 498 | n/a | n/a |
 | sea anemone | 11 | 475 | n/a | n/a |
 | seahorse | 4 | 430 | n/a | n/a |
-| clownfish | 6 | 364 | n/a | n/a |
+| clownfish | 7 | 357 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 | lionfish (too few to conclude) | 2 | 307 | n/a | n/a |
 | jellyfish | 9 | 250 | n/a | n/a |
@@ -63,7 +63,7 @@ Videos logged: 182 | measured (at least 2 days old): 176
 | Biggest Animals In The Sea | 9 | 800 | n/a | n/a |
 | Ocean Survival Battles | 6 | 696 | n/a | n/a |
 | Strangest Hunting Tricks | 15 | 586 | n/a | n/a |
-| Sea Abilities That Sound Fake | 133 | 585 | n/a | n/a |
+| Sea Abilities That Sound Fake | 134 | 583 | n/a | n/a |
 | Scary-Looking But Surprising | 4 | 435 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 | Deep Ocean Secrets | 3 | 142 | n/a | n/a |
@@ -74,14 +74,14 @@ Videos logged: 182 | measured (at least 2 days old): 176
 |---|---|---|---|---|
 | clear_fact | 87 | 623 | n/a | n/a |
 | comparison_puzzle | 63 | 572 | n/a | n/a |
-| behavior_story | 20 | 497 | n/a | n/a |
+| behavior_story | 21 | 488 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
 ## By Length
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 156 | 606 | n/a | n/a |
+| under 25s | 157 | 605 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos

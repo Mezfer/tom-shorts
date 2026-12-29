@@ -1,25 +1,24 @@
-# The Dolphin Blowhole Is Actually A Nostril
+# Harbor Seal Whiskers Detect Water Turbulence
 
-https://youtube.com/shorts/qF81WGW1yhc  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/QQMjmL2Ih-Q  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Dolphins have a specialized blowhole that is actually a modified nostril located on the top of their heads.
-**Hook (common mistake and its correction):** Dolphins don't breathe through their mouths.
-**Why chosen:** It corrects a common misconception about marine mammals.
+**Idea:** Harbor seals have a unique whisker structure that detects the turbulence left by swimming fish.
+**Hook (unexpected ability):** Their whiskers are actually high-tech sensors.
+**Why chosen:** Explains a mundane feature as a superpower.
 
 ## Script
-Dolphins don't breathe through their mouths. It is common to think the blowhole is just a simple hole. In reality, their nose moved to the top of their head. That blowhole is actually a modified nostril for life in the water. Could you tell it was a nose before today?
+Harbor seal whiskers function as highly sensitive tactile sensors. These whiskers detect hydrodynamic trails left by swimming fish. This allows some seals to navigate murky water effectively. Can seals track prey using only these vibrations?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is amazing how nature reshaped the dolphin to help it breathe easier while swimming. Follow for more ocean facts!
+It is wild how they can hunt in complete darkness just by feeling the movement in the water. Nature is basically an engineer.
 
 ## Question
-Could you tell it was a nose before today?
+If you had a sixth sense like these whiskers, what would you use it to find?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Dolphins don't breathe through their mouths.  ->  https://pixabay.com/videos/id-277315/
-2. [generic_by_design] It is common to think the blowhole is just a simple hole.  ->  https://pixabay.com/videos/id-63560/
-3. [exact] In reality, their nose moved to the top of their head.  ->  https://pixabay.com/videos/id-30970/
-4. [exact] That blowhole is actually a modified nostril for life in the water.  ->  https://pixabay.com/videos/id-342166/
-5. [generic_by_design] Could you tell it was a nose before today?  ->  https://pixabay.com/videos/id-391479/
+1. [exact] Harbor seal whiskers function as highly sensitive tactile sensors.  ->  https://pixabay.com/videos/id-23834/
+2. [exact] These whiskers detect hydrodynamic trails left by swimming fish.  ->  https://pixabay.com/videos/id-139250/
+3. [generic_by_design] This allows some seals to navigate murky water effectively.  ->  https://pixabay.com/videos/id-286278/
+4. [exact] Can seals track prey using only these vibrations?  ->  https://pixabay.com/videos/id-2232/
