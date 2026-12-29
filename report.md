@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-29T01:11:47Z
+Updated: 2026-12-29T04:06:17Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 181 | measured (at least 2 days old): 176
+Videos logged: 182 | measured (at least 2 days old): 176
 
 ## By Hook type
 
@@ -10,14 +10,14 @@ Videos logged: 181 | measured (at least 2 days old): 176
 |---|---|---|---|---|
 | common mistake and its correction | 6 | 945 | n/a | n/a |
 | comparison between two animals | 5 | 763 | n/a | n/a |
-| behavior that looks impossible | 27 | 707 | n/a | n/a |
+| behavior that looks impossible | 27 | 708 | n/a | n/a |
 | survival problem and a strange solution | 23 | 635 | n/a | n/a |
 | gradual reveal of an anatomical secret | 22 | 614 | n/a | n/a |
 | surprising result first, then the reason | 8 | 585 | n/a | n/a |
 | unexpected ability | 30 | 547 | n/a | n/a |
 | comparison with something familiar | 21 | 490 | n/a | n/a |
 | curiosity-raising science question | 10 | 482 | n/a | n/a |
-| true fact that is hard to believe | 18 | 404 | n/a | n/a |
+| true fact that is hard to believe | 18 | 405 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
 ## By Animal
