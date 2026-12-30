@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-30T19:28:40Z
+Updated: 2026-12-30T22:51:17Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 186 | measured (at least 2 days old): 179
+Videos logged: 187 | measured (at least 2 days old): 180
 
 ## By Hook type
 
@@ -17,7 +17,7 @@ Videos logged: 186 | measured (at least 2 days old): 179
 | unexpected ability | 30 | 548 | n/a | n/a |
 | comparison with something familiar | 21 | 491 | n/a | n/a |
 | curiosity-raising science question | 11 | 453 | n/a | n/a |
-| true fact that is hard to believe | 18 | 405 | n/a | n/a |
+| true fact that is hard to believe | 19 | 416 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
 ## By Animal
@@ -40,17 +40,17 @@ Videos logged: 186 | measured (at least 2 days old): 179
 | octopus | 7 | 600 | n/a | n/a |
 | penguin | 9 | 594 | n/a | n/a |
 | cuttlefish | 8 | 592 | n/a | n/a |
-| sea turtle | 11 | 573 | n/a | n/a |
+| sea turtle | 12 | 577 | n/a | n/a |
 | dolphin | 11 | 559 | n/a | n/a |
 | lobster (too few to conclude) | 2 | 501 | n/a | n/a |
 | blue whale (too few to conclude) | 2 | 498 | n/a | n/a |
-| sea anemone | 11 | 476 | n/a | n/a |
+| sea anemone | 11 | 477 | n/a | n/a |
 | seahorse | 4 | 431 | n/a | n/a |
 | clownfish | 7 | 359 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 | lionfish (too few to conclude) | 2 | 307 | n/a | n/a |
 | jellyfish | 9 | 250 | n/a | n/a |
-| humpback whale | 3 | 225 | n/a | n/a |
+| humpback whale | 3 | 226 | n/a | n/a |
 | coral reef | 12 | 192 | n/a | n/a |
 | sea otter (too few to conclude) | 1 | 178 | n/a | n/a |
 | sea urchin (too few to conclude) | 2 | 128 | n/a | n/a |
@@ -63,7 +63,7 @@ Videos logged: 186 | measured (at least 2 days old): 179
 | Biggest Animals In The Sea | 9 | 801 | n/a | n/a |
 | Ocean Survival Battles | 6 | 697 | n/a | n/a |
 | Strangest Hunting Tricks | 15 | 587 | n/a | n/a |
-| Sea Abilities That Sound Fake | 136 | 580 | n/a | n/a |
+| Sea Abilities That Sound Fake | 137 | 581 | n/a | n/a |
 | Scary-Looking But Surprising | 4 | 436 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 | Deep Ocean Secrets | 3 | 142 | n/a | n/a |
@@ -73,15 +73,15 @@ Videos logged: 186 | measured (at least 2 days old): 179
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | clear_fact | 88 | 623 | n/a | n/a |
-| comparison_puzzle | 64 | 566 | n/a | n/a |
-| behavior_story | 21 | 489 | n/a | n/a |
+| comparison_puzzle | 65 | 567 | n/a | n/a |
+| behavior_story | 21 | 490 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
 ## By Length
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 159 | 602 | n/a | n/a |
+| under 25s | 160 | 602 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos

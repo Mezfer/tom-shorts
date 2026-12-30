@@ -1,25 +1,24 @@
-# Jellyfish Have Survived 500 Million Years Without A Brain
+# The Lionfish Is A Professional Herder
 
-https://youtube.com/shorts/A97QpcV8HWg  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/898BioI_IJM  |  slot: comparison_puzzle  |  series: Strangest Hunting Tricks
 
-**Idea:** Jellyfish lack a brain, heart, and bones, yet they have thrived for at least 500 million years.
-**Hook (true fact that is hard to believe):** How do you survive without a brain?
-**Why chosen:** It challenges the viewer's definition of 'alive' and 'intelligent'.
+**Idea:** Lionfish use their enlarged pectoral fins to herd small prey into corners.
+**Hook (behavior that looks impossible):** The lionfish is a professional herder.
+**Why chosen:** It transforms a beautiful fish into a tactical predator.
 
 ## Script
-Can creatures truly survive without a brain? Most animals rely on complex central nervous systems. Jellyfish lack brains and hearts, yet they drift successfully. They have thrived for about 500 million years. Could you imagine navigating life without a centralized brain?
+The lionfish is a professional herder. They use their massive pectoral fins to hunt. These fins act like walls to corner small prey. These are not just for display, they are hunting tools.
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is wild to think about how simple biology can be so effective for half a billion years.
+It is fascinating how such a beautiful creature uses its fins as a deadly trap. Nature is full of clever surprises.
 
 ## Question
-Could you imagine living your entire life without a brain?
+Have you ever seen a fish use its body to trap others?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] Can creatures truly survive without a brain?  ->  https://pixabay.com/videos/id-236706/
-2. [generic_by_design] Most animals rely on complex central nervous systems.  ->  https://pixabay.com/videos/id-160767/
-3. [exact] Jellyfish lack brains and hearts, yet they drift successfully.  ->  https://pixabay.com/videos/id-174400/
-4. [exact] They have thrived for about 500 million years.  ->  https://pixabay.com/videos/id-264272/
-5. [exact] Could you imagine navigating life without a centralized brain?  ->  https://pixabay.com/videos/id-15324/
+1. [exact] The lionfish is a professional herder.  ->  https://pixabay.com/videos/id-5664/
+2. [exact] They use their massive pectoral fins to hunt.  ->  https://pixabay.com/videos/id-120391/
+3. [exact] These fins act like walls to corner small prey.  ->  https://pixabay.com/videos/id-227893/
+4. [generic_by_design] These are not just for display, they are hunting tools.  ->  https://pixabay.com/videos/id-390017/
