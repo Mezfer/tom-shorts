@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-31T19:47:27Z
+Updated: 2026-12-31T22:44:58Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 189 | measured (at least 2 days old): 182
+Videos logged: 190 | measured (at least 2 days old): 183
 
 ## By Hook type
 
@@ -11,10 +11,10 @@ Videos logged: 189 | measured (at least 2 days old): 182
 | common mistake and its correction | 7 | 914 | n/a | n/a |
 | comparison between two animals | 5 | 764 | n/a | n/a |
 | behavior that looks impossible | 27 | 709 | n/a | n/a |
-| survival problem and a strange solution | 25 | 637 | n/a | n/a |
+| survival problem and a strange solution | 25 | 638 | n/a | n/a |
 | gradual reveal of an anatomical secret | 23 | 611 | n/a | n/a |
 | surprising result first, then the reason | 8 | 586 | n/a | n/a |
-| unexpected ability | 30 | 548 | n/a | n/a |
+| unexpected ability | 31 | 541 | n/a | n/a |
 | comparison with something familiar | 21 | 491 | n/a | n/a |
 | curiosity-raising science question | 11 | 453 | n/a | n/a |
 | true fact that is hard to believe | 19 | 417 | n/a | n/a |
@@ -26,13 +26,13 @@ Videos logged: 189 | measured (at least 2 days old): 182
 |---|---|---|---|---|
 | orca (too few to conclude) | 1 | 1346 | n/a | n/a |
 | pufferfish (too few to conclude) | 2 | 951 | n/a | n/a |
-| squid (too few to conclude) | 1 | 938 | n/a | n/a |
+| squid (too few to conclude) | 1 | 939 | n/a | n/a |
 | sea lion | 9 | 915 | n/a | n/a |
 | whale shark | 6 | 909 | n/a | n/a |
 | stingray | 9 | 873 | n/a | n/a |
 | manta ray (too few to conclude) | 1 | 872 | n/a | n/a |
-| seal | 11 | 811 | n/a | n/a |
 | moray eel | 3 | 791 | n/a | n/a |
+| seal | 12 | 773 | n/a | n/a |
 | nudibranch | 4 | 759 | n/a | n/a |
 | starfish | 11 | 685 | n/a | n/a |
 | crab | 10 | 679 | n/a | n/a |
@@ -63,7 +63,7 @@ Videos logged: 189 | measured (at least 2 days old): 182
 | Biggest Animals In The Sea | 9 | 801 | n/a | n/a |
 | Ocean Survival Battles | 6 | 697 | n/a | n/a |
 | Strangest Hunting Tricks | 16 | 611 | n/a | n/a |
-| Sea Abilities That Sound Fake | 138 | 582 | n/a | n/a |
+| Sea Abilities That Sound Fake | 139 | 580 | n/a | n/a |
 | Scary-Looking But Surprising | 4 | 436 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 | Deep Ocean Secrets | 3 | 142 | n/a | n/a |
@@ -73,7 +73,7 @@ Videos logged: 189 | measured (at least 2 days old): 182
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | clear_fact | 90 | 628 | n/a | n/a |
-| comparison_puzzle | 65 | 567 | n/a | n/a |
+| comparison_puzzle | 66 | 564 | n/a | n/a |
 | behavior_story | 21 | 490 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
@@ -81,7 +81,7 @@ Videos logged: 189 | measured (at least 2 days old): 182
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 162 | 605 | n/a | n/a |
+| under 25s | 163 | 604 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos
