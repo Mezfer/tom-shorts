@@ -1,24 +1,25 @@
-# The Lionfish Is A Professional Herder
+# The Pufferfish Turns Into A Balloon To Survive
 
-https://youtube.com/shorts/898BioI_IJM  |  slot: comparison_puzzle  |  series: Strangest Hunting Tricks
+https://youtube.com/shorts/Pn3u9X4T2OU  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Lionfish use their enlarged pectoral fins to herd small prey into corners.
-**Hook (behavior that looks impossible):** The lionfish is a professional herder.
-**Why chosen:** It transforms a beautiful fish into a tactical predator.
+**Idea:** Pufferfish inflate their elastic stomachs with water to increase their body size when threatened.
+**Hook (survival problem and a strange solution):** This fish turns into a balloon to survive.
+**Why chosen:** Visual transformation keeps retention high.
 
 ## Script
-The lionfish is a professional herder. They use their massive pectoral fins to hunt. These fins act like walls to corner small prey. These are not just for display, they are hunting tools.
+This fish turns into a balloon to survive. When a predator approaches, it faces a serious problem. To stay safe, the pufferfish inflates its elastic stomach. But here is the surprise: it uses water, not air, to inflate. Would you want to try and eat something that prickly?
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-It is fascinating how such a beautiful creature uses its fins as a deadly trap. Nature is full of clever surprises.
+Imagine trying to swallow a spiky balloon! Nature really came up with some wild defensive tricks for these little guys.
 
 ## Question
-Have you ever seen a fish use its body to trap others?
+Would you want to try and eat something that prickly?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] The lionfish is a professional herder.  ->  https://pixabay.com/videos/id-5664/
-2. [exact] They use their massive pectoral fins to hunt.  ->  https://pixabay.com/videos/id-120391/
-3. [exact] These fins act like walls to corner small prey.  ->  https://pixabay.com/videos/id-227893/
-4. [generic_by_design] These are not just for display, they are hunting tools.  ->  https://pixabay.com/videos/id-390017/
+1. [exact] This fish turns into a balloon to survive.  ->  https://pixabay.com/videos/id-28317/
+2. [generic_by_design] When a predator approaches, it faces a serious problem.  ->  https://pixabay.com/videos/id-15333/
+3. [exact] To stay safe, the pufferfish inflates its elastic stomach.  ->  https://pixabay.com/videos/id-16779/
+4. [exact] But here is the surprise: it uses water, not air, to inflate.  ->  https://pixabay.com/videos/id-16850/
+5. [generic_by_design] Would you want to try and eat something that prickly?  ->  https://pixabay.com/videos/id-348116/

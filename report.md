@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-30T22:51:17Z
+Updated: 2026-12-31T02:00:20Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 187 | measured (at least 2 days old): 180
+Videos logged: 188 | measured (at least 2 days old): 181
 
 ## By Hook type
 
@@ -11,13 +11,13 @@ Videos logged: 187 | measured (at least 2 days old): 180
 | common mistake and its correction | 6 | 947 | n/a | n/a |
 | comparison between two animals | 5 | 764 | n/a | n/a |
 | behavior that looks impossible | 27 | 708 | n/a | n/a |
-| survival problem and a strange solution | 24 | 623 | n/a | n/a |
+| survival problem and a strange solution | 25 | 637 | n/a | n/a |
 | gradual reveal of an anatomical secret | 23 | 610 | n/a | n/a |
-| surprising result first, then the reason | 8 | 585 | n/a | n/a |
+| surprising result first, then the reason | 8 | 586 | n/a | n/a |
 | unexpected ability | 30 | 548 | n/a | n/a |
 | comparison with something familiar | 21 | 491 | n/a | n/a |
 | curiosity-raising science question | 11 | 453 | n/a | n/a |
-| true fact that is hard to believe | 19 | 416 | n/a | n/a |
+| true fact that is hard to believe | 19 | 417 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
 ## By Animal
@@ -34,13 +34,13 @@ Videos logged: 187 | measured (at least 2 days old): 180
 | seal | 11 | 811 | n/a | n/a |
 | moray eel | 3 | 791 | n/a | n/a |
 | nudibranch | 4 | 759 | n/a | n/a |
+| starfish | 11 | 685 | n/a | n/a |
 | crab | 10 | 679 | n/a | n/a |
-| starfish | 10 | 657 | n/a | n/a |
 | hermit crab | 4 | 628 | n/a | n/a |
 | octopus | 7 | 600 | n/a | n/a |
 | penguin | 9 | 594 | n/a | n/a |
 | cuttlefish | 8 | 592 | n/a | n/a |
-| sea turtle | 12 | 577 | n/a | n/a |
+| sea turtle | 12 | 578 | n/a | n/a |
 | dolphin | 11 | 559 | n/a | n/a |
 | lobster (too few to conclude) | 2 | 501 | n/a | n/a |
 | blue whale (too few to conclude) | 2 | 498 | n/a | n/a |
@@ -62,7 +62,7 @@ Videos logged: 187 | measured (at least 2 days old): 180
 |---|---|---|---|---|
 | Biggest Animals In The Sea | 9 | 801 | n/a | n/a |
 | Ocean Survival Battles | 6 | 697 | n/a | n/a |
-| Strangest Hunting Tricks | 15 | 587 | n/a | n/a |
+| Strangest Hunting Tricks | 16 | 611 | n/a | n/a |
 | Sea Abilities That Sound Fake | 137 | 581 | n/a | n/a |
 | Scary-Looking But Surprising | 4 | 436 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
@@ -72,7 +72,7 @@ Videos logged: 187 | measured (at least 2 days old): 180
 
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| clear_fact | 88 | 623 | n/a | n/a |
+| clear_fact | 89 | 627 | n/a | n/a |
 | comparison_puzzle | 65 | 567 | n/a | n/a |
 | behavior_story | 21 | 490 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
@@ -81,7 +81,7 @@ Videos logged: 187 | measured (at least 2 days old): 180
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 160 | 602 | n/a | n/a |
+| under 25s | 161 | 604 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos
