@@ -1,25 +1,24 @@
-# The Pufferfish Turns Into A Balloon To Survive
+# Orcas Have Their Own Secret Cultures
 
-https://youtube.com/shorts/Pn3u9X4T2OU  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/fZS5wrjLymw  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Pufferfish inflate their elastic stomachs with water to increase their body size when threatened.
-**Hook (survival problem and a strange solution):** This fish turns into a balloon to survive.
-**Why chosen:** Visual transformation keeps retention high.
+**Idea:** Orcas exhibit distinct regional cultures, where specific pods use different hunting techniques and languages passed down through generations.
+**Hook (unexpected ability):** Orcas have their own secret cultures.
+**Why chosen:** Social intelligence in animals is highly engaging.
 
 ## Script
-This fish turns into a balloon to survive. When a predator approaches, it faces a serious problem. To stay safe, the pufferfish inflates its elastic stomach. But here is the surprise: it uses water, not air, to inflate. Would you want to try and eat something that prickly?
+Orcas have their own secret cultures. Specific pods use unique hunting techniques and languages. These traditions are passed down through many generations. They are not just hunters, they are cultural beings.
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Imagine trying to swallow a spiky balloon! Nature really came up with some wild defensive tricks for these little guys.
+It is wild to think that orcas have their own distinct cultures passed down through generations. Nature is full of surprises.
 
 ## Question
-Would you want to try and eat something that prickly?
+If you could learn an orca's language, what do you think they would be talking about?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] This fish turns into a balloon to survive.  ->  https://pixabay.com/videos/id-28317/
-2. [generic_by_design] When a predator approaches, it faces a serious problem.  ->  https://pixabay.com/videos/id-15333/
-3. [exact] To stay safe, the pufferfish inflates its elastic stomach.  ->  https://pixabay.com/videos/id-16779/
-4. [exact] But here is the surprise: it uses water, not air, to inflate.  ->  https://pixabay.com/videos/id-16850/
-5. [generic_by_design] Would you want to try and eat something that prickly?  ->  https://pixabay.com/videos/id-348116/
+1. [exact] Orcas have their own secret cultures.  ->  https://pixabay.com/videos/id-110314/
+2. [exact] Specific pods use unique hunting techniques and languages.  ->  https://pixabay.com/videos/id-110312/
+3. [generic_by_design] These traditions are passed down through many generations.  ->  https://pixabay.com/videos/id-140111/
+4. [exact] They are not just hunters, they are cultural beings.  ->  https://pixabay.com/videos/id-391483/
