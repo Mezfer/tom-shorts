@@ -1,25 +1,24 @@
-# What Are Those Things On A Nudibranch?
+# Sand Temperatures Choose Sea Turtle Gender
 
-https://youtube.com/shorts/3R9gp17qZYg  |  slot: comparison_puzzle  |  series: Sea Abilities That Sound Fake
+https://youtube.com/shorts/PYjpk6mkyjE  |  slot: clear_fact  |  series: Sea Abilities That Sound Fake
 
-**Idea:** Nudibranchs possess a specialized organ called a rhinophore for sensing their environment.
-**Hook (unexpected ability):** What are those things on its head?
-**Why chosen:** Close-up macro footage of unique anatomy always captivates.
+**Idea:** A sea turtle's sex is determined by the temperature of the sand during incubation.
+**Hook (curiosity-raising science question):** Is it a boy or a girl? Ask the sand.
+**Why chosen:** It is a fascinating biological process that feels like magic.
 
 ## Script
-What are those things on its head? These colorful creatures are not just for show. They possess a specialized organ called a rhinophore. These organs actually help them smell chemicals in the water. Could you imagine smelling the ocean instead of seeing it?
+Is it a boy or a girl? Ask the sand. For sea turtles, gender is not decided by genetics alone. The temperature of the nest during incubation actually determines their sex. Warming beaches change this balance, shaping entire sea turtle populations.
 
 ## Pinned comment (paste it yourself, YouTube has no API to pin)
-Nudibranchs are amazing. Those rhinophores act like sensitive antennae to help them navigate their underwater world.
+Nature is wild. It is fascinating how something as simple as sand temperature can have such a huge impact on life under the sea.
 
 ## Question
-If you could smell the ocean like a nudibranch, what would you want to find?
+Do you think rising temperatures will change the future of sea turtle populations?
 
 ## Verification: model_knowledge_only (external: False)
 
 ## Scenes
-1. [exact] What are those things on its head?  ->  https://pixabay.com/videos/id-24265/
-2. [generic_by_design] These colorful creatures are not just for show.  ->  https://pixabay.com/videos/id-155553/
-3. [exact] They possess a specialized organ called a rhinophore.  ->  https://pixabay.com/videos/id-24128/
-4. [exact] These organs actually help them smell chemicals in the water.  ->  https://pixabay.com/videos/id-387612/
-5. [generic_by_design] Could you imagine smelling the ocean instead of seeing it?  ->  https://pixabay.com/videos/id-127035/
+1. [exact] Is it a boy or a girl? Ask the sand.  ->  https://pixabay.com/videos/id-223713/
+2. [exact] For sea turtles, gender is not decided by genetics alone.  ->  https://pixabay.com/videos/id-19052/
+3. [exact] The temperature of the nest during incubation actually determines their sex.  ->  https://pixabay.com/videos/id-217249/
+4. [exact] Warming beaches change this balance, shaping entire sea turtle populations.  ->  https://pixabay.com/videos/id-8592/

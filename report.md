@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2026-12-31T22:44:58Z
+Updated: 2027-01-01T02:11:16Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 190 | measured (at least 2 days old): 183
+Videos logged: 191 | measured (at least 2 days old): 184
 
 ## By Hook type
 
@@ -11,7 +11,7 @@ Videos logged: 190 | measured (at least 2 days old): 183
 | common mistake and its correction | 7 | 914 | n/a | n/a |
 | comparison between two animals | 5 | 764 | n/a | n/a |
 | behavior that looks impossible | 27 | 709 | n/a | n/a |
-| survival problem and a strange solution | 25 | 638 | n/a | n/a |
+| survival problem and a strange solution | 26 | 635 | n/a | n/a |
 | gradual reveal of an anatomical secret | 23 | 611 | n/a | n/a |
 | surprising result first, then the reason | 8 | 586 | n/a | n/a |
 | unexpected ability | 31 | 541 | n/a | n/a |
@@ -38,8 +38,8 @@ Videos logged: 190 | measured (at least 2 days old): 183
 | crab | 10 | 679 | n/a | n/a |
 | hermit crab | 4 | 630 | n/a | n/a |
 | octopus | 7 | 600 | n/a | n/a |
-| penguin | 9 | 595 | n/a | n/a |
 | cuttlefish | 8 | 592 | n/a | n/a |
+| penguin | 10 | 592 | n/a | n/a |
 | sea turtle | 12 | 578 | n/a | n/a |
 | dolphin | 12 | 572 | n/a | n/a |
 | lobster (too few to conclude) | 2 | 501 | n/a | n/a |
@@ -63,7 +63,7 @@ Videos logged: 190 | measured (at least 2 days old): 183
 | Biggest Animals In The Sea | 9 | 801 | n/a | n/a |
 | Ocean Survival Battles | 6 | 697 | n/a | n/a |
 | Strangest Hunting Tricks | 16 | 611 | n/a | n/a |
-| Sea Abilities That Sound Fake | 139 | 580 | n/a | n/a |
+| Sea Abilities That Sound Fake | 140 | 580 | n/a | n/a |
 | Scary-Looking But Surprising | 4 | 436 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 | Deep Ocean Secrets | 3 | 142 | n/a | n/a |
@@ -73,7 +73,7 @@ Videos logged: 190 | measured (at least 2 days old): 183
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | clear_fact | 90 | 628 | n/a | n/a |
-| comparison_puzzle | 66 | 564 | n/a | n/a |
+| comparison_puzzle | 67 | 564 | n/a | n/a |
 | behavior_story | 21 | 490 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
@@ -81,7 +81,7 @@ Videos logged: 190 | measured (at least 2 days old): 183
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 163 | 604 | n/a | n/a |
+| under 25s | 164 | 603 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos
