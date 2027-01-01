@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2027-01-01T02:11:16Z
+Updated: 2027-01-01T19:47:01Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 191 | measured (at least 2 days old): 184
+Videos logged: 192 | measured (at least 2 days old): 186
 
 ## By Hook type
 
@@ -17,7 +17,7 @@ Videos logged: 191 | measured (at least 2 days old): 184
 | unexpected ability | 31 | 541 | n/a | n/a |
 | comparison with something familiar | 21 | 491 | n/a | n/a |
 | curiosity-raising science question | 11 | 453 | n/a | n/a |
-| true fact that is hard to believe | 19 | 417 | n/a | n/a |
+| true fact that is hard to believe | 21 | 427 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
 ## By Animal
@@ -42,14 +42,14 @@ Videos logged: 191 | measured (at least 2 days old): 184
 | penguin | 10 | 592 | n/a | n/a |
 | sea turtle | 12 | 578 | n/a | n/a |
 | dolphin | 12 | 572 | n/a | n/a |
+| seahorse | 5 | 515 | n/a | n/a |
 | lobster (too few to conclude) | 2 | 501 | n/a | n/a |
 | blue whale (too few to conclude) | 2 | 498 | n/a | n/a |
 | sea anemone | 11 | 477 | n/a | n/a |
-| seahorse | 4 | 431 | n/a | n/a |
 | clownfish | 7 | 359 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 | lionfish (too few to conclude) | 2 | 307 | n/a | n/a |
-| jellyfish | 9 | 250 | n/a | n/a |
+| jellyfish | 10 | 243 | n/a | n/a |
 | humpback whale | 3 | 226 | n/a | n/a |
 | coral reef | 12 | 192 | n/a | n/a |
 | sea otter (too few to conclude) | 1 | 178 | n/a | n/a |
@@ -61,9 +61,9 @@ Videos logged: 191 | measured (at least 2 days old): 184
 | Series | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | Biggest Animals In The Sea | 9 | 801 | n/a | n/a |
-| Ocean Survival Battles | 6 | 697 | n/a | n/a |
+| Ocean Survival Battles | 6 | 698 | n/a | n/a |
 | Strangest Hunting Tricks | 16 | 611 | n/a | n/a |
-| Sea Abilities That Sound Fake | 140 | 580 | n/a | n/a |
+| Sea Abilities That Sound Fake | 142 | 579 | n/a | n/a |
 | Scary-Looking But Surprising | 4 | 436 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 | Deep Ocean Secrets | 3 | 142 | n/a | n/a |
@@ -72,8 +72,8 @@ Videos logged: 191 | measured (at least 2 days old): 184
 
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| clear_fact | 90 | 628 | n/a | n/a |
-| comparison_puzzle | 67 | 564 | n/a | n/a |
+| clear_fact | 91 | 630 | n/a | n/a |
+| comparison_puzzle | 68 | 558 | n/a | n/a |
 | behavior_story | 21 | 490 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
@@ -81,7 +81,7 @@ Videos logged: 191 | measured (at least 2 days old): 184
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 164 | 603 | n/a | n/a |
+| under 25s | 166 | 602 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos
@@ -90,7 +90,7 @@ Videos logged: 191 | measured (at least 2 days old): 184
 - 1229 views: The Whale Shark's Mysterious Tiny Teeth (gradual reveal of an anatomical secret)
 - 1207 views: The Secret Difference Between Seals And Sea Lions (common mistake and its correction)
 - 1129 views: The Moray Eel Has Hidden Throat Jaws (gradual reveal of an anatomical secret)
-- 1120 views: Sea Turtles Can Sleep Underwater for Hours (behavior that looks impossible)
+- 1122 views: Sea Turtles Can Sleep Underwater for Hours (behavior that looks impossible)
 
 ## Weakest videos (reasons are hypotheses to check, not facts)
 
