@@ -1,8 +1,8 @@
 # Tom Facts performance report
 
-Updated: 2027-01-01T19:47:01Z
+Updated: 2027-01-01T22:49:52Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 192 | measured (at least 2 days old): 186
+Videos logged: 193 | measured (at least 2 days old): 186
 
 ## By Hook type
 
@@ -28,7 +28,7 @@ Videos logged: 192 | measured (at least 2 days old): 186
 | pufferfish (too few to conclude) | 2 | 951 | n/a | n/a |
 | squid (too few to conclude) | 1 | 939 | n/a | n/a |
 | sea lion | 9 | 915 | n/a | n/a |
-| whale shark | 6 | 909 | n/a | n/a |
+| whale shark | 6 | 910 | n/a | n/a |
 | stingray | 9 | 873 | n/a | n/a |
 | manta ray (too few to conclude) | 1 | 872 | n/a | n/a |
 | moray eel | 3 | 791 | n/a | n/a |
@@ -63,7 +63,7 @@ Videos logged: 192 | measured (at least 2 days old): 186
 | Biggest Animals In The Sea | 9 | 801 | n/a | n/a |
 | Ocean Survival Battles | 6 | 698 | n/a | n/a |
 | Strangest Hunting Tricks | 16 | 611 | n/a | n/a |
-| Sea Abilities That Sound Fake | 142 | 579 | n/a | n/a |
+| Sea Abilities That Sound Fake | 142 | 580 | n/a | n/a |
 | Scary-Looking But Surprising | 4 | 436 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 | Deep Ocean Secrets | 3 | 142 | n/a | n/a |
@@ -73,7 +73,7 @@ Videos logged: 192 | measured (at least 2 days old): 186
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | clear_fact | 91 | 630 | n/a | n/a |
-| comparison_puzzle | 68 | 558 | n/a | n/a |
+| comparison_puzzle | 68 | 559 | n/a | n/a |
 | behavior_story | 21 | 490 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
@@ -81,7 +81,7 @@ Videos logged: 192 | measured (at least 2 days old): 186
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 166 | 602 | n/a | n/a |
+| under 25s | 166 | 603 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos
