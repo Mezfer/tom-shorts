@@ -1,17 +1,17 @@
 # Tom Facts performance report
 
-Updated: 2027-01-01T22:49:52Z
+Updated: 2027-01-02T02:15:13Z
 Numbers source: YouTube Data API (public statistics) + manual stats_manual.csv
-Videos logged: 193 | measured (at least 2 days old): 186
+Videos logged: 194 | measured (at least 2 days old): 188
 
 ## By Hook type
 
 | Hook type | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| common mistake and its correction | 7 | 914 | n/a | n/a |
+| common mistake and its correction | 7 | 915 | n/a | n/a |
 | comparison between two animals | 5 | 764 | n/a | n/a |
-| behavior that looks impossible | 27 | 709 | n/a | n/a |
-| survival problem and a strange solution | 26 | 635 | n/a | n/a |
+| behavior that looks impossible | 28 | 708 | n/a | n/a |
+| survival problem and a strange solution | 27 | 645 | n/a | n/a |
 | gradual reveal of an anatomical secret | 23 | 611 | n/a | n/a |
 | surprising result first, then the reason | 8 | 586 | n/a | n/a |
 | unexpected ability | 31 | 541 | n/a | n/a |
@@ -25,8 +25,8 @@ Videos logged: 193 | measured (at least 2 days old): 186
 | Animal | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
 | orca (too few to conclude) | 1 | 1346 | n/a | n/a |
-| pufferfish (too few to conclude) | 2 | 951 | n/a | n/a |
 | squid (too few to conclude) | 1 | 939 | n/a | n/a |
+| pufferfish | 3 | 934 | n/a | n/a |
 | sea lion | 9 | 915 | n/a | n/a |
 | whale shark | 6 | 910 | n/a | n/a |
 | stingray | 9 | 873 | n/a | n/a |
@@ -35,20 +35,20 @@ Videos logged: 193 | measured (at least 2 days old): 186
 | seal | 12 | 773 | n/a | n/a |
 | nudibranch | 4 | 759 | n/a | n/a |
 | starfish | 11 | 685 | n/a | n/a |
-| crab | 10 | 679 | n/a | n/a |
+| crab | 10 | 680 | n/a | n/a |
 | hermit crab | 4 | 630 | n/a | n/a |
 | octopus | 7 | 600 | n/a | n/a |
 | cuttlefish | 8 | 592 | n/a | n/a |
 | penguin | 10 | 592 | n/a | n/a |
 | sea turtle | 12 | 578 | n/a | n/a |
 | dolphin | 12 | 572 | n/a | n/a |
-| seahorse | 5 | 515 | n/a | n/a |
+| seahorse | 5 | 516 | n/a | n/a |
 | lobster (too few to conclude) | 2 | 501 | n/a | n/a |
 | blue whale (too few to conclude) | 2 | 498 | n/a | n/a |
 | sea anemone | 11 | 477 | n/a | n/a |
+| lionfish | 3 | 434 | n/a | n/a |
 | clownfish | 7 | 359 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
-| lionfish (too few to conclude) | 2 | 307 | n/a | n/a |
 | jellyfish | 10 | 243 | n/a | n/a |
 | humpback whale | 3 | 226 | n/a | n/a |
 | coral reef | 12 | 192 | n/a | n/a |
@@ -62,8 +62,8 @@ Videos logged: 193 | measured (at least 2 days old): 186
 |---|---|---|---|---|
 | Biggest Animals In The Sea | 9 | 801 | n/a | n/a |
 | Ocean Survival Battles | 6 | 698 | n/a | n/a |
-| Strangest Hunting Tricks | 16 | 611 | n/a | n/a |
-| Sea Abilities That Sound Fake | 142 | 580 | n/a | n/a |
+| Strangest Hunting Tricks | 17 | 616 | n/a | n/a |
+| Sea Abilities That Sound Fake | 143 | 582 | n/a | n/a |
 | Scary-Looking But Surprising | 4 | 436 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 | Deep Ocean Secrets | 3 | 142 | n/a | n/a |
@@ -72,8 +72,8 @@ Videos logged: 193 | measured (at least 2 days old): 186
 
 | Slot | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| clear_fact | 91 | 630 | n/a | n/a |
-| comparison_puzzle | 68 | 559 | n/a | n/a |
+| clear_fact | 92 | 633 | n/a | n/a |
+| comparison_puzzle | 69 | 560 | n/a | n/a |
 | behavior_story | 21 | 490 | n/a | n/a |
 | n/a | 6 | 314 | n/a | n/a |
 
@@ -81,7 +81,7 @@ Videos logged: 193 | measured (at least 2 days old): 186
 
 | Length | videos | avg views | avg % watched | subs per 1000 views |
 |---|---|---|---|---|
-| under 25s | 166 | 603 | n/a | n/a |
+| under 25s | 168 | 605 | n/a | n/a |
 | 25-35s | 20 | 375 | n/a | n/a |
 
 ## Best videos
